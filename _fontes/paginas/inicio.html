@@ -1,0 +1,74 @@
+<section class="heroi" aria-labelledby="nome">
+  <canvas id="campo" aria-hidden="true"></canvas>
+  <div class="vinheta"></div>
+  <aside class="legenda-campo" aria-label="Sobre a figura de fundo">
+    <p><b>Densidade eletrônica do MgH₂</b> vista ao longo do eixo c. Passe o cursor ou toque para trocar um Mg por um dopante e ver para onde vão os elétrons.</p>
+    <div class="dopantes" role="group" aria-label="Escolher o dopante">
+      <button type="button" data-dop="Fe" aria-pressed="true">Fe</button><button type="button" data-dop="Co" aria-pressed="false">Co</button><button type="button" data-dop="Ni" aria-pressed="false">Ni</button><button type="button" data-dop="Cu" aria-pressed="false">Cu</button>
+    </div>
+    <div class="escala"><span class="mat">Δρ &lt; 0</span><i></i><span class="mat">Δρ &gt; 0</span></div>
+    <p class="nota">Ilustração qualitativa, não um resultado de cálculo.</p>
+  </aside>
+  <div class="envelope">
+    <div class="term" id="term">
+      <p class="lin"><span class="ps" aria-hidden="true">$</span><span class="cmd" translate="no">whoami</span></p>
+      <h1 id="nome">Bruno Macedo</h1>
+      <p class="lin"><span class="ps" aria-hidden="true">$</span><span class="cmd" translate="no">cat descricao.txt</span></p>
+      <p class="sub">Engenheiro físico e mestrando em Física Aplicada na UNILA. Estudo defeitos em hidretos para armazenar hidrogênio, com cálculos <i>ab initio</i> (DFT) e aprendizado de máquina.</p>
+      <div class="term-saida" id="termSaida" aria-live="polite"></div>
+      <form class="term-in" id="termForm" autocomplete="off"><span class="ps" aria-hidden="true">$</span><input id="termCmd" spellcheck="false" autocapitalize="off" aria-label="Digite um comando: ajuda, sobre, pesquisa, status ou historico"><i class="cur" aria-hidden="true">_</i></form>
+      <div class="term-dica"><span>Experimente:</span><button type="button" data-cmd="sobre">sobre</button><button type="button" data-cmd="pesquisa">pesquisa</button><button type="button" data-cmd="status">status</button><button type="button" data-cmd="historico">historico</button><button type="button" data-cmd="ajuda">ajuda</button></div>
+    </div>
+    <div class="botoes"><a class="botao" href="pesquisa.html">Conhecer a pesquisa</a><a class="botao vazado" href="/brumare/">Abrir o BrUMaRe</a></div>
+  </div>
+</section>
+
+<section class="bloco" aria-labelledby="agora">
+  <div class="envelope">
+    <h2 id="agora">Agora</h2>
+    <div class="agora">
+      <div><b>Mestrado em Física Aplicada</b><span>PPGFISA/UNILA, com bolsa do CNPq. Orientação de J. R. C. Salgado e coorientação de R. S. da Lapa.</span></div>
+      <div><b>Defeitos substitucionais no MgH₂</b><span>Cálculos DFT com o CASTEP para entender como dopantes mudam a estabilidade e a liberação de hidrogênio.</span></div>
+      <div><b>BrUMaRe 2.0.1</b><span>Software livre que transforma a saída de cálculos DFT em bandas, DOS, mapas de densidade e análise de defeitos.</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="bloco" aria-labelledby="grupos">
+  <div class="envelope">
+    <h2 id="grupos">Grupos de pesquisa</h2>
+    <div class="grupos">
+      <div><h3>Atualmente</h3><ul><li><b>Grupo de Pesquisa em Eletroquímica e Caracterização de Materiais</b><span>UNILA</span></li><li><b>Inteligência Computacional e Inserção Tecnológica</b><span>UNILA</span></li><li><b>Laboratório Interdisciplinar de Modelagem e Computação Científica Aplicada (LIMCCA)</b><span>UNILA</span></li><li><b>Laboratório de Computação Aplicada (LACA)</b><span>UNILA</span></li><li><b>Grupo de Novos Materiais com Aplicações em Nanodispositivos e Energia Limpa (GANEL)</b><span>UNILA</span></li></ul></div>
+      <div><h3>Já fiz parte</h3><ul class="antigos"><li><b>Laboratório de Tecnologia, Inovação e Pesquisa em Energia (LaTIPE)</b><span>UNILA</span></li><li><b>Grupo de Pesquisa em Eletroquímica e Caracterização de Materiais, Inteligência Computacional e Inserção Tecnológica</b><span>UNILA</span></li><li><b>Laboratório de Entomologia Computacional</b><span>COEN, Universidade Estadual do Oeste do Paraná (UNIOESTE)</span></li></ul></div>
+    </div>
+  </div>
+</section>
+<section class="bloco" aria-labelledby="caminhos">
+  <div class="envelope">
+    <h2 id="caminhos">Por onde começar</h2>
+    <ul class="caminhos">
+      <li><a href="pesquisa.html">
+        <svg class="mini" viewBox="0 0 160 76" aria-hidden="true"><path class="l" d="M30 14h100v48H30zM30 14l20-8h100l-20 8M130 62l20-8V6"/><circle class="fa" cx="30" cy="14" r="5"/><circle class="fa" cx="130" cy="62" r="5"/><circle class="fa" cx="130" cy="14" r="5"/><circle class="fa" cx="30" cy="62" r="5"/><circle class="fo" cx="80" cy="38" r="6.5"/><circle class="ff" cx="62" cy="30" r="2.8"/><circle class="ff" cx="98" cy="46" r="2.8"/><circle class="ff" cx="98" cy="30" r="2.8"/><circle class="ff" cx="62" cy="46" r="2.8"/></svg>
+        <div><h3>Pesquisa</h3><p>Dopantes no hidreto de magnésio, aprendizado de máquina para novos materiais e exoplanetas.</p></div><span class="seta" aria-hidden="true">›</span></a></li>
+      <li><a href="laboratorio.html">
+        <svg class="mini" viewBox="0 0 160 76" aria-hidden="true"><path class="l" d="M14 66h132M20 8v58M140 8v58"/><path class="a" d="M20 38C35 10 50 10 60 38S85 66 100 38 125 10 140 38"/><path class="o" d="M20 66C40 66 45 30 60 30S80 66 100 66 120 30 140 66" opacity=".7"/></svg>
+        <div><h3>Laboratório</h3><p>Seis simulações interativas: da partícula na caixa à superfície de Fermi.</p></div><span class="seta" aria-hidden="true">›</span></a></li>
+      <li><a href="software.html">
+        <svg class="mini" viewBox="0 0 160 76" aria-hidden="true"><path class="l" d="M10 4v68M60 4v68M110 4v68M150 4v68"/><path class="v" d="M10 58Q35 70 60 60T110 62 150 58M10 50Q35 40 60 52T110 46 150 50"/><path class="a" d="M10 20Q35 8 60 18T110 14 150 22M10 28Q35 36 60 26T110 30 150 26"/><path class="o tracejado" d="M4 38h152"/></svg>
+        <div><h3>Software</h3><p>BrUMaRe: bandas, DOS, densidade de carga e defeitos a partir de CASTEP, VASP, SIESTA e Quantum ESPRESSO.</p></div><span class="seta" aria-hidden="true">›</span></a></li>
+      <li><a href="producao.html">
+        <svg class="mini" viewBox="0 0 160 76" aria-hidden="true"><path class="l" d="M24 8h86v60H24z"/><path class="v" d="M34 22h60M34 32h66M34 42h50M34 52h58"/><path class="o" d="M118 30l10 10 18-22"/></svg>
+        <div><h3>Produção</h3><p>Artigos, trabalhos em congressos, TCC, dataset e software, com citações atualizadas.</p></div><span class="seta" aria-hidden="true">›</span></a></li>
+      <li><a href="trajetoria.html">
+        <svg class="mini" viewBox="0 0 160 76" aria-hidden="true"><path class="l" d="M40 72V4"/><path class="a" d="M30 64h40M30 48h52M30 34h46"/><path class="o" d="M30 20h58M30 8h64"/></svg>
+        <div><h3>Trajetória</h3><p>Formação, iniciação científica, estágio, liderança estudantil e prêmios.</p></div><span class="seta" aria-hidden="true">›</span></a></li>
+    </ul>
+  </div>
+</section>
+
+<section class="bloco" aria-labelledby="colaborar">
+  <div class="envelope chamada">
+    <p id="colaborar">Aberto a colaborações em física computacional, materiais para energia e aprendizado de máquina.</p>
+    <a class="botao" href="contato.html">Entrar em contato</a>
+  </div>
+</section>

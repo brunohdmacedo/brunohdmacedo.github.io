@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="pt-BR" data-page="software">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BrUMaRe · Bruno H. D. Macedo</title>
+<meta name="description" content="BrUMaRe: software livre para bandas, DOS, PDOS, densidade de carga, defeitos e zona de Brillouin a partir de CASTEP, VASP, SIESTA e Quantum ESPRESSO.">
+<link rel="canonical" href="https://brunohdmacedo.tech/software.html">
+<meta name="theme-color" content="#0A0E1F" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F4F5FA" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BrUMaRe · Bruno H. D. Macedo">
+<meta property="og:description" content="BrUMaRe: software livre para bandas, DOS, PDOS, densidade de carga, defeitos e zona de Brillouin a partir de CASTEP, VASP, SIESTA e Quantum ESPRESSO.">
+<meta property="og:url" content="https://brunohdmacedo.tech/software.html">
+<meta property="og:image" content="https://brunohdmacedo.tech/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=STIX+Two+Text:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script>try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var l=localStorage.getItem('idioma');if(l)document.documentElement.dataset.idioma=l}catch(e){}</script>
+
+</head>
+<body>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo" id="topo">
+  <div class="topo-in">
+    <a class="marca" href="index.html" aria-label="Bruno Macedo, página inicial" translate="no">
+      <svg class="logo-m" viewBox="0 0 100 100" width="34" height="34" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4FE3C1"/><stop offset="1" stop-color="#8B7CF6"/></linearGradient></defs><polygon points="50,5 89,27.5 89,72.5 50,95 11,72.5 11,27.5" fill="#0D1514" stroke="url(#gl)" stroke-width="4" stroke-linejoin="round"/><ellipse class="orb" cx="50" cy="50" rx="36" ry="12" fill="none" stroke="#4FE3C1" stroke-opacity=".35" stroke-width="1.6"/><polyline points="30,69 30,34 50,57 70,34 70,69" fill="none" stroke="url(#gl)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"><animate attributeName="points" dur="2.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" values="30,69 30,34 50,57 70,34 70,69;30,69 30,29 50,62 70,38 70,69;30,69 30,34 50,57 70,34 70,69;30,69 30,38 50,62 70,29 70,69;30,69 30,34 50,57 70,34 70,69"/></polyline><circle cx="50" cy="57" r="4.6" fill="#F5B544"><animate attributeName="cy" dur="2.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" values="57;62;57;62;57"/></circle></svg>
+      <span>bruno<b>.macedo</b><i class="cur">_</i></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="pesquisa.html">Pesquisa</a>
+      <a href="laboratorio.html">Laboratório</a>
+      <a href="software.html">Software</a>
+      <a href="trajetoria.html">Trajetória</a>
+      <a href="producao.html">Produção</a>
+      <a href="github.html">GitHub</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+    <div class="ferramentas">
+      <label class="idioma"><span class="vh">Idioma</span><select id="idioma" aria-label="Idioma"><option value="pt">PT</option><option value="en">EN</option><option value="es">ES</option></select></label>
+      <button class="icone" id="tema" type="button" aria-label="Alternar tema claro e escuro"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></svg></button>
+      <button class="icone menu" id="menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="conteudo" tabindex="-1" data-pagina="software">
+<header class="cab"><svg class="bandas" aria-hidden="true"></svg><div class="envelope"><h1>BrUMaRe</h1><p class="lead">Brillouin-zone Utilities for Materials Research: do arquivo do cálculo à figura do artigo.</p></div></header>
+<section class="bloco">
+  <div class="envelope produto">
+    <div class="prosa">
+      <p>O BrUMaRe nasceu para analisar os meus cálculos de MgH₂ e virou uma ferramenta geral. Você arrasta os arquivos de saída e ele gera as figuras e as análises, sem instalar nada no navegador, ou em lote pela linha de comando num cluster.</p>
+      <p>A energia de Fermi nunca é recalculada: o programa usa a que o código DFT escreveu. Cada número que aparece na tela pode ser conferido nos arquivos exportados.</p>
+      <div class="botoes"><a class="botao" href="/brumare/">Abrir o BrUMaRe no navegador</a><a class="botao vazado" href="https://github.com/brunohdmacedo/brumare/releases/latest" rel="noopener" target="_blank">Baixar para Windows</a></div>
+      <ul class="recursos">
+        <li><b>Bandas, DOS e PDOS</b><span>Spin up e down, bandas projetadas e correção de gap.</span></li>
+        <li><b>Densidade de carga</b><span>Mapas 2D em qualquer plano (h k l), isosuperfícies 3D e cargas de Bader.</span></li>
+        <li><b>Diferença de densidade</b><span>Δρ entre puro e defeito, com checagem de célula e geometria.</span></li>
+        <li><b>Defeitos e termodinâmica</b><span>Vizinhos, distorção, energia de formação e temperatura de dessorção.</span></li>
+        <li><b>Zona de Brillouin</b><span>As 14 redes de Bravais, grupo espacial e caminho k.</span></li>
+        <li><b>Figuras para artigo</b><span>PNG a 600 dpi, PDF, SVG e TIFF, em seis idiomas.</span></li>
+      </ul>
+    </div>
+    <aside class="ficha" aria-label="Ficha do programa">
+      <dl>
+        <dt>Versão</dt><dd>2.0.1</dd>
+        <dt>Licença</dt><dd>GPL-3.0</dd>
+        <dt>Programas</dt><dd>CASTEP, VASP, SIESTA, Quantum ESPRESSO, ORCA</dd>
+        <dt>Onde roda</dt><dd>Navegador, Python (Linux e cluster), Windows</dd>
+        <dt>Testes</dt><dd>83 testes automáticos e comparação com pymatgen, sumo, sisl, cclib e pybader</dd>
+      </dl>
+      <pre translate="no">@software{macedo_brumare,
+ author = {Macedo, B. H. D.},
+ title = {BrUMaRe: Brillouin-zone
+   Utilities for Materials
+   Research},
+ year = {2026},
+ url = {https://brunohdmacedo
+   .tech/brumare/}
+}</pre>
+    </aside>
+  </div>
+</section>
+<section class="bloco" aria-labelledby="exemplo">
+  <div class="envelope">
+    <h2 id="exemplo">Um exemplo real</h2>
+    <p class="intro">Densidade de carga do MgH₂ com um átomo de Fe, no plano (110) que passa pelo dopante, gerada pelo BrUMaRe a partir de um CHGCAR de 162 átomos.</p>
+    <figure class="vitrine"><img src="brumare/img/site_plano_110.png" alt="Mapa de densidade de carga do MgH₂ com Fe no plano (110)" loading="lazy" width="1008" height="439"></figure>
+  </div>
+</section>
+<section class="bloco" aria-labelledby="documentacao">
+  <div class="envelope">
+    <h2 id="documentacao">Documentação</h2>
+    <div class="docs">
+      <a href="/brumare/tutorial.html"><b>Tutorial</b><span>Passo a passo com os arquivos de exemplo.</span></a>
+      <a href="/brumare/manual-usuario.pdf"><b>Manual do usuário</b><span>Todas as abas, opções e a linha de comando.</span></a>
+      <a href="/brumare/teoria-brumare.pdf"><b>Teoria</b><span>As fórmulas de cada análise, com referências.</span></a>
+      <a href="/brumare/manual-funcionamento.pdf"><b>Como funciona</b><span>Leitores, modelo de dados e validação.</span></a>
+      <a href="/brumare/manual-como-foi-feito.pdf"><b>Como foi feito</b><span>História e decisões de projeto.</span></a>
+      <a href="/brumare/brumare.bib"><b>Como citar</b><span>Arquivo BibTeX com a referência.</span></a>
+    </div>
+    <p style="margin-top:28px">Tutorial em outros idiomas:</p>
+    <div class="idiomas-tut"><a href="/brumare/tutorial.en.html" hreflang="en">English</a><a href="/brumare/tutorial.es.html" hreflang="es">Español</a><a href="/brumare/tutorial.fr.html" hreflang="fr">Français</a><a href="/brumare/tutorial.it.html" hreflang="it">Italiano</a><a href="/brumare/tutorial.la.html" hreflang="la">Latina</a></div>
+  </div>
+</section>
+<section class="bloco" aria-labelledby="capiva">
+  <div class="envelope chamada">
+    <div><h2 id="capiva">CapivaTech</h2><p style="font-family:var(--f-texto);font-size:1.05rem;color:var(--suave)">Grupo sem fins lucrativos de ex-alunos da UNILA que resolve problemas da academia e da sociedade com programação, IoT e IA.</p></div>
+    <a class="botao vazado" href="/capivatech/">Conhecer a CapivaTech</a>
+  </div>
+</section>
+
+</main>
+<footer class="rodape">
+  <div class="rodape-in">
+    <div class="rodape-col">
+      <p class="rodape-nome">Bruno Macedo</p>
+      <p>Engenharia Física e mestrado em Física Aplicada · PPGFISA · UNILA · Foz do Iguaçu, Brasil</p>
+      <p class="rodape-links"><a href="mailto:brunohdmacedo@gmail.com">brunohdmacedo@gmail.com</a><a href="http://lattes.cnpq.br/7842985016416991" rel="noopener" target="_blank">Lattes</a><a href="https://orcid.org/0000-0002-8152-0950" rel="noopener" target="_blank">ORCID</a><a href="https://scholar.google.com/citations?user=zl-LdTMAAAAJ&amp;hl=pt-BR" rel="noopener" target="_blank">Google Scholar</a><a href="https://bit.ly/47dlUt0" rel="noopener" target="_blank">GitHub</a></p>
+    </div>
+    <blockquote class="latim" lang="la">«Scientia, bonum commune generis humani, ab hominibus nata est ut universam naturam describeret: quod ab omnibus creatur, omnibus reddendum est. Docere est liberare; discere ius est, non privilegium. Ab unoquoque secundum facultates suas, unicuique secundum necessitates suas — sic et scientia.» <cite>— Bruno Macedo</cite></blockquote>
+	<center><p class="rodape-pe">Agradecimento a Benedet, R. O. — sem ela, isso nunca teria acontecido. <span class="ano">© <span id="ano">2026</span> Bruno H. D. Macedo</span></p></center>
+  </div>
+</footer>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/terminal.js"></script>
+<script src="assets/js/campo.js"></script>
+<script src="assets/js/cristal.js"></script>
+<script src="assets/js/lab.js"></script>
+<script src="assets/js/github.js"></script>
+</body>
+</html>

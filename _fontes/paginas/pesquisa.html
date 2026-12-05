@@ -1,0 +1,40 @@
+<section class="envelope">
+  <article class="linha-pesq" aria-labelledby="mgh2">
+    <div>
+      <h2 id="mgh2">Defeitos no hidreto de magnésio</h2>
+      <p>O MgH₂ guarda 7,6 % de hidrogênio em massa, mas só o libera acima de 300 °C. No mestrado calculo, com DFT, como trocar um átomo de Mg por um metal de transição muda a rede, a estrutura eletrônica e a energia de formação do hidreto, e com isso a temperatura de dessorção.</p>
+      <div class="eq">[ −ħ²∇²/2m + <i>v</i><sub>eff</sub>[ρ](<b>r</b>) ] ψ<sub>i</sub>(<b>r</b>) = ε<sub>i</sub> ψ<sub>i</sub>(<b>r</b>)<small>Equações de Kohn–Sham, resolvidas para supercélulas de 162 átomos.</small></div>
+      <div class="eq">Δρ(<b>r</b>) = ρ<sub>MgH₂:X</sub>(<b>r</b>) − ρ<sub>MgH₂</sub>(<b>r</b>)<small>A diferença de densidade mostra para onde os elétrons vão quando o dopante entra.</small></div>
+      <div class="marcas"><span>Mestrado e TCC</span><span>CASTEP</span><span>PBE</span><span>Supercélula 3×3×3</span><span>Armazenamento de hidrogênio</span></div>
+    </div>
+    <figure class="fig"><canvas id="cristal" width="640" height="520" aria-label="Supercélula de MgH₂ com um dopante; arraste para girar" role="img"></canvas><figcaption>MgH₂ rutilo com um dopante no lugar de um Mg. Arraste para girar.</figcaption></figure>
+  </article>
+  <article class="linha-pesq" aria-labelledby="ml">
+    <div>
+      <h2 id="ml">Aprendizado de máquina para novos materiais</h2>
+      <p>Com bases abertas de materiais bidimensionais (C2DB e CMR), treino modelos para prever estabilidade termodinâmica, energia de formação e gap de banda antes de gastar horas de DFT. Também estudo redes neurais para classificar materiais por espectroscopia Raman.</p>
+      <div class="marcas"><span>Iniciação científica CNPq</span><span>Menção honrosa SIEPE 2024 e 2025</span><span>scikit-learn</span><span>PyTorch</span></div>
+    </div>
+    <figure class="fig"><svg class="mini" viewBox="0 0 320 200" role="img" aria-label="Rede neural ligando descritores de materiais a propriedades">
+      <g class="l" stroke-width="1"><path d="M50 40L150 30M50 40L150 80M50 40L150 130M50 40L150 175M50 100L150 30M50 100L150 80M50 100L150 130M50 100L150 175M50 160L150 30M50 160L150 80M50 160L150 130M50 160L150 175M150 30L250 70M150 80L250 70M150 130L250 70M150 175L250 70M150 30L250 140M150 80L250 140M150 130L250 140M150 175L250 140"/></g>
+      <g class="fv"><circle cx="50" cy="40" r="8"/><circle cx="50" cy="100" r="8"/><circle cx="50" cy="160" r="8"/></g>
+      <g class="fa"><circle cx="150" cy="30" r="7"/><circle cx="150" cy="80" r="7"/><circle cx="150" cy="130" r="7"/><circle cx="150" cy="175" r="7"/></g>
+      <g class="fo"><circle cx="250" cy="70" r="9"/><circle cx="250" cy="140" r="9"/></g>
+      <text x="16" y="196">descritores</text><text x="266" y="74">E<tspan font-size="9" dy="3">f</tspan></text><text x="266" y="144">E<tspan font-size="9" dy="3">g</tspan></text></svg>
+      <figcaption>Da composição e estrutura às propriedades: energia de formação e gap.</figcaption></figure>
+  </article>
+  <article class="linha-pesq" aria-labelledby="exo">
+    <div>
+      <h2 id="exo">Exoplanetas em curvas de luz</h2>
+      <p>Quando um planeta passa na frente da estrela, o brilho cai um pouco. Processei automaticamente curvas de luz do telescópio Kepler e comparei 16 algoritmos de aprendizado de máquina para reconhecer esse sinal; o LightGBM chegou a 82,92 % de acurácia. O conjunto de dados está aberto no <a href="https://doi.org/10.17632/wctcv34962.3" rel="noopener" target="_blank">Mendeley Data</a>.</p>
+      <div class="eq">δ ≈ (<i>R</i><sub>p</sub> / <i>R</i><sub>★</sub>)²<small>A profundidade do trânsito dá o raio do planeta em relação ao da estrela.</small></div>
+      <div class="marcas"><span>Revista Brasileira de Iniciação Científica, 2024</span><span>Kepler</span><span>LightGBM</span><span>Séries temporais</span></div>
+    </div>
+    <figure class="fig"><svg class="mini" viewBox="0 0 320 170" role="img" aria-label="Curva de luz com a queda de brilho de um trânsito">
+      <path class="l" d="M20 150h290M20 10v140"/>
+      <path class="a" stroke-width="2.2" d="M20 50H118Q128 50 132 92H208Q212 50 222 50H310"/>
+      <g class="ff"><circle cx="34" cy="47" r="2"/><circle cx="52" cy="53" r="2"/><circle cx="70" cy="48" r="2"/><circle cx="88" cy="52" r="2"/><circle cx="104" cy="49" r="2"/><circle cx="140" cy="95" r="2"/><circle cx="158" cy="89" r="2"/><circle cx="176" cy="94" r="2"/><circle cx="194" cy="90" r="2"/><circle cx="236" cy="52" r="2"/><circle cx="256" cy="48" r="2"/><circle cx="276" cy="53" r="2"/><circle cx="296" cy="49" r="2"/></g>
+      <path class="o" d="M300 50v42" stroke-dasharray="3 3"/><text x="270" y="78">δ</text><text x="250" y="166">tempo</text></svg>
+      <figcaption>Esquema de uma curva de luz com trânsito.</figcaption></figure>
+  </article>
+</section>

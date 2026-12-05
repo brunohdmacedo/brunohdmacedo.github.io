@@ -1,0 +1,23 @@
+<section class="bloco">
+  <div class="envelope">
+    <div class="gh-perfil" id="ghPerfil" aria-live="polite">
+      <img id="ghFoto" alt="" width="88" height="88" hidden>
+      <div>
+        <p class="gh-login"><a id="ghLink" href="https://github.com/brunohdmacedo" rel="noopener" target="_blank" translate="no">github.com/brunohdmacedo</a></p>
+        <p class="gh-bio" id="ghBio"></p>
+      </div>
+    </div>
+    <div class="metricas" id="ghMetricas"><div><b id="mRepos">—</b><span>repositórios públicos</span></div><div><b id="mEstrelas">—</b><span>estrelas</span></div><div><b id="mForks">—</b><span>forks</span></div><div><b id="mSeg">—</b><span>seguidores</span></div></div>
+    <div class="gh-langs" id="ghLangs" aria-label="Linguagens principais dos repositórios"></div>
+    <p class="metricas-nota" id="ghNota">Carregando os repositórios do GitHub…</p>
+
+    <div class="gh-ctrl">
+      <div class="filtros" role="group" aria-label="Ordenar a linha do tempo" id="ghOrdem">
+        <button type="button" data-o="criado" aria-pressed="true">Mais recentes primeiro</button><button type="button" data-o="atualizado" aria-pressed="false">Atualizados por último</button>
+      </div>
+      <label class="gh-busca"><span>Linguagem</span><select id="ghLing"><option value="">todas</option></select></label>
+      <label class="gh-busca"><input type="checkbox" id="ghForks"> <span>mostrar forks</span></label>
+    </div>
+    <ol class="gh-linha" id="ghLinha"></ol>
+  </div>
+</section>

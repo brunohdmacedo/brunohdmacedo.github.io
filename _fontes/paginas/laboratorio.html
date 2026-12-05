@@ -1,0 +1,88 @@
+<section class="bloco">
+  <div class="envelope">
+    <div class="abas" role="tablist" aria-label="Simulações">
+      <button type="button" role="tab" id="t-caixa" aria-controls="s-caixa" aria-selected="true">Partícula na caixa</button>
+      <button type="button" role="tab" id="t-hidrogenio" aria-controls="s-hidrogenio" aria-selected="false" tabindex="-1">Átomo de hidrogênio</button>
+      <button type="button" role="tab" id="t-tunel" aria-controls="s-tunel" aria-selected="false" tabindex="-1">Tunelamento</button>
+      <button type="button" role="tab" id="t-ssh" aria-controls="s-ssh" aria-selected="false" tabindex="-1">Cadeia SSH</button>
+      <button type="button" role="tab" id="t-fermi" aria-controls="s-fermi" aria-selected="false" tabindex="-1">Superfície de Fermi</button>
+      <button type="button" role="tab" id="t-transito" aria-controls="s-transito" aria-selected="false" tabindex="-1">Trânsito de exoplaneta</button>
+    </div>
+
+    <div class="sim" role="tabpanel" id="s-caixa" aria-labelledby="t-caixa">
+      <div class="tela"><canvas width="1000" height="500" aria-label="Função de onda e densidade de probabilidade na caixa" role="img"></canvas></div>
+      <div class="painel">
+        <h3>Partícula na caixa</h3>
+        <p>Confinada entre duas paredes, a partícula só aceita energias discretas. Aumente <i>n</i> e veja os nós surgirem; ligue a superposição para ver a densidade oscilar no tempo.</p>
+        <div class="eq">ψ<sub>n</sub>(<i>x</i>) = √(2/<i>L</i>) sin(<i>nπx</i>/<i>L</i>), <i>E</i><sub>n</sub> = <i>n</i>²<i>E</i><sub>1</sub></div>
+        <div class="ctrl"><label for="cx-n"><span>nível <i>n</i></span> <output id="cx-nv">1</output></label><input type="range" id="cx-n" min="1" max="8" value="1"></div>
+        <div class="ctrl check"><label><input type="checkbox" id="cx-s"> <span>superposição de <i>n</i> e <i>n</i>+1</span></label></div>
+        <div class="saida" id="cx-o" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <div class="sim" role="tabpanel" id="s-hidrogenio" aria-labelledby="t-hidrogenio" hidden>
+      <div class="tela"><canvas width="1000" height="500" aria-label="Níveis de energia do hidrogênio e linha espectral" role="img"></canvas></div>
+      <div class="painel">
+        <h3>Átomo de hidrogênio</h3>
+        <p>Quando o elétron desce de nível, emite um fóton com a energia exata da diferença. Escolha os níveis e veja a cor da linha.</p>
+        <div class="eq"><i>E</i><sub>n</sub> = −13,6 eV / <i>n</i>², λ = <i>hc</i> / Δ<i>E</i></div>
+        <div class="ctrl"><label for="h-i"><span>nível inicial</span> <output id="h-iv">3</output></label><input type="range" id="h-i" min="2" max="7" value="3"></div>
+        <div class="ctrl"><label for="h-f"><span>nível final</span> <output id="h-fv">2</output></label><input type="range" id="h-f" min="1" max="6" value="2"></div>
+        <div class="saida" id="h-o" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <div class="sim" role="tabpanel" id="s-tunel" aria-labelledby="t-tunel" hidden>
+      <div class="tela"><canvas width="1000" height="500" aria-label="Pacote de onda incidindo numa barreira de potencial" role="img"></canvas></div>
+      <div class="painel">
+        <h3>Tunelamento</h3>
+        <p>Um pacote de onda gaussiano encontra uma barreira mais alta que a sua energia. Parte dele atravessa, o que é impossível na física clássica. A equação de Schrödinger é resolvida passo a passo (Crank–Nicolson).</p>
+        <div class="eq"><i>i</i>ħ ∂ψ/∂<i>t</i> = [ −ħ²/2<i>m</i> ∂²/∂<i>x</i>² + <i>V</i>(<i>x</i>) ] ψ</div>
+        <div class="ctrl"><label for="tu-e"><span>energia do pacote</span> <output id="tu-ev">0,50</output></label><input type="range" id="tu-e" min="0.2" max="1.6" step="0.05" value="0.5"></div>
+        <div class="ctrl"><label for="tu-v"><span>altura da barreira</span> <output id="tu-vv">0,80</output></label><input type="range" id="tu-v" min="0.3" max="1.6" step="0.05" value="0.8"></div>
+        <div class="ctrl"><label for="tu-w"><span>largura da barreira</span> <output id="tu-wv">1,6</output></label><input type="range" id="tu-w" min="0.4" max="5" step="0.2" value="1.6"></div>
+        <button type="button" class="botao" id="tu-go" style="width:100%;justify-content:center">Lançar o pacote de novo</button>
+        <div class="saida" id="tu-o" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <div class="sim" role="tabpanel" id="s-ssh" aria-labelledby="t-ssh" hidden>
+      <div class="tela"><canvas width="1000" height="500" aria-label="Bandas e densidade de estados da cadeia SSH" role="img"></canvas></div>
+      <div class="painel">
+        <h3>Cadeia SSH</h3>
+        <p>Uma cadeia de átomos com ligações alternadas, fortes e fracas (modelo de Su–Schrieffer–Heeger, do poliacetileno). A alternância abre um gap; quando a ligação entre células vence, a fase é topológica e surgem estados de borda.</p>
+        <div class="eq"><i>E</i><sub>±</sub>(<i>k</i>) = ± | <i>t</i><sub>1</sub> + <i>t</i><sub>2</sub> <i>e</i><sup><i>ik</i></sup> |</div>
+        <div class="ctrl"><label for="ss-1"><span>ligação dentro da célula <i>t</i><sub>1</sub></span> <output id="ss-1v">1,00</output></label><input type="range" id="ss-1" min="0" max="2" step="0.05" value="1"></div>
+        <div class="ctrl"><label for="ss-2"><span>ligação entre células <i>t</i><sub>2</sub></span> <output id="ss-2v">0,50</output></label><input type="range" id="ss-2" min="0" max="2" step="0.05" value="0.5"></div>
+        <div class="saida" id="ss-o" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <div class="sim" role="tabpanel" id="s-fermi" aria-labelledby="t-fermi" hidden>
+      <div class="tela"><canvas width="1000" height="500" aria-label="Superfície de Fermi da rede quadrada e densidade de estados" role="img"></canvas></div>
+      <div class="painel">
+        <h3>Superfície de Fermi</h3>
+        <p>Elétrons numa rede quadrada, no modelo <i>tight-binding</i>: os estados com energia abaixo do potencial químico μ ficam ocupados; a fronteira é a superfície de Fermi. Em meia banda aparece a singularidade de van Hove.</p>
+        <div class="eq"><i>E</i>(<b>k</b>) = −2<i>t</i>(cos <i>k</i><sub>x</sub> + cos <i>k</i><sub>y</sub>) − 4<i>t</i>′ cos <i>k</i><sub>x</sub> cos <i>k</i><sub>y</sub></div>
+        <div class="ctrl"><label for="fe-m"><span>potencial químico μ/<i>t</i></span> <output id="fe-mv">−1,00</output></label><input type="range" id="fe-m" min="-4.4" max="4.4" step="0.05" value="-1"></div>
+        <div class="ctrl"><label for="fe-t"><span>segundos vizinhos <i>t</i>′/<i>t</i></span> <output id="fe-tv">0,00</output></label><input type="range" id="fe-t" min="-0.45" max="0.45" step="0.05" value="0"></div>
+        <div class="saida" id="fe-o" aria-live="polite"></div>
+      </div>
+    </div>
+
+    <div class="sim" role="tabpanel" id="s-transito" aria-labelledby="t-transito" hidden>
+      <div class="tela"><canvas width="1000" height="500" aria-label="Estrela, planeta em trânsito e curva de luz" role="img"></canvas></div>
+      <div class="painel">
+        <h3>Trânsito de exoplaneta</h3>
+        <p>Quando o planeta passa na frente da estrela, o brilho cai. É o sinal que o Kepler registrou e que os algoritmos de aprendizado de máquina aprendem a reconhecer.</p>
+        <div class="eq">δ ≈ (<i>R</i><sub>p</sub> / <i>R</i><sub>★</sub>)²</div>
+        <div class="ctrl"><label for="tr-r"><span><i>R</i><sub>p</sub> / <i>R</i><sub>★</sub></span> <output id="tr-rv">0,100</output></label><input type="range" id="tr-r" min="0.02" max="0.25" step="0.005" value="0.1"></div>
+        <div class="ctrl"><label for="tr-p"><span>período (s)</span> <output id="tr-pv">6,0</output></label><input type="range" id="tr-p" min="3" max="12" step="0.5" value="6"></div>
+        <div class="ctrl"><label for="tr-b"><span>parâmetro de impacto</span> <output id="tr-bv">0,20</output></label><input type="range" id="tr-b" min="0" max="1" step="0.05" value="0.2"></div>
+        <div class="ctrl"><label for="tr-n"><span>ruído fotométrico</span> <output id="tr-nv">1,0</output></label><input type="range" id="tr-n" min="0" max="5" step="0.5" value="1"></div>
+        <div class="saida" id="tr-o" aria-live="polite"></div>
+      </div>
+    </div>
+  </div>
+</section>

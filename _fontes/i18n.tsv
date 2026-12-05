@@ -1,0 +1,402 @@
+# Traduções do portfólio: português ¦ inglês ¦ espanhol. Uma linha por texto exatamente como aparece no HTML.
+# Depois de editar: python tools/montar_site.py --checar
+# --- comum ---
+Pular para o conteúdo ¦ Skip to content ¦ Saltar al contenido
+Bruno Macedo, página inicial ¦ Bruno Macedo, home page ¦ Bruno Macedo, página de inicio
+Navegação principal ¦ Main navigation ¦ Navegación principal
+Início ¦ Home ¦ Inicio
+Sobre ¦ About ¦ Sobre mí
+Pesquisa ¦ Research ¦ Investigación
+Laboratório ¦ Lab ¦ Laboratorio
+Software ¦ Software ¦ Software
+Trajetória ¦ Path ¦ Trayectoria
+Produção ¦ Publications ¦ Producción
+Contato ¦ Contact ¦ Contacto
+Idioma ¦ Language ¦ Idioma
+Alternar tema claro e escuro ¦ Switch between light and dark theme ¦ Cambiar entre tema claro y oscuro
+Usar tema escuro ¦ Use dark theme ¦ Usar tema oscuro
+Usar tema claro ¦ Use light theme ¦ Usar tema claro
+Abrir menu ¦ Open menu ¦ Abrir menú
+Engenharia Física e mestrado em Física Aplicada · PPGFISA · UNILA · Foz do Iguaçu, Brasil ¦ Engineering Physics and MSc in Applied Physics · PPGFISA · UNILA · Foz do Iguaçu, Brazil ¦ Ingeniería Física y maestría en Física Aplicada · PPGFISA · UNILA · Foz do Iguaçu, Brasil
+BrUMaRe é um software livre e seu uso deve ser citado: desenvolvimento por Macedo, B. H. D., dissertação de mestrado em Física Aplicada (PPGFISA/UNILA). Agradecimento a Benedet, R. O. — sem ela, isso nunca teria acontecido. ¦ BrUMaRe is free software and its use must be cited: developed by Macedo, B. H. D., MSc dissertation in Applied Physics (PPGFISA/UNILA). Thanks to Benedet, R. O. — without her, this would never have happened. ¦ BrUMaRe es software libre y su uso debe citarse: desarrollado por Macedo, B. H. D., tesis de maestría en Física Aplicada (PPGFISA/UNILA). Agradecimiento a Benedet, R. O. — sin ella, esto nunca habría sucedido.
+# --- títulos das abas ---
+Bruno H. D. Macedo · física computacional e materiais ¦ Bruno H. D. Macedo · computational physics and materials ¦ Bruno H. D. Macedo · física computacional y materiales
+Sobre · Bruno H. D. Macedo ¦ About · Bruno H. D. Macedo ¦ Sobre mí · Bruno H. D. Macedo
+Pesquisa · Bruno H. D. Macedo ¦ Research · Bruno H. D. Macedo ¦ Investigación · Bruno H. D. Macedo
+Laboratório · Bruno H. D. Macedo ¦ Lab · Bruno H. D. Macedo ¦ Laboratorio · Bruno H. D. Macedo
+Trajetória · Bruno H. D. Macedo ¦ Path · Bruno H. D. Macedo ¦ Trayectoria · Bruno H. D. Macedo
+Produção · Bruno H. D. Macedo ¦ Publications · Bruno H. D. Macedo ¦ Producción · Bruno H. D. Macedo
+Contato · Bruno H. D. Macedo ¦ Contact · Bruno H. D. Macedo ¦ Contacto · Bruno H. D. Macedo
+Página não encontrada · Bruno H. D. Macedo ¦ Page not found · Bruno H. D. Macedo ¦ Página no encontrada · Bruno H. D. Macedo
+# --- início ---
+Sobre a figura de fundo ¦ About the background figure ¦ Sobre la figura de fondo
+Densidade eletrônica do MgH₂ ¦ Electron density of MgH₂ ¦ Densidad electrónica del MgH₂
+vista ao longo do eixo c. Passe o cursor ou toque para trocar um Mg por um dopante e ver para onde vão os elétrons. ¦ seen along the c axis. Hover or tap to replace a Mg with a dopant and see where the electrons go. ¦ vista a lo largo del eje c. Pase el cursor o toque para cambiar un Mg por un dopante y ver adónde van los electrones.
+Escolher o dopante ¦ Choose the dopant ¦ Elegir el dopante
+Ilustração qualitativa, não um resultado de cálculo. ¦ Qualitative illustration, not a computed result. ¦ Ilustración cualitativa, no un resultado de cálculo.
+Engenheiro físico e mestrando em Física Aplicada na UNILA. Estudo defeitos em hidretos para armazenar hidrogênio, com cálculos ¦ Engineering physicist and MSc student in Applied Physics at UNILA. I study defects in hydrides for hydrogen storage, with ¦ Ingeniero físico y estudiante de maestría en Física Aplicada en la UNILA. Estudio defectos en hidruros para almacenar hidrógeno, con cálculos
+(DFT) e aprendizado de máquina. ¦ (DFT) calculations and machine learning. ¦ (DFT) y aprendizaje automático.
+Conhecer a pesquisa ¦ See the research ¦ Conocer la investigación
+Abrir o BrUMaRe ¦ Open BrUMaRe ¦ Abrir BrUMaRe
+Agora ¦ Now ¦ Ahora
+Mestrado em Física Aplicada ¦ MSc in Applied Physics ¦ Maestría en Física Aplicada
+PPGFISA/UNILA, com bolsa do CNPq. Orientação de J. R. C. Salgado e coorientação de R. S. da Lapa. ¦ PPGFISA/UNILA, with a CNPq scholarship. Advised by J. R. C. Salgado and co-advised by R. S. da Lapa. ¦ PPGFISA/UNILA, con beca del CNPq. Dirigido por J. R. C. Salgado y codirigido por R. S. da Lapa.
+Defeitos substitucionais no MgH₂ ¦ Substitutional defects in MgH₂ ¦ Defectos sustitucionales en el MgH₂
+Cálculos DFT com o CASTEP para entender como dopantes mudam a estabilidade e a liberação de hidrogênio. ¦ DFT calculations with CASTEP to understand how dopants change stability and hydrogen release. ¦ Cálculos DFT con CASTEP para entender cómo los dopantes cambian la estabilidad y la liberación de hidrógeno.
+BrUMaRe 2.0.1 ¦ BrUMaRe 2.0.1 ¦ BrUMaRe 2.0.1
+Software livre que transforma a saída de cálculos DFT em bandas, DOS, mapas de densidade e análise de defeitos. ¦ Free software that turns DFT output into band structures, DOS, density maps and defect analysis. ¦ Software libre que convierte la salida de cálculos DFT en bandas, DOS, mapas de densidad y análisis de defectos.
+Por onde começar ¦ Where to start ¦ Por dónde empezar
+Dopantes no hidreto de magnésio, aprendizado de máquina para novos materiais e exoplanetas. ¦ Dopants in magnesium hydride, machine learning for new materials, and exoplanets. ¦ Dopantes en el hidruro de magnesio, aprendizaje automático para nuevos materiales y exoplanetas.
+Seis simulações interativas: da partícula na caixa à superfície de Fermi. ¦ Six interactive simulations, from the particle in a box to the Fermi surface. ¦ Seis simulaciones interactivas: de la partícula en una caja a la superficie de Fermi.
+BrUMaRe: bandas, DOS, densidade de carga e defeitos a partir de CASTEP, VASP, SIESTA e Quantum ESPRESSO. ¦ BrUMaRe: bands, DOS, charge density and defects from CASTEP, VASP, SIESTA and Quantum ESPRESSO. ¦ BrUMaRe: bandas, DOS, densidad de carga y defectos a partir de CASTEP, VASP, SIESTA y Quantum ESPRESSO.
+Artigos, trabalhos em congressos, TCC, dataset e software, com citações atualizadas. ¦ Papers, conference work, thesis, dataset and software, with up-to-date citations. ¦ Artículos, trabajos en congresos, tesis de grado, dataset y software, con citas actualizadas.
+Formação, iniciação científica, estágio, liderança estudantil e prêmios. ¦ Education, undergraduate research, internship, student leadership and awards. ¦ Formación, iniciación científica, prácticas, liderazgo estudiantil y premios.
+Aberto a colaborações em física computacional, materiais para energia e aprendizado de máquina. ¦ Open to collaborations in computational physics, energy materials and machine learning. ¦ Abierto a colaboraciones en física computacional, materiales para energía y aprendizaje automático.
+Entrar em contato ¦ Get in touch ¦ Ponerse en contacto
+# --- sobre ---
+Física, computação e dados ¦ Physics, computing and data ¦ Física, computación y datos
+Engenheiro físico pela UNILA, mestrando em Física Aplicada com bolsa CNPq. ¦ Engineering physicist from UNILA, MSc student in Applied Physics with a CNPq scholarship. ¦ Ingeniero físico por la UNILA, estudiante de maestría en Física Aplicada con beca del CNPq.
+Retrato de Bruno Macedo ¦ Portrait of Bruno Macedo ¦ Retrato de Bruno Macedo
+Foz do Iguaçu, Paraná ¦ Foz do Iguaçu, Paraná ¦ Foz do Iguaçu, Paraná
+Sou ¦ I am an ¦ Soy
+engenheiro físico pela UNILA ¦ engineering physicist from UNILA ¦ ingeniero físico por la UNILA
+e mestrando em ¦ and an MSc student in ¦ y estudiante de maestría en
+Física Aplicada ¦ Applied Physics ¦ Física Aplicada
+no PPGFISA, com bolsa do CNPq. Meu orientador é o Prof. Dr. José Ricardo Cezar Salgado e o coorientador, o Prof. Dr. Rodrigo Santos da Lapa. ¦ at PPGFISA, with a CNPq scholarship. My advisor is Prof. Dr. José Ricardo Cezar Salgado and my co-advisor is Prof. Dr. Rodrigo Santos da Lapa. ¦ en el PPGFISA, con beca del CNPq. Mi director es el Prof. Dr. José Ricardo Cezar Salgado y el codirector, el Prof. Dr. Rodrigo Santos da Lapa.
+Minha trajetória junta física, computação e dados. Foram ¦ My path brings together physics, computing and data: ¦ Mi trayectoria une física, computación y datos. Fueron
+quatro anos de iniciação científica em ciência de dados e aprendizado de máquina ¦ four years of undergraduate research in data science and machine learning ¦ cuatro años de iniciación científica en ciencia de datos y aprendizaje automático
+e ¦ and ¦ y
+três anos em ciência dos materiais ¦ three years in materials science ¦ tres años en ciencia de materiales
+, com redes neurais profundas e cálculos ¦ , with deep neural networks and ¦ , con redes neuronales profundas y cálculos
+pela teoria do funcional da densidade (DFT). ¦ calculations from density functional theory (DFT). ¦ mediante la teoría del funcional de la densidad (DFT).
+Hoje estudo como dopantes substitucionais mudam a estabilidade, a estrutura eletrônica e a temperatura de liberação de hidrogênio do ¦ Today I study how substitutional dopants change the stability, electronic structure and hydrogen release temperature of ¦ Hoy estudio cómo los dopantes sustitucionales cambian la estabilidad, la estructura electrónica y la temperatura de liberación de hidrógeno del
+, um dos candidatos para armazenar hidrogênio no estado sólido. Para analisar esses cálculos criei o ¦ , a candidate for solid-state hydrogen storage. To analyse these calculations I created ¦ , uno de los candidatos para almacenar hidrógeno en estado sólido. Para analizar estos cálculos creé
+, um software livre que hoje lê CASTEP, VASP, SIESTA e Quantum ESPRESSO. ¦ , free software that now reads CASTEP, VASP, SIESTA and Quantum ESPRESSO. ¦ , un software libre que hoy lee CASTEP, VASP, SIESTA y Quantum ESPRESSO.
+Fui monitor de Cálculo, Matemática Básica e Física Geral, presidi o Centro Acadêmico de Engenharia Física (CAENFIS) e coordenei projetos de extensão em eletroquímica, um deles premiado pelo CREA-PR em 2023. ¦ I was a teaching assistant in Calculus, Basic Mathematics and General Physics, president of the Engineering Physics student association (CAENFIS), and coordinated outreach projects in electrochemistry, one of them awarded by CREA-PR in 2023. ¦ Fui monitor de Cálculo, Matemática Básica y Física General, presidí el Centro Académico de Ingeniería Física (CAENFIS) y coordiné proyectos de extensión en electroquímica, uno de ellos premiado por el CREA-PR en 2023.
+Ferramentas do dia a dia ¦ Everyday tools ¦ Herramientas del día a día
+Física computacional ¦ Computational physics ¦ Física computacional
+com CASTEP (PBE, pseudopotenciais ultrassuaves) ¦ with CASTEP (PBE, ultrasoft pseudopotentials) ¦ con CASTEP (PBE, pseudopotenciales ultrasuaves)
+Estrutura de bandas, DOS, densidade de carga e cargas de Bader ¦ Band structure, DOS, charge density and Bader charges ¦ Estructura de bandas, DOS, densidad de carga y cargas de Bader
+Termodinâmica de hidretos e defeitos ¦ Thermodynamics of hydrides and defects ¦ Termodinámica de hidruros y defectos
+Análise de dados de VASP, SIESTA e Quantum ESPRESSO ¦ Analysis of VASP, SIESTA and Quantum ESPRESSO data ¦ Análisis de datos de VASP, SIESTA y Quantum ESPRESSO
+Aprendizado de máquina ¦ Machine learning ¦ Aprendizaje automático
+e TensorFlow/Keras ¦ and TensorFlow/Keras ¦ y TensorFlow/Keras
+, LightGBM e XGBoost ¦ , LightGBM and XGBoost ¦ , LightGBM y XGBoost
+Séries temporais e curvas de luz ¦ Time series and light curves ¦ Series temporales y curvas de luz
+Bases de materiais (C2DB, CMR) ¦ Materials databases (C2DB, CMR) ¦ Bases de datos de materiales (C2DB, CMR)
+Programação ¦ Programming ¦ Programación
+C e C++ para firmware ¦ C and C++ for firmware ¦ C y C++ para firmware
+JavaScript e desenvolvimento web ¦ JavaScript and web development ¦ JavaScript y desarrollo web
+Java, PHP, R e LaTeX ¦ Java, PHP, R and LaTeX ¦ Java, PHP, R y LaTeX
+Comunidade e idiomas ¦ Community and languages ¦ Comunidad e idiomas
+Sociedades ¦ Societies ¦ Sociedades
+Sociedade Brasileira de Física ¦ Brazilian Physical Society ¦ Sociedad Brasileña de Física
+Sociedade Astronômica Brasileira ¦ Brazilian Astronomical Society ¦ Sociedad Astronómica Brasileña
+Idiomas ¦ Languages ¦ Idiomas
+Português ¦ Portuguese ¦ Portugués
+, nativo ¦ , native ¦ , nativo
+Inglês ¦ English ¦ Inglés
+Espanhol ¦ Spanish ¦ Español
+Revisão ¦ Peer review ¦ Revisión
+# --- pesquisa ---
+Linhas de pesquisa ¦ Research lines ¦ Líneas de investigación
+Três frentes ligadas por simulação, dados e física da matéria condensada. ¦ Three fronts connected by simulation, data and condensed matter physics. ¦ Tres frentes unidos por simulación, datos y física de la materia condensada.
+Defeitos no hidreto de magnésio ¦ Defects in magnesium hydride ¦ Defectos en el hidruro de magnesio
+O MgH₂ guarda 7,6 % de hidrogênio em massa, mas só o libera acima de 300 °C. No mestrado calculo, com DFT, como trocar um átomo de Mg por um metal de transição muda a rede, a estrutura eletrônica e a energia de formação do hidreto, e com isso a temperatura de dessorção. ¦ MgH₂ stores 7.6 wt% hydrogen but only releases it above 300 °C. In my MSc I use DFT to calculate how replacing a Mg atom with a transition metal changes the lattice, the electronic structure and the formation energy of the hydride, and with them the desorption temperature. ¦ El MgH₂ guarda 7,6 % de hidrógeno en masa, pero solo lo libera por encima de 300 °C. En la maestría calculo, con DFT, cómo cambiar un átomo de Mg por un metal de transición modifica la red, la estructura electrónica y la energía de formación del hidruro, y con ello la temperatura de desorción.
+Equações de Kohn–Sham, resolvidas para supercélulas de 162 átomos. ¦ Kohn–Sham equations, solved for 162-atom supercells. ¦ Ecuaciones de Kohn–Sham, resueltas para superceldas de 162 átomos.
+A diferença de densidade mostra para onde os elétrons vão quando o dopante entra. ¦ The density difference shows where the electrons go when the dopant comes in. ¦ La diferencia de densidad muestra adónde van los electrones cuando entra el dopante.
+Mestrado e TCC ¦ MSc and undergraduate thesis ¦ Maestría y tesis de grado
+Supercélula 3×3×3 ¦ 3×3×3 supercell ¦ Supercelda 3×3×3
+Armazenamento de hidrogênio ¦ Hydrogen storage ¦ Almacenamiento de hidrógeno
+Supercélula de MgH₂ com um dopante; arraste para girar ¦ MgH₂ supercell with one dopant; drag to rotate ¦ Supercelda de MgH₂ con un dopante; arrastre para girar
+MgH₂ rutilo com um dopante no lugar de um Mg. Arraste para girar. ¦ Rutile MgH₂ with a dopant on a Mg site. Drag to rotate. ¦ MgH₂ rutilo con un dopante en lugar de un Mg. Arrastre para girar.
+dopante X ¦ dopant X ¦ dopante X
+Aprendizado de máquina para novos materiais ¦ Machine learning for new materials ¦ Aprendizaje automático para nuevos materiales
+Com bases abertas de materiais bidimensionais (C2DB e CMR), treino modelos para prever estabilidade termodinâmica, energia de formação e gap de banda antes de gastar horas de DFT. Também estudo redes neurais para classificar materiais por espectroscopia Raman. ¦ Using open databases of two-dimensional materials (C2DB and CMR), I train models that predict thermodynamic stability, formation energy and band gap before spending hours of DFT. I also study neural networks that classify materials from Raman spectra. ¦ Con bases abiertas de materiales bidimensionales (C2DB y CMR), entreno modelos para predecir estabilidad termodinámica, energía de formación y gap de banda antes de gastar horas de DFT. También estudio redes neuronales para clasificar materiales por espectroscopía Raman.
+Iniciação científica CNPq ¦ CNPq undergraduate research ¦ Iniciación científica CNPq
+Menção honrosa SIEPE 2024 e 2025 ¦ Honourable mention, SIEPE 2024 and 2025 ¦ Mención honorífica SIEPE 2024 y 2025
+Rede neural ligando descritores de materiais a propriedades ¦ Neural network linking material descriptors to properties ¦ Red neuronal que une descriptores de materiales a propiedades
+descritores ¦ descriptors ¦ descriptores
+Da composição e estrutura às propriedades: energia de formação e gap. ¦ From composition and structure to properties: formation energy and band gap. ¦ De la composición y estructura a las propiedades: energía de formación y gap.
+Exoplanetas em curvas de luz ¦ Exoplanets in light curves ¦ Exoplanetas en curvas de luz
+Quando um planeta passa na frente da estrela, o brilho cai um pouco. Processei automaticamente curvas de luz do telescópio Kepler e comparei 16 algoritmos de aprendizado de máquina para reconhecer esse sinal; o LightGBM chegou a 82,92 % de acurácia. O conjunto de dados está aberto no ¦ When a planet passes in front of its star, the brightness drops slightly. I automatically processed Kepler light curves and compared 16 machine learning algorithms to recognise this signal; LightGBM reached 82.92 % accuracy. The dataset is open on ¦ Cuando un planeta pasa frente a su estrella, el brillo baja un poco. Procesé automáticamente curvas de luz del telescopio Kepler y comparé 16 algoritmos de aprendizaje automático para reconocer esa señal; LightGBM llegó a 82,92 % de exactitud. El conjunto de datos está abierto en
+A profundidade do trânsito dá o raio do planeta em relação ao da estrela. ¦ The transit depth gives the planet's radius relative to the star's. ¦ La profundidad del tránsito da el radio del planeta en relación con el de la estrella.
+Revista Brasileira de Iniciação Científica, 2024 ¦ Revista Brasileira de Iniciação Científica, 2024 ¦ Revista Brasileira de Iniciação Científica, 2024
+Séries temporais ¦ Time series ¦ Series temporales
+Curva de luz com a queda de brilho de um trânsito ¦ Light curve with the brightness dip of a transit ¦ Curva de luz con la caída de brillo de un tránsito
+Esquema de uma curva de luz com trânsito. ¦ Sketch of a light curve with a transit. ¦ Esquema de una curva de luz con tránsito.
+tempo ¦ time ¦ tiempo
+# --- laboratório ---
+Simulações que rodam no navegador. Mexa nos controles e veja a física responder. ¦ Simulations that run in your browser. Move the controls and watch the physics respond. ¦ Simulaciones que se ejecutan en el navegador. Mueva los controles y vea responder a la física.
+Simulações ¦ Simulations ¦ Simulaciones
+Partícula na caixa ¦ Particle in a box ¦ Partícula en una caja
+Átomo de hidrogênio ¦ Hydrogen atom ¦ Átomo de hidrógeno
+Tunelamento ¦ Tunnelling ¦ Efecto túnel
+Cadeia SSH ¦ SSH chain ¦ Cadena SSH
+Superfície de Fermi ¦ Fermi surface ¦ Superficie de Fermi
+Trânsito de exoplaneta ¦ Exoplanet transit ¦ Tránsito de exoplaneta
+Função de onda e densidade de probabilidade na caixa ¦ Wave function and probability density in the box ¦ Función de onda y densidad de probabilidad en la caja
+Confinada entre duas paredes, a partícula só aceita energias discretas. Aumente ¦ Trapped between two walls, the particle only accepts discrete energies. Increase ¦ Confinada entre dos paredes, la partícula solo acepta energías discretas. Aumente
+e veja os nós surgirem; ligue a superposição para ver a densidade oscilar no tempo. ¦ and watch the nodes appear; turn on the superposition to see the density oscillate in time. ¦ y vea aparecer los nodos; active la superposición para ver la densidad oscilar en el tiempo.
+nível ¦ level ¦ nivel
+superposição de ¦ superposition of ¦ superposición de
+nós ¦ nodes ¦ nodos
+a densidade oscila com período ¦ the density oscillates with period ¦ la densidad oscila con período
+estado estacionário: |ψ|² não muda com o tempo ¦ stationary state: |ψ|² does not change in time ¦ estado estacionario: |ψ|² no cambia con el tiempo
+Níveis de energia do hidrogênio e linha espectral ¦ Hydrogen energy levels and spectral line ¦ Niveles de energía del hidrógeno y línea espectral
+Quando o elétron desce de nível, emite um fóton com a energia exata da diferença. Escolha os níveis e veja a cor da linha. ¦ When the electron drops to a lower level, it emits a photon with exactly the energy difference. Pick the levels and see the colour of the line. ¦ Cuando el electrón baja de nivel, emite un fotón con la energía exacta de la diferencia. Elija los niveles y vea el color de la línea.
+nível inicial ¦ initial level ¦ nivel inicial
+nível final ¦ final level ¦ nivel final
+ionização (0 eV) ¦ ionisation (0 eV) ¦ ionización (0 eV)
+ultravioleta, fora do visível ← ¦ ultraviolet, outside the visible ← ¦ ultravioleta, fuera del visible ←
+→ infravermelho, fora do visível ¦ → infrared, outside the visible ¦ → infrarrojo, fuera del visible
+espectro visível (linhas da série de Balmer marcadas) ¦ visible spectrum (Balmer lines marked) ¦ espectro visible (líneas de la serie de Balmer marcadas)
+série de ¦ series: ¦ serie de
+visível ¦ visible ¦ visible
+ultravioleta ¦ ultraviolet ¦ ultravioleta
+infravermelho ¦ infrared ¦ infrarrojo
+Pacote de onda incidindo numa barreira de potencial ¦ Wave packet hitting a potential barrier ¦ Paquete de ondas que incide en una barrera de potencial
+Um pacote de onda gaussiano encontra uma barreira mais alta que a sua energia. Parte dele atravessa, o que é impossível na física clássica. A equação de Schrödinger é resolvida passo a passo (Crank–Nicolson). ¦ A Gaussian wave packet meets a barrier higher than its energy. Part of it gets through, which is impossible in classical physics. The Schrödinger equation is solved step by step (Crank–Nicolson). ¦ Un paquete de ondas gaussiano encuentra una barrera más alta que su energía. Parte de él la atraviesa, lo que es imposible en la física clásica. La ecuación de Schrödinger se resuelve paso a paso (Crank–Nicolson).
+energia do pacote ¦ packet energy ¦ energía del paquete
+altura da barreira ¦ barrier height ¦ altura de la barrera
+largura da barreira ¦ barrier width ¦ ancho de la barrera
+Lançar o pacote de novo ¦ Launch the packet again ¦ Lanzar el paquete otra vez
+linha clara: Re ψ ¦ light line: Re ψ ¦ línea clara: Re ψ
+transmitido agora ¦ transmitted now ¦ transmitido ahora
+refletido agora ¦ reflected now ¦ reflejado ahora
+onda plana com a mesma energia ¦ plane wave with the same energy ¦ onda plana con la misma energía
+E < V₀: classicamente o pacote seria todo refletido ¦ E < V₀: classically the whole packet would be reflected ¦ E < V₀: clásicamente el paquete se reflejaría por completo
+E ≥ V₀: classicamente passaria inteiro ¦ E ≥ V₀: classically it would pass through entirely ¦ E ≥ V₀: clásicamente pasaría por completo
+Bandas e densidade de estados da cadeia SSH ¦ Bands and density of states of the SSH chain ¦ Bandas y densidad de estados de la cadena SSH
+Uma cadeia de átomos com ligações alternadas, fortes e fracas (modelo de Su–Schrieffer–Heeger, do poliacetileno). A alternância abre um gap; quando a ligação entre células vence, a fase é topológica e surgem estados de borda. ¦ A chain of atoms with alternating strong and weak bonds (the Su–Schrieffer–Heeger model of polyacetylene). The alternation opens a gap; when the bond between cells wins, the phase is topological and edge states appear. ¦ Una cadena de átomos con enlaces alternados, fuertes y débiles (modelo de Su–Schrieffer–Heeger, del poliacetileno). La alternancia abre un gap; cuando gana el enlace entre celdas, la fase es topológica y aparecen estados de borde.
+ligação dentro da célula ¦ bond within the cell ¦ enlace dentro de la celda
+ligação entre células ¦ bond between cells ¦ enlace entre celdas
+gap ¦ gap ¦ gap
+sem gap: metal (ponto crítico da transição) ¦ no gap: metal (critical point of the transition) ¦ sin gap: metal (punto crítico de la transición)
+fase topológica: número de enrolamento W = 1, estados de borda em E = 0 ¦ topological phase: winding number W = 1, edge states at E = 0 ¦ fase topológica: número de enrollamiento W = 1, estados de borde en E = 0
+fase trivial: W = 0, sem estados de borda ¦ trivial phase: W = 0, no edge states ¦ fase trivial: W = 0, sin estados de borde
+Superfície de Fermi da rede quadrada e densidade de estados ¦ Fermi surface of the square lattice and density of states ¦ Superficie de Fermi de la red cuadrada y densidad de estados
+Elétrons numa rede quadrada, no modelo ¦ Electrons on a square lattice, described with ¦ Electrones en una red cuadrada, en el modelo
+tight-binding ¦ tight-binding ¦ tight-binding
+: os estados com energia abaixo do potencial químico μ ficam ocupados; a fronteira é a superfície de Fermi. Em meia banda aparece a singularidade de van Hove. ¦ : states with energy below the chemical potential μ are occupied; the boundary is the Fermi surface. At half filling the van Hove singularity appears. ¦ : los estados con energía por debajo del potencial químico μ están ocupados; la frontera es la superficie de Fermi. A media banda aparece la singularidad de van Hove.
+potencial químico μ/ ¦ chemical potential μ/ ¦ potencial químico μ/
+segundos vizinhos ¦ second neighbours ¦ segundos vecinos
+densidade de estados ¦ density of states ¦ densidad de estados
+ocupação ¦ filling ¦ ocupación
+elétrons por sítio ¦ electrons per site ¦ electrones por sitio
+banda vazia: isolante ¦ empty band: insulator ¦ banda vacía: aislante
+banda cheia: isolante ¦ full band: insulator ¦ banda llena: aislante
+meia banda: superfície de Fermi quadrada e singularidade de van Hove ¦ half filling: square Fermi surface and van Hove singularity ¦ media banda: superficie de Fermi cuadrada y singularidad de van Hove
+superfície fechada em torno de Γ: elétrons ¦ closed surface around Γ: electron-like ¦ superficie cerrada alrededor de Γ: electrones
+superfície fechada em torno de M: buracos ¦ closed surface around M: hole-like ¦ superficie cerrada alrededor de M: huecos
+Estrela, planeta em trânsito e curva de luz ¦ Star, transiting planet and light curve ¦ Estrella, planeta en tránsito y curva de luz
+Quando o planeta passa na frente da estrela, o brilho cai. É o sinal que o Kepler registrou e que os algoritmos de aprendizado de máquina aprendem a reconhecer. ¦ When the planet passes in front of the star, the brightness drops. This is the signal Kepler recorded and that machine learning algorithms learn to recognise. ¦ Cuando el planeta pasa frente a la estrella, el brillo baja. Es la señal que registró el Kepler y que los algoritmos de aprendizaje automático aprenden a reconocer.
+período (s) ¦ period (s) ¦ período (s)
+parâmetro de impacto ¦ impact parameter ¦ parámetro de impacto
+ruído fotométrico ¦ photometric noise ¦ ruido fotométrico
+fluxo relativo ¦ relative flux ¦ flujo relativo
+tempo → ¦ time → ¦ tiempo →
+profundidade ¦ depth ¦ profundidad
+estrela como o Sol ¦ Sun-like star ¦ estrella como el Sol
+fluxo agora ¦ flux now ¦ flujo ahora
+# --- software ---
+Brillouin-zone Utilities for Materials Research: do arquivo do cálculo à figura do artigo. ¦ Brillouin-zone Utilities for Materials Research: from the calculation file to the paper figure. ¦ Brillouin-zone Utilities for Materials Research: del archivo del cálculo a la figura del artículo.
+BrUMaRe · Bruno H. D. Macedo ¦ BrUMaRe · Bruno H. D. Macedo ¦ BrUMaRe · Bruno H. D. Macedo
+O BrUMaRe nasceu para analisar os meus cálculos de MgH₂ e virou uma ferramenta geral. Você arrasta os arquivos de saída e ele gera as figuras e as análises, sem instalar nada no navegador, ou em lote pela linha de comando num cluster. ¦ BrUMaRe started as a way to analyse my MgH₂ calculations and became a general tool. Drag in the output files and it produces the figures and analyses, with nothing to install in the browser, or in batch from the command line on a cluster. ¦ BrUMaRe nació para analizar mis cálculos de MgH₂ y se convirtió en una herramienta general. Usted arrastra los archivos de salida y genera las figuras y los análisis, sin instalar nada en el navegador, o en lote desde la línea de comandos en un clúster.
+A energia de Fermi nunca é recalculada: o programa usa a que o código DFT escreveu. Cada número que aparece na tela pode ser conferido nos arquivos exportados. ¦ The Fermi energy is never recomputed: the program uses the value the DFT code wrote. Every number on screen can be checked in the exported files. ¦ La energía de Fermi nunca se recalcula: el programa usa la que escribió el código DFT. Cada número en pantalla se puede verificar en los archivos exportados.
+Abrir o BrUMaRe no navegador ¦ Open BrUMaRe in the browser ¦ Abrir BrUMaRe en el navegador
+Baixar para Windows ¦ Download for Windows ¦ Descargar para Windows
+Bandas, DOS e PDOS ¦ Bands, DOS and PDOS ¦ Bandas, DOS y PDOS
+Spin up e down, bandas projetadas e correção de gap. ¦ Spin up and down, projected bands and gap correction. ¦ Espín arriba y abajo, bandas proyectadas y corrección del gap.
+Densidade de carga ¦ Charge density ¦ Densidad de carga
+Mapas 2D em qualquer plano (h k l), isosuperfícies 3D e cargas de Bader. ¦ 2D maps on any (h k l) plane, 3D isosurfaces and Bader charges. ¦ Mapas 2D en cualquier plano (h k l), isosuperficies 3D y cargas de Bader.
+Diferença de densidade ¦ Density difference ¦ Diferencia de densidad
+Δρ entre puro e defeito, com checagem de célula e geometria. ¦ Δρ between pristine and defect, with cell and geometry checks. ¦ Δρ entre puro y defecto, con verificación de celda y geometría.
+Defeitos e termodinâmica ¦ Defects and thermodynamics ¦ Defectos y termodinámica
+Vizinhos, distorção, energia de formação e temperatura de dessorção. ¦ Neighbours, distortion, formation energy and desorption temperature. ¦ Vecinos, distorsión, energía de formación y temperatura de desorción.
+Zona de Brillouin ¦ Brillouin zone ¦ Zona de Brillouin
+As 14 redes de Bravais, grupo espacial e caminho k. ¦ All 14 Bravais lattices, space group and k-path. ¦ Las 14 redes de Bravais, grupo espacial y camino k.
+Figuras para artigo ¦ Publication figures ¦ Figuras para artículo
+PNG a 600 dpi, PDF, SVG e TIFF, em seis idiomas. ¦ PNG at 600 dpi, PDF, SVG and TIFF, in six languages. ¦ PNG a 600 dpi, PDF, SVG y TIFF, en seis idiomas.
+Ficha do programa ¦ Program facts ¦ Ficha del programa
+Versão ¦ Version ¦ Versión
+Licença ¦ Licence ¦ Licencia
+Programas ¦ Codes ¦ Programas
+Onde roda ¦ Runs on ¦ Dónde funciona
+Navegador, Python (Linux e cluster), Windows ¦ Browser, Python (Linux and clusters), Windows ¦ Navegador, Python (Linux y clúster), Windows
+Testes ¦ Tests ¦ Pruebas
+83 testes automáticos e comparação com pymatgen, sumo, sisl, cclib e pybader ¦ 83 automated tests and comparison with pymatgen, sumo, sisl, cclib and pybader ¦ 83 pruebas automáticas y comparación con pymatgen, sumo, sisl, cclib y pybader
+Um exemplo real ¦ A real example ¦ Un ejemplo real
+Densidade de carga do MgH₂ com um átomo de Fe, no plano (110) que passa pelo dopante, gerada pelo BrUMaRe a partir de um CHGCAR de 162 átomos. ¦ Charge density of MgH₂ with one Fe atom, on the (110) plane through the dopant, produced by BrUMaRe from a 162-atom CHGCAR. ¦ Densidad de carga del MgH₂ con un átomo de Fe, en el plano (110) que pasa por el dopante, generada por BrUMaRe a partir de un CHGCAR de 162 átomos.
+Mapa de densidade de carga do MgH₂ com Fe no plano (110) ¦ Charge density map of MgH₂ with Fe on the (110) plane ¦ Mapa de densidad de carga del MgH₂ con Fe en el plano (110)
+Documentação ¦ Documentation ¦ Documentación
+Tutorial ¦ Tutorial ¦ Tutorial
+Passo a passo com os arquivos de exemplo. ¦ Step by step with the example files. ¦ Paso a paso con los archivos de ejemplo.
+Manual do usuário ¦ User manual ¦ Manual del usuario
+Todas as abas, opções e a linha de comando. ¦ Every tab, option and the command line. ¦ Todas las pestañas, opciones y la línea de comandos.
+Teoria ¦ Theory ¦ Teoría
+As fórmulas de cada análise, com referências. ¦ The formulas behind each analysis, with references. ¦ Las fórmulas de cada análisis, con referencias.
+Como funciona ¦ How it works ¦ Cómo funciona
+Leitores, modelo de dados e validação. ¦ Readers, data model and validation. ¦ Lectores, modelo de datos y validación.
+Como foi feito ¦ How it was made ¦ Cómo se hizo
+História e decisões de projeto. ¦ History and design decisions. ¦ Historia y decisiones de diseño.
+Como citar ¦ How to cite ¦ Cómo citar
+Arquivo BibTeX com a referência. ¦ BibTeX file with the reference. ¦ Archivo BibTeX con la referencia.
+Tutorial em outros idiomas: ¦ Tutorial in other languages: ¦ Tutorial en otros idiomas:
+CapivaTech ¦ CapivaTech ¦ CapivaTech
+Grupo sem fins lucrativos de ex-alunos da UNILA que resolve problemas da academia e da sociedade com programação, IoT e IA. ¦ A non-profit group of UNILA alumni that solves problems for academia and society with programming, IoT and AI. ¦ Grupo sin fines de lucro de exalumnos de la UNILA que resuelve problemas de la academia y la sociedad con programación, IoT e IA.
+Conhecer a CapivaTech ¦ Visit CapivaTech ¦ Conocer CapivaTech
+# --- trajetória ---
+Formação, pesquisa, liderança estudantil e reconhecimentos, de 2020 até hoje. ¦ Education, research, student leadership and recognition, from 2020 to today. ¦ Formación, investigación, liderazgo estudiantil y reconocimientos, de 2020 hasta hoy.
+Linha do tempo ¦ Timeline ¦ Línea de tiempo
+formação, pesquisa e trabalho ¦ education, research and work ¦ formación, investigación y trabajo
+prêmios ¦ awards ¦ premios
+2026 – hoje ¦ 2026 – present ¦ 2026 – hoy
+2023 – hoje ¦ 2023 – present ¦ 2023 – hoy
+Mestrado em Física Aplicada, UNILA ¦ MSc in Applied Physics, UNILA ¦ Maestría en Física Aplicada, UNILA
+Bolsa do CNPq. Projeto: influência de defeitos substitucionais no MgH₂, uma abordagem ¦ CNPq scholarship. Project: influence of substitutional defects in MgH₂, an ¦ Beca del CNPq. Proyecto: influencia de defectos sustitucionales en el MgH₂, un enfoque
+. Orientação de J. R. C. Salgado e coorientação de R. S. da Lapa. ¦ approach. Advised by J. R. C. Salgado and co-advised by R. S. da Lapa. ¦ . Dirigido por J. R. C. Salgado y codirigido por R. S. da Lapa.
+Ciência dos materiais com DFT e aprendizado profundo ¦ Materials science with DFT and deep learning ¦ Ciencia de materiales con DFT y aprendizaje profundo
+Cálculos ¦ ¦ Cálculos
+com o CASTEP e redes neurais aplicadas a novos materiais: dopantes no MgH₂, materiais 2D e espectroscopia Raman. Desenvolvimento do BrUMaRe. ¦ calculations with CASTEP and neural networks applied to new materials: dopants in MgH₂, 2D materials and Raman spectroscopy. Development of BrUMaRe. ¦ con CASTEP y redes neuronales aplicadas a nuevos materiales: dopantes en el MgH₂, materiales 2D y espectroscopía Raman. Desarrollo de BrUMaRe.
+Menções honrosas e 3º lugar no concurso de pontes ¦ Honourable mentions and 3rd place in the bridge contest ¦ Menciones honoríficas y 3er lugar en el concurso de puentes
+Menção honrosa no PPGFISA e no SIEPE 2025; 3º lugar no 5º Concurso de Pontes de Macarrão da UNILA; curso de Density Functional Theory da École Polytechnique (25 h). ¦ Honourable mentions at PPGFISA and SIEPE 2025; 3rd place in UNILA's 5th Spaghetti Bridge Contest; Density Functional Theory course from École Polytechnique (25 h). ¦ Mención honorífica en el PPGFISA y en el SIEPE 2025; 3er lugar en el 5.º Concurso de Puentes de Fideos de la UNILA; curso de Density Functional Theory de la École Polytechnique (25 h).
+Estágio em firmware para conversores de potência ¦ Firmware internship for power converters ¦ Prácticas en firmware para convertidores de potencia
+Algoritmos de controle e acionamento, controlador de carga, forno de soldagem de placas e datalogger com interface de análise, em C e C++. ¦ Control and drive algorithms, a charge controller, a PCB reflow oven and a datalogger with an analysis interface, in C and C++. ¦ Algoritmos de control y accionamiento, controlador de carga, horno de soldadura de placas y datalogger con interfaz de análisis, en C y C++.
+Menção honrosa no SIEPE 2024 ¦ Honourable mention at SIEPE 2024 ¦ Mención honorífica en el SIEPE 2024
+Algoritmos de aprendizado de máquina para ajudar a prever novos materiais 2D. ¦ Machine learning algorithms to help predict new 2D materials. ¦ Algoritmos de aprendizaje automático para ayudar a predecir nuevos materiales 2D.
+Melhor projeto de extensão, CREA-PR ¦ Best outreach project, CREA-PR ¦ Mejor proyecto de extensión, CREA-PR
+“A eletroquímica ao alcance da sociedade”, que levou experimentos de pilhas e baterias para escolas. ¦ “Electrochemistry within society's reach”, which brought battery and cell experiments to schools. ¦ “La electroquímica al alcance de la sociedad”, que llevó experimentos de pilas y baterías a las escuelas.
+Menções honrosas no SIEPE 2022 ¦ Honourable mentions at SIEPE 2022 ¦ Menciones honoríficas en el SIEPE 2022
+Exoplanetas com aprendizado de máquina e eletroquímica ao alcance da sociedade. ¦ Exoplanets with machine learning, and electrochemistry within society's reach. ¦ Exoplanetas con aprendizaje automático y electroquímica al alcance de la sociedad.
+Vice-presidente e presidente do CAENFIS ¦ Vice-president and president of CAENFIS ¦ Vicepresidente y presidente del CAENFIS
+Centro Acadêmico de Engenharia Física, colegiado do curso e representação discente no CONSUNI-ILACVN. ¦ Engineering Physics student association, course board and student representative on CONSUNI-ILACVN. ¦ Centro Académico de Ingeniería Física, consejo de la carrera y representación estudiantil en el CONSUNI-ILACVN.
+Iniciação científica em ciência de dados, LACA ¦ Undergraduate research in data science, LACA ¦ Iniciación científica en ciencia de datos, LACA
+Quatro anos com bolsas da Fundação Araucária e do CNPq: exoplanetas em curvas de luz, mineração de séries temporais e previsão de materiais. ¦ Four years with scholarships from Fundação Araucária and CNPq: exoplanets in light curves, time-series mining and materials prediction. ¦ Cuatro años con becas de la Fundação Araucária y del CNPq: exoplanetas en curvas de luz, minería de series temporales y predicción de materiales.
+Monitoria ¦ Teaching assistant ¦ Monitoría
+Matemática Básica, Cálculo 1, Física Geral para Biologia e Física Geral 1. ¦ Basic Mathematics, Calculus 1, General Physics for Biology and General Physics 1. ¦ Matemática Básica, Cálculo 1, Física General para Biología y Física General 1.
+Engenharia Física, UNILA ¦ Engineering Physics, UNILA ¦ Ingeniería Física, UNILA
+TCC sobre defeitos substitucionais no MgH₂ com DFT, orientado por Rodrigo Santos da Lapa. ¦ Undergraduate thesis on substitutional defects in MgH₂ with DFT, advised by Rodrigo Santos da Lapa. ¦ Tesis de grado sobre defectos sustitucionales en el MgH₂ con DFT, dirigida por Rodrigo Santos da Lapa.
+Prêmios ¦ Awards ¦ Premios
+Menção honrosa, PPGFISA UNILA: MgH₂ ¦ Honourable mention, PPGFISA UNILA: MgH₂ ¦ Mención honorífica, PPGFISA UNILA: MgH₂
+Menção honrosa, SIEPE 2025: aprendizado de máquina para prever materiais ¦ Honourable mention, SIEPE 2025: machine learning to predict materials ¦ Mención honorífica, SIEPE 2025: aprendizaje automático para predecir materiales
+3º lugar, 5º Concurso de Pontes de Macarrão da UNILA ¦ 3rd place, UNILA's 5th Spaghetti Bridge Contest ¦ 3er lugar, 5.º Concurso de Puentes de Fideos de la UNILA
+Menção honrosa, SIEPE 2024: aprendizado de máquina para prever materiais ¦ Honourable mention, SIEPE 2024: machine learning to predict materials ¦ Mención honorífica, SIEPE 2024: aprendizaje automático para predecir materiales
+Melhores projetos de extensão universitária, CREA-PR ¦ Best university outreach projects, CREA-PR ¦ Mejores proyectos de extensión universitaria, CREA-PR
+Menções honrosas, SIEPE 2022: exoplanetas e eletroquímica ¦ Honourable mentions, SIEPE 2022: exoplanets and electrochemistry ¦ Menciones honoríficas, SIEPE 2022: exoplanetas y electroquímica
+Extensão ¦ Outreach ¦ Extensión
+Eletroquímica ao alcance de toda a sociedade, SETI/PR, 2025–2026 ¦ Electrochemistry within everyone's reach, SETI/PR, 2025–2026 ¦ Electroquímica al alcance de toda la sociedad, SETI/PR, 2025–2026
+Comprimento de onda na síntese de nanopartículas de prata, 2022–2023 ¦ Wavelength in the synthesis of silver nanoparticles, 2022–2023 ¦ Longitud de onda en la síntesis de nanopartículas de plata, 2022–2023
+Elementos teóricos para o uso de VANTs, coordenação, 2022 ¦ Theoretical elements for the use of drones, coordinator, 2022 ¦ Elementos teóricos para el uso de VANT, coordinación, 2022
+A eletroquímica está em suas mãos, 2021–2022 ¦ Electrochemistry is in your hands, 2021–2022 ¦ La electroquímica está en sus manos, 2021–2022
+Divulgação científica: @iciencia e Integração da Ciência, 2020 ¦ Science communication: @iciencia and Integração da Ciência, 2020 ¦ Divulgación científica: @iciencia e Integração da Ciência, 2020
+Formação complementar ¦ Further training ¦ Formación complementaria
+Python, partes 1 e 2, IEA-USP ¦ Python, parts 1 and 2, IEA-USP ¦ Python, partes 1 y 2, IEA-USP
+Materiais funcionais e teoria de cordas, UNILA, 2024 ¦ Functional materials and string theory, UNILA, 2024 ¦ Materiales funcionales y teoría de cuerdas, UNILA, 2024
+Álgebra linear (edX) e computação gráfica (SAGA) ¦ Linear algebra (edX) and computer graphics (SAGA) ¦ Álgebra lineal (edX) y computación gráfica (SAGA)
+# --- produção ---
+Produção científica ¦ Scientific output ¦ Producción científica
+Artigos, congressos, TCC, dataset e software. ¦ Papers, conferences, thesis, dataset and software. ¦ Artículos, congresos, tesis de grado, dataset y software.
+citações (Google Acadêmico) ¦ citations (Google Scholar) ¦ citas (Google Académico)
+índice h ¦ h-index ¦ índice h
+citações (OpenAlex) ¦ citations (OpenAlex) ¦ citas (OpenAlex)
+As citações são atualizadas toda semana. ¦ Citations are updated every week. ¦ Las citas se actualizan cada semana.
+Atualizado em ¦ Updated on ¦ Actualizado el
+citado ¦ cited ¦ citado
+Perfis: ¦ Profiles: ¦ Perfiles:
+Google Acadêmico ¦ Google Scholar ¦ Google Académico
+Filtrar por tipo ¦ Filter by type ¦ Filtrar por tipo
+Todas ¦ All ¦ Todas
+Artigos ¦ Papers ¦ Artículos
+Congressos ¦ Conferences ¦ Congresos
+TCC ¦ Thesis ¦ Tesis de grado
+Dataset ¦ Dataset ¦ Dataset
+Artigo ¦ Paper ¦ Artículo
+Congresso ¦ Conference ¦ Congreso
+Sobre o programa ¦ About the program ¦ Sobre el programa
+Ler o artigo ¦ Read the paper ¦ Leer el artículo
+Macedo, B. H. D. Software livre (navegador, Python e Windows), versão 2.0.1. ¦ Macedo, B. H. D. Free software (browser, Python and Windows), version 2.0.1. ¦ Macedo, B. H. D. Software libre (navegador, Python y Windows), versión 2.0.1.
+Macedo, B. H. D. Trabalho de Conclusão de Curso, Engenharia Física, UNILA. Orientação de R. S. da Lapa. ¦ Macedo, B. H. D. Undergraduate thesis, Engineering Physics, UNILA. Advisor: R. S. da Lapa. ¦ Macedo, B. H. D. Tesis de grado, Ingeniería Física, UNILA. Director: R. S. da Lapa.
+Dourado Macedo, B. H.; Zalewski, W. Mendeley Data, v3. Curvas de luz do Kepler (Lightkurve, fluxo PDCSAP) prontas para aprendizado de máquina. ¦ Dourado Macedo, B. H.; Zalewski, W. Mendeley Data, v3. Kepler light curves (Lightkurve, PDCSAP flux) ready for machine learning. ¦ Dourado Macedo, B. H.; Zalewski, W. Mendeley Data, v3. Curvas de luz del Kepler (Lightkurve, flujo PDCSAP) listas para aprendizaje automático.
+# --- contato ---
+Vamos conversar? ¦ Let's talk ¦ ¿Hablamos?
+Aberto a colaborações em física computacional, ciência de materiais e aprendizado de máquina. ¦ Open to collaborations in computational physics, materials science and machine learning. ¦ Abierto a colaboraciones en física computacional, ciencia de materiales y aprendizaje automático.
+Copiar e-mail ¦ Copy email ¦ Copiar correo
+Copiado ¦ Copied ¦ Copiado
+Currículo completo ¦ Full CV ¦ Currículum completo
+Publicações e citações ¦ Publications and citations ¦ Publicaciones y citas
+Código e projetos ¦ Code and projects ¦ Código y proyectos
+Perfil profissional ¦ Professional profile ¦ Perfil profesional
+Divulgação científica ¦ Science communication ¦ Divulgación científica
+Bastidores ¦ Behind the scenes ¦ Detrás de escena
+Dúvidas e sugestões sobre o programa ¦ Questions and suggestions about the program ¦ Dudas y sugerencias sobre el programa
+Universidade Federal da Integração Latino-Americana (UNILA), Foz do Iguaçu, Paraná, Brasil. ¦ Federal University for Latin American Integration (UNILA), Foz do Iguaçu, Paraná, Brazil. ¦ Universidad Federal de la Integración Latinoamericana (UNILA), Foz do Iguaçu, Paraná, Brasil.
+# --- 404 ---
+Esta página não existe ¦ This page does not exist ¦ Esta página no existe
+O endereço pode ter mudado. O BrUMaRe agora fica em /brumare/ e as seções da página antiga viraram páginas próprias. ¦ The address may have changed. BrUMaRe now lives at /brumare/ and the sections of the old page became pages of their own. ¦ La dirección puede haber cambiado. BrUMaRe ahora está en /brumare/ y las secciones de la página anterior se convirtieron en páginas propias.
+Ir para o início ¦ Go to the home page ¦ Ir al inicio
+Ver a produção ¦ See the publications ¦ Ver la producción
+Registros ¦ Moments ¦ Registros
+Entrega da menção honrosa no SIEPE 2024 ¦ Receiving the honourable mention at SIEPE 2024 ¦ Entrega de la mención honorífica en el SIEPE 2024
+Apresentação do TCC com a banca ¦ Undergraduate thesis defence with the committee ¦ Presentación del trabajo de grado con el tribunal
+Apresentação do TCC em Engenharia Física ¦ Undergraduate thesis defence in Engineering Physics ¦ Presentación del trabajo de grado en Ingeniería Física
+Experimente: ¦ Try: ¦ Pruebe:
+sobre ¦ about ¦ acerca
+pesquisa ¦ research ¦ investigacion
+status ¦ status ¦ estado
+historico ¦ history ¦ historial
+ajuda ¦ help ¦ ayuda
+contato ¦ contact ¦ contacto
+limpar ¦ clear ¦ limpiar
+brumare ¦ brumare ¦ brumare
+Digite um comando: ajuda, sobre, pesquisa, status ou historico ¦ Type a command: help, about, research, status or history ¦ Escriba un comando: ayuda, acerca, investigacion, estado o historial
+Comandos disponíveis: ¦ Available commands: ¦ Comandos disponibles:
+quem sou e onde estudo ¦ who I am and where I study ¦ quién soy y dónde estudio
+as três linhas de pesquisa ¦ the three research lines ¦ las tres líneas de investigación
+o que estou fazendo agora ¦ what I am doing now ¦ lo que estoy haciendo ahora
+formação, pesquisa e prêmios, do mais recente ao mais antigo ¦ education, research and awards, most recent first ¦ formación, investigación y premios, del más reciente al más antiguo
+e-mail e perfis ¦ e-mail and profiles ¦ correo y perfiles
+o software de pós-processamento DFT ¦ the DFT post-processing software ¦ el software de posprocesamiento DFT
+limpa o terminal ¦ clears the terminal ¦ limpia el terminal
+Engenheiro físico pela UNILA e mestrando em Física Aplicada no PPGFISA/UNILA, com bolsa do CNPq. ¦ Engineering physicist from UNILA and MSc student in Applied Physics at PPGFISA/UNILA, with a CNPq scholarship. ¦ Ingeniero físico por la UNILA y estudiante de maestría en Física Aplicada en el PPGFISA/UNILA, con beca del CNPq.
+Orientação de J. R. C. Salgado e coorientação de R. S. da Lapa. ¦ Advised by J. R. C. Salgado and co-advised by R. S. da Lapa. ¦ Dirigido por J. R. C. Salgado y codirigido por R. S. da Lapa.
+Junto física, computação e dados: cálculos ab initio, aprendizado de máquina e software livre. ¦ I bring together physics, computing and data: ab initio calculations, machine learning and free software. ¦ Uno física, computación y datos: cálculos ab initio, aprendizaje automático y software libre.
+Defeitos substitucionais no MgH₂ por DFT (CASTEP): como dopantes mudam a estabilidade e a liberação de hidrogênio. ¦ Substitutional defects in MgH₂ with DFT (CASTEP): how dopants change stability and hydrogen release. ¦ Defectos sustitucionales en el MgH₂ por DFT (CASTEP): cómo los dopantes cambian la estabilidad y la liberación de hidrógeno.
+Aprendizado de máquina para prever propriedades de materiais 2D (bases C2DB e CMR). ¦ Machine learning to predict properties of 2D materials (C2DB and CMR databases). ¦ Aprendizaje automático para predecir propiedades de materiales 2D (bases C2DB y CMR).
+Exoplanetas em curvas de luz do Kepler: 16 algoritmos comparados; o LightGBM chegou a 82,92 % de acurácia. ¦ Exoplanets in Kepler light curves: 16 algorithms compared; LightGBM reached 82.92 % accuracy. ¦ Exoplanetas en curvas de luz del Kepler: 16 algoritmos comparados; LightGBM llegó al 82,92 % de exactitud.
+BrUMaRe 2.0.1: bandas, DOS, PDOS, densidade de carga, diferença de densidade e defeitos a partir de CASTEP, VASP, SIESTA, Quantum ESPRESSO e ORCA. ¦ BrUMaRe 2.0.1: bands, DOS, PDOS, charge density, density difference and defects from CASTEP, VASP, SIESTA, Quantum ESPRESSO and ORCA. ¦ BrUMaRe 2.0.1: bandas, DOS, PDOS, densidad de carga, diferencia de densidad y defectos a partir de CASTEP, VASP, SIESTA, Quantum ESPRESSO y ORCA.
+comando não encontrado: ¦ command not found: ¦ comando no encontrado:
+digite ajuda ¦ type help ¦ escriba ayuda
+GitHub · Bruno Macedo ¦ GitHub · Bruno Macedo ¦ GitHub · Bruno Macedo
+Repositórios no GitHub ¦ Repositories on GitHub ¦ Repositorios en GitHub
+Todos os projetos públicos, dos mais recentes aos mais antigos. ¦ All public projects, from the most recent to the oldest. ¦ Todos los proyectos públicos, de los más recientes a los más antiguos.
+repositórios públicos ¦ public repositories ¦ repositorios públicos
+estrelas ¦ stars ¦ estrellas
+forks ¦ forks ¦ forks
+seguidores ¦ followers ¦ seguidores
+Linguagens principais dos repositórios ¦ Main languages of the repositories ¦ Lenguajes principales de los repositorios
+Carregando os repositórios do GitHub… ¦ Loading the GitHub repositories… ¦ Cargando los repositorios de GitHub…
+Ordenar a linha do tempo ¦ Sort the timeline ¦ Ordenar la línea de tiempo
+Mais recentes primeiro ¦ Newest first ¦ Más recientes primero
+Atualizados por último ¦ Recently updated ¦ Actualizados recientemente
+Linguagem ¦ Language ¦ Lenguaje
+todas ¦ all ¦ todos
+mostrar forks ¦ show forks ¦ mostrar forks
+arquivado ¦ archived ¦ archivado
+criado em ¦ created on ¦ creado el
+última atualização ¦ last update ¦ última actualización
+site do projeto ¦ project site ¦ sitio del proyecto
+Nenhum repositório com esse filtro. ¦ No repository matches this filter. ¦ Ningún repositorio con ese filtro.
+Dados do GitHub de ¦ GitHub data from ¦ Datos de GitHub del
+Repositórios sem descrição aparecem só com nome, datas e linguagem. ¦ Repositories without a description show only name, dates and language. ¦ Los repositorios sin descripción aparecen solo con nombre, fechas y lenguaje.
+Não foi possível ler o GitHub agora. ¦ Could not read GitHub right now. ¦ No fue posible leer GitHub ahora.
+Ver os repositórios no GitHub ¦ See the repositories on GitHub ¦ Ver los repositorios en GitHub
+Repositórios públicos em linha do tempo, dos mais recentes aos mais antigos. ¦ Public repositories as a timeline, newest first. ¦ Repositorios públicos en línea de tiempo, de los más recientes a los más antiguos.
+os repositórios no GitHub ¦ the repositories on GitHub ¦ los repositorios en GitHub
+github ¦ github ¦ github
+Repositórios de Bruno Macedo no GitHub em linha do tempo, dos mais recentes aos mais antigos, com descrição, linguagem, estrelas e datas. ¦ Bruno Macedo's GitHub repositories as a timeline, newest first, with description, language, stars and dates. ¦ Repositorios de Bruno Macedo en GitHub en línea de tiempo, de los más recientes a los más antiguos, con descripción, lenguaje, estrellas y fechas.
+Grupos de pesquisa ¦ Research groups ¦ Grupos de investigación
+Atualmente ¦ Currently ¦ Actualmente
+Já fiz parte ¦ Former ¦ Formé parte
+grupos de pesquisa de que faço parte ¦ research groups I belong to ¦ grupos de investigación de los que formo parte
+grupos ¦ groups ¦ grupos

@@ -1,0 +1,63 @@
+<section class="bloco">
+  <div class="envelope produto">
+    <div class="prosa">
+      <p>O BrUMaRe nasceu para analisar os meus cálculos de MgH₂ e virou uma ferramenta geral. Você arrasta os arquivos de saída e ele gera as figuras e as análises, sem instalar nada no navegador, ou em lote pela linha de comando num cluster.</p>
+      <p>A energia de Fermi nunca é recalculada: o programa usa a que o código DFT escreveu. Cada número que aparece na tela pode ser conferido nos arquivos exportados.</p>
+      <div class="botoes"><a class="botao" href="/brumare/">Abrir o BrUMaRe no navegador</a><a class="botao vazado" href="https://github.com/brunohdmacedo/brumare/releases/latest" rel="noopener" target="_blank">Baixar para Windows</a></div>
+      <ul class="recursos">
+        <li><b>Bandas, DOS e PDOS</b><span>Spin up e down, bandas projetadas e correção de gap.</span></li>
+        <li><b>Densidade de carga</b><span>Mapas 2D em qualquer plano (h k l), isosuperfícies 3D e cargas de Bader.</span></li>
+        <li><b>Diferença de densidade</b><span>Δρ entre puro e defeito, com checagem de célula e geometria.</span></li>
+        <li><b>Defeitos e termodinâmica</b><span>Vizinhos, distorção, energia de formação e temperatura de dessorção.</span></li>
+        <li><b>Zona de Brillouin</b><span>As 14 redes de Bravais, grupo espacial e caminho k.</span></li>
+        <li><b>Figuras para artigo</b><span>PNG a 600 dpi, PDF, SVG e TIFF, em seis idiomas.</span></li>
+      </ul>
+    </div>
+    <aside class="ficha" aria-label="Ficha do programa">
+      <dl>
+        <dt>Versão</dt><dd>2.0.1</dd>
+        <dt>Licença</dt><dd>GPL-3.0</dd>
+        <dt>Programas</dt><dd>CASTEP, VASP, SIESTA, Quantum ESPRESSO, ORCA</dd>
+        <dt>Onde roda</dt><dd>Navegador, Python (Linux e cluster), Windows</dd>
+        <dt>Testes</dt><dd>83 testes automáticos e comparação com pymatgen, sumo, sisl, cclib e pybader</dd>
+      </dl>
+      <pre translate="no">@software{macedo_brumare,
+ author = {Macedo, B. H. D.},
+ title = {BrUMaRe: Brillouin-zone
+   Utilities for Materials
+   Research},
+ year = {2026},
+ url = {https://brunohdmacedo
+   .tech/brumare/}
+}</pre>
+    </aside>
+  </div>
+</section>
+<section class="bloco" aria-labelledby="exemplo">
+  <div class="envelope">
+    <h2 id="exemplo">Um exemplo real</h2>
+    <p class="intro">Densidade de carga do MgH₂ com um átomo de Fe, no plano (110) que passa pelo dopante, gerada pelo BrUMaRe a partir de um CHGCAR de 162 átomos.</p>
+    <figure class="vitrine"><img src="brumare/img/site_plano_110.png" alt="Mapa de densidade de carga do MgH₂ com Fe no plano (110)" loading="lazy" width="1008" height="439"></figure>
+  </div>
+</section>
+<section class="bloco" aria-labelledby="documentacao">
+  <div class="envelope">
+    <h2 id="documentacao">Documentação</h2>
+    <div class="docs">
+      <a href="/brumare/tutorial.html"><b>Tutorial</b><span>Passo a passo com os arquivos de exemplo.</span></a>
+      <a href="/brumare/manual-usuario.pdf"><b>Manual do usuário</b><span>Todas as abas, opções e a linha de comando.</span></a>
+      <a href="/brumare/teoria-brumare.pdf"><b>Teoria</b><span>As fórmulas de cada análise, com referências.</span></a>
+      <a href="/brumare/manual-funcionamento.pdf"><b>Como funciona</b><span>Leitores, modelo de dados e validação.</span></a>
+      <a href="/brumare/manual-como-foi-feito.pdf"><b>Como foi feito</b><span>História e decisões de projeto.</span></a>
+      <a href="/brumare/brumare.bib"><b>Como citar</b><span>Arquivo BibTeX com a referência.</span></a>
+    </div>
+    <p style="margin-top:28px">Tutorial em outros idiomas:</p>
+    <div class="idiomas-tut"><a href="/brumare/tutorial.en.html" hreflang="en">English</a><a href="/brumare/tutorial.es.html" hreflang="es">Español</a><a href="/brumare/tutorial.fr.html" hreflang="fr">Français</a><a href="/brumare/tutorial.it.html" hreflang="it">Italiano</a><a href="/brumare/tutorial.la.html" hreflang="la">Latina</a></div>
+  </div>
+</section>
+<section class="bloco" aria-labelledby="capiva">
+  <div class="envelope chamada">
+    <div><h2 id="capiva">CapivaTech</h2><p style="font-family:var(--f-texto);font-size:1.05rem;color:var(--suave)">Grupo sem fins lucrativos de ex-alunos da UNILA que resolve problemas da academia e da sociedade com programação, IoT e IA.</p></div>
+    <a class="botao vazado" href="/capivatech/">Conhecer a CapivaTech</a>
+  </div>
+</section>
