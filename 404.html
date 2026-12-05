@@ -1,51 +1,90 @@
-<!DOCTYPE html>
-<html lang="pt-BR">
+<!doctype html>
+<html lang="pt-BR" data-page="erro">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Página não encontrada | Bruno H. D. Macedo</title>
-<meta name="robots" content="noindex">
-<link rel="icon" type="image/svg+xml" href="/assets/favicon.svg">
-<script>
-/* Endereços antigos do BrUMaRe (antes Bruma, antes castep-plot) levam ao endereço novo,
-   inclusive arquivos: /bruma/bruma-tutorial.pdf -> /brumare/brumare-tutorial.pdf */
-(function () {
-  var p = location.pathname, m = p.match(/^\/(bruma|castep)(\/.*)?$/);
-  if (!m) return;
-  var resto = (m[2] || '/').replace(/bruma-tutorial/g, 'brumare-tutorial').replace(/bruma\.bib/g, 'brumare.bib')
-                           .replace(/assets\/bruma-/g, 'assets/brumare-');
-  location.replace('/brumare' + resto + location.search + location.hash);
-})();
-</script>
-<style>
-:root{color-scheme:dark;--bg:#070C0B;--card:#0F1A18;--line:#1E2E2B;--tx:#E8F1EF;--mut:#8FA6A0;--cy:#4FE3C1;--am:#F5B544}
-@media (prefers-color-scheme:light){:root{color-scheme:light;--bg:#F3F7F6;--card:#fff;--line:#D2DEDB;--tx:#0C1614;--mut:#4D625D;--cy:#0A8F78;--am:#B26B00}}
-*{box-sizing:border-box}
-html,body{height:100%}
-body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,'Segoe UI',Roboto,sans-serif;display:grid;place-items:center;padding:24px;
-     padding-top:max(24px,env(safe-area-inset-top));padding-bottom:max(24px,env(safe-area-inset-bottom))}
-main{max-width:560px;width:100%;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:32px 28px}
-small{font:500 13px ui-monospace,'JetBrains Mono',Consolas,monospace;color:var(--cy)}
-h1{font-size:clamp(28px,6vw,40px);margin:8px 0 10px;letter-spacing:-.02em}
-p{color:var(--mut);line-height:1.6;margin:0 0 20px}
-nav{display:flex;flex-wrap:wrap;gap:10px}
-a{display:inline-flex;align-items:center;min-height:42px;padding:0 16px;border-radius:10px;border:1px solid var(--line);color:var(--tx);text-decoration:none}
-a.p{background:var(--cy);color:#04120F;border-color:var(--cy);font-weight:600}
-a:focus-visible{outline:2px solid var(--am);outline-offset:2px}
-code{font-family:ui-monospace,Consolas,monospace;color:var(--am);overflow-wrap:anywhere}
-</style>
+<base href="/">
+<title>Página não encontrada · Bruno Macedo</title>
+<meta name="description" content="Esta página não existe.">
+<link rel="canonical" href="https://brunohdmacedo.tech/404.html">
+<meta name="theme-color" content="#0A0E1F" media="(prefers-color-scheme: dark)">
+<meta name="theme-color" content="#F4F5FA" media="(prefers-color-scheme: light)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Página não encontrada · Bruno Macedo">
+<meta property="og:description" content="Esta página não existe.">
+<meta property="og:url" content="https://brunohdmacedo.tech/404.html">
+<meta property="og:image" content="https://brunohdmacedo.tech/assets/img/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..700&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;1,400&family=STIX+Two+Text:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
+<script>try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var l=localStorage.getItem('idioma');if(l)document.documentElement.dataset.idioma=l}catch(e){}</script>
+
 </head>
 <body>
-<main>
-  <small>// erro 404</small>
-  <h1>Página não encontrada</h1>
-  <p>O endereço <code id="u"></code> não existe neste site. Ele pode ter mudado de lugar: o software <b>Bruma</b> agora se chama <b>BrUMaRe</b> e está em <code>/brumare/</code>.</p>
-  <nav>
-    <a class="p" href="/">Página inicial</a>
-    <a href="/brumare/">Abrir o BrUMaRe</a>
-    <a href="/brumare/tutorial.html">Tutorial</a>
-  </nav>
+<a class="pular" href="#conteudo">Pular para o conteúdo</a>
+<header class="topo" id="topo">
+  <div class="topo-in">
+    <a class="marca" href="index.html" aria-label="Bruno Macedo, página inicial" translate="no">
+      <svg class="logo-m" viewBox="0 0 100 100" width="34" height="34" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4FE3C1"/><stop offset="1" stop-color="#8B7CF6"/></linearGradient></defs><polygon points="50,5 89,27.5 89,72.5 50,95 11,72.5 11,27.5" fill="#0D1514" stroke="url(#gl)" stroke-width="4" stroke-linejoin="round"/><ellipse class="orb" cx="50" cy="50" rx="36" ry="12" fill="none" stroke="#4FE3C1" stroke-opacity=".35" stroke-width="1.6"/><polyline points="30,69 30,34 50,57 70,34 70,69" fill="none" stroke="url(#gl)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"><animate attributeName="points" dur="2.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" values="30,69 30,34 50,57 70,34 70,69;30,69 30,29 50,62 70,38 70,69;30,69 30,34 50,57 70,34 70,69;30,69 30,38 50,62 70,29 70,69;30,69 30,34 50,57 70,34 70,69"/></polyline><circle cx="50" cy="57" r="4.6" fill="#F5B544"><animate attributeName="cy" dur="2.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" values="57;62;57;62;57"/></circle></svg>
+      <span>bruno<b>.macedo</b><i class="cur">_</i></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Navegação principal">
+      <a href="index.html">Início</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="pesquisa.html">Pesquisa</a>
+      <a href="laboratorio.html">Laboratório</a>
+      <a href="software.html">Software</a>
+      <a href="trajetoria.html">Trajetória</a>
+      <a href="producao.html">Produção</a>
+      <a href="github.html">GitHub</a>
+      <a href="contato.html">Contato</a>
+    </nav>
+    <div class="ferramentas">
+      <label class="idioma"><span class="vh">Idioma</span><select id="idioma" aria-label="Idioma"><option value="pt">PT</option><option value="en">EN</option><option value="es">ES</option></select></label>
+      <button class="icone" id="tema" type="button" aria-label="Alternar tema claro e escuro"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></svg></button>
+      <button class="icone menu" id="menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+<main id="conteudo" tabindex="-1" data-pagina="erro">
+<section class="p404" aria-labelledby="t404">
+  <canvas id="onda404" aria-hidden="true"></canvas>
+  <div class="envelope p404-in">
+    <div class="term p404-term">
+      <p class="lin"><span class="ps" aria-hidden="true">$</span><span class="cmd" translate="no">cd <span id="caminho404">/</span></span></p>
+      <p class="p404-erro" translate="no">bash: cd: <span id="caminho404b">/</span>: No such file or directory</p>
+    </div>
+    <h1 id="t404"><span class="p404-num" translate="no">404</span>Esta página não existe</h1>
+    <p class="p404-lead">O pacote de onda bateu na barreira e voltou: este endereço não leva a nenhuma página. Ele pode ter mudado de lugar. O BrUMaRe agora fica em /brumare/ e as seções da página antiga viraram páginas próprias.</p>
+    <p class="p404-sug" id="sugestao404" hidden>Você quis dizer <a id="sugLink404" href="/"></a>?</p>
+    <div class="botoes"><a class="botao" href="/">Ir para o início</a><a class="botao vazado" href="/brumare/">Abrir o BrUMaRe</a><a class="botao vazado" href="/github.html">Ver os repositórios</a></div>
+    <nav class="p404-mapa" aria-label="Todas as páginas">
+      <a href="/">Início</a><a href="/sobre.html">Sobre</a><a href="/pesquisa.html">Pesquisa</a><a href="/laboratorio.html">Laboratório</a><a href="/software.html">Software</a><a href="/trajetoria.html">Trajetória</a><a href="/producao.html">Produção</a><a href="/github.html">GitHub</a><a href="/contato.html">Contato</a><a href="/brumare/tutorial.html">Tutorial do BrUMaRe</a>
+    </nav>
+  </div>
+</section>
+
 </main>
-<script>document.getElementById('u').textContent = location.pathname;</script>
+<footer class="rodape">
+  <div class="rodape-in">
+    <div class="rodape-col">
+      <p class="rodape-nome">Bruno Macedo</p>
+      <p>Engenharia Física e mestrado em Física Aplicada · PPGFISA · UNILA · Foz do Iguaçu, Brasil</p>
+      <p class="rodape-links"><a href="mailto:brunohdmacedo@gmail.com">brunohdmacedo@gmail.com</a><a href="http://lattes.cnpq.br/7842985016416991" rel="noopener" target="_blank">Lattes</a><a href="https://orcid.org/0000-0002-8152-0950" rel="noopener" target="_blank">ORCID</a><a href="https://scholar.google.com/citations?user=zl-LdTMAAAAJ&amp;hl=pt-BR" rel="noopener" target="_blank">Google Scholar</a><a href="https://bit.ly/47dlUt0" rel="noopener" target="_blank">GitHub</a></p>
+    </div>
+    <blockquote class="latim" lang="la">«Scientia, bonum commune generis humani, ab hominibus nata est ut universam naturam describeret: quod ab omnibus creatur, omnibus reddendum est. Docere est liberare; discere ius est, non privilegium. Ab unoquoque secundum facultates suas, unicuique secundum necessitates suas — sic et scientia.» <cite>— Bruno Macedo</cite></blockquote>
+    <center><p class="rodape-pe">Agradecimento a Benedet, R. O. — sem ela, isso nunca teria acontecido. <span class="ano">© <span id="ano">2026</span> Bruno Macedo</span></p></center>
+  </div>
+</footer>
+<script src="assets/js/i18n.js"></script>
+<script src="assets/js/site.js"></script>
+<script src="assets/js/terminal.js"></script>
+<script src="assets/js/campo.js"></script>
+<script src="assets/js/cristal.js"></script>
+<script src="assets/js/lab.js"></script>
+<script src="assets/js/github.js"></script>
+<script src="assets/js/erro.js"></script>
 </body>
 </html>
