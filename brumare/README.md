@@ -11,18 +11,34 @@ Spin up e down · energia de Fermi exatamente a do CASTEP · Origin e VESTA · w
 
 > **Manual do autor:** como publicar, manter e atualizar o BrUMaRe e o site (GitHub Pages, citações automáticas, versões, Windows, PyPI, DOI no Zenodo, cluster, LaTeX). Disponível em [docs/MANUAL.md](docs/MANUAL.md) e em PDF ([docs/manual/manual-brumare.pdf](docs/manual/manual-brumare.pdf)).
 
-## Programas suportados: CASTEP, VASP e SIESTA
+## Programas suportados: CASTEP, VASP, SIESTA, Quantum ESPRESSO, ORCA, CP2K, ABINIT, FHI-aims, Elk, exciting, OpenMX, DFTB+, CRYSTAL, WIEN2k, GPAW, Wannier90, Gaussian, NWChem, Psi4, xtb e Molden
 
 | Programa | Arquivos | Como gerar |
 |---|---|---|
 | **CASTEP** | `seed.bands`, `.pdos_bin`, `.castep`, `.cell`, `.den_fmt` | `SPECTRAL_TASK`, `PDOS_CALCULATE_WEIGHTS`, `WRITE_FORMATTED_DENSITY` |
 | **VASP** | a **pasta** do cálculo: `vasprun.xml`, `KPOINTS`, `CHGCAR` | `LORBIT = 11`, `ISPIN = 2`, `LCHARG = .TRUE.`; `KPOINTS` em modo de linha |
 | **SIESTA** | `SystemLabel.bands`, `.EIG`, `.KP`, `.PDOS`, `.STRUCT_OUT`/`.XV`, `.RHO`, `.out` | `%block BandLines`, `%block ProjectedDensityOfStates`, `SaveRho true` |
+| **Quantum ESPRESSO** | a pasta `.save` ou o `data-file-schema.xml` | `calculation = 'bands'` para o caminho |
+| **ORCA** | a saída `.out` | (molécula: diagrama de níveis, HOMO–LUMO) |
+| **CP2K** (3.0.1) | a **pasta**: `PROJETO-BAND.bs`, `*-ALPHA_k1-1.pdos`/`BETA`, saída `.out` | `&BAND_STRUCTURE` com `&KPOINT_SET`, `&PDOS` |
+| **ABINIT** (3.0.1) | a saída `.abo` (um cálculo por dataset; o de caminho vira bandas e o SCF, DOS) | `kptopt < 0` + `kptbounds` para o caminho |
+| **FHI-aims** (3.0.1) | a **pasta**: `band1001.out`…, `control.in`, `geometry.in`, `aims.out`, `atom_proj_dos_*.dat`/`*_l_proj_dos.dat` | `output band`, `output atom_proj_dos` |
+| **Elk / exciting** (3.0.1) | a **pasta**: `EIGVAL.OUT`, `EFERMI.OUT`, `INFO.OUT`, `PDOS_S*_A*.OUT`, `bandstructure.dat`/`.xml`, `input.xml` | Elk `tasks 10`; exciting `<bandstructure>`, `<dos lmirep=…>` |
+| **Gaussian / Molden** (3.0.1) | `.log`/`.out`, `.fchk`, `.molden` | molécula: diagrama de níveis, HOMO–LUMO |
+| **OpenMX** (3.0.2) | a **pasta**: saída `.out`, `.BANDDAT1`/`2` (bandgnu13), `.DOS.Tetrahedron`/`.DOS.Gaussian` | `Band.dispersion on`, `Band.kpath`; `Dos.fileout on` |
+| **DFTB+** (3.0.2) | a **pasta**: `band.out`, `detailed.out`, `geo_end.gen` e a DOS do `dp_dos` | `WriteBandOut = Yes` |
+| **CRYSTAL** (3.0.2) | a **pasta**: saídas do SCF e do properties (`BAND`/`NEWK`/`DOSS`), `BAND.DAT`, `DOSS.DAT`, `fort.25` | `BAND` com rótulos, `DOSS` |
+| **WIEN2k** (3.0.2) | a **pasta**: `case.struct`, `case.scf`, `case.energy` (up/dn, _1.._N, so), `case.spaghetti_ene`, `case.klist_band`, `case.dos1ev` | `x lapw1 -band`, `x spaghetti`, `x tetra` |
+| **GPAW** (3.0.2) | `.gpw` (antigo, tar) ou `.gpw2`/`.gpw` (ULM) | `calc.write('arquivo.gpw')` |
+| **Wannier90** (3.0.2) | a **pasta**: `.win`, `_band.dat`, `_band.kpt`, `.eig`, `-dos.dat`, `.wout` | `bands_plot = true`, `kpoint_path` |
+| **NWChem / Psi4 / xtb** (3.0.2) | a saída `.out`/`.log` (Psi4 também `.ref`) | molécula: diagrama de níveis, HOMO–LUMO |
 
 ```bash
 brumare mgh2_Fe            # CASTEP (seedname)
 brumare calc_vasp/         # VASP (pasta com vasprun.xml); ou "brumare" dentro da pasta
 brumare SrTiO3             # SIESTA (SystemLabel)
+brumare calc_cp2k/         # CP2K, FHI-aims, Elk, exciting, OpenMX, DFTB+, CRYSTAL, WIEN2k ou Wannier90 (a pasta)
+brumare si.abo             # ABINIT; também .log/.fchk (Gaussian), .gpw (GPAW), .molden e saídas de NWChem, Psi4 e xtb
 ```
 
 **No navegador**, arraste a pasta inteira ou use **Abrir pasta**. No VASP, o nome da pasta vira o nome do cálculo. Dá para comparar cálculos de programas diferentes na aba **Comparação**.
@@ -32,11 +48,24 @@ brumare SrTiO3             # SIESTA (SystemLabel)
 - **VASP:** as projeções cobrem só as esferas PAW, então a PDOS somada fica abaixo da DOS total. Em cálculos não colineares, só a parte total das projeções é usada.
 - **SIESTA:** a PDOS vem pronta do `.PDOS`, com *n*, *l*, *m* e o alargamento do SIESTA, e não há bandas projetadas. Com `.bands` e `.EIG` juntos, as bandas vêm do caminho e a DOS da malha autoconsistente.
 - **Só no CASTEP:** Mulliken e o gerador de cálculos de referência.
+- **CP2K:** os `.pdos` trazem só o ponto Γ e somam os átomos do mesmo tipo (*kind*); se tiverem spins diferentes do `.bs` (ex.: só o ALPHA), a PDOS vira um cálculo separado.
+- **FHI-aims:** os `band*.out` trazem E − μ; o BrUMaRe soma o μ da saída principal (ou do cabeçalho da DOS). Sem eles, E_F = 0 na escala do arquivo.
+- **Elk / exciting:** com spin colinear, a primeira metade dos estados de `EIGVAL.OUT`/`bandstructure.dat` é o spin up e a segunda, o spin down; com spin–órbita, cada banda guarda um elétron.
+- **ABINIT:** com `prtvol` 0 ou 1 o `.abo` lista só os primeiros k-pontos (o BrUMaRe avisa).
+- **DOS do programa (3.0.2):** quando o programa escreve a própria DOS (ABINIT `_DOS`, FHI-aims `KS_DOS_total.dat`, Elk/exciting `TDOS.OUT`, OpenMX `.DOS.*`, DFTB+ `dp_dos`, CRYSTAL `DOSS.DAT`/`fort.25`, Wannier90 `-dos.dat`), ela aparece como curva tracejada "DOS do programa" ao lado da DOS calculada pelo BrUMaRe, e a linha de comando grava `dos_programa.dat`. Nada é reescalado.
+- **Wannier90:** não escreve o nível de Fermi; sem `fermi_energy` no `.win`, E_F = 0 eV na escala do arquivo (o BrUMaRe avisa).
+- **GPAW:** o `.gpw2` antigo não guarda os pesos dos k-pontos irredutíveis (DOS com pesos iguais, com aviso); o `.gpw` em tar guarda e eles são usados.
+- **DFTB+:** o `band.out` não traz as coordenadas dos k-pontos: o eixo das bandas segue o índice do ponto.
+- **OpenMX:** a saída não traz os pesos da malha do SCF (pesos iguais); o caminho vem do bloco `Band.kpath`.
+- **NWChem e xtb** listam só os orbitais perto do HOMO; o NWPW lista só os ocupados (o gap fica indefinido).
+- **CRYSTAL:** um `DOSS.DAT` sozinho (sem autovalores) não forma um cálculo; carregue junto a saída do properties com `BAND`/`NEWK`.
 
 **Testado com arquivos reais:**
 
 - **VASP**, das bibliotecas de teste do pymatgen: Si (bandas), LiFePO₄ (spin) e Fe–O com LDA+U.
 - **SIESTA**, das do sisl: SrTiO₃ com spin, Si e Bi₂Se₃.
+- **OpenMX, DFTB+, CRYSTAL, WIEN2k, GPAW, Wannier90, NWChem, Psi4 e xtb** (3.0.2), dos testes do NOMAD, do DFTB+, do Wannier90, do jarvis-tools, do cclib e de pranabdas/openmx: SiC, CrO₂ com spin, TiO₂, NaCl, MgO, Si, Fe, Cu, S₂, H₂O e CH₃Br. O gap HOMO–LUMO do xtb bate com o da saída, o VBM do NaCl com o do CRYSTAL e o `fort.25` com o `DOSS.DAT`.
+- **CP2K, ABINIT, FHI-aims, Elk, exciting, Gaussian e Molden** (3.0.1), dos testes do próprio ABINIT e exciting, do NOMAD, do pymatgen, do aim2dat, do cclib e do iodata: Si, MgB₂, NaCl, Fe com spin, Cs₃Sb com spin–órbita, Al, CeO₂ com spin, GaAs, H₂O e NH₃ (origem em `tests/data/programas/ORIGEM.md`). O gap do GaAs bate com o `INFO.OUT` do Elk e o do NaCl com o da saída do FHI-aims.
 
 ## Quatro formas de usar
 
@@ -44,7 +73,7 @@ brumare SrTiO3             # SIESTA (SystemLabel)
 |---|---|---|
 | **Página web** | análise interativa, sem instalar nada | [brunohdmacedo.tech/brumare](https://brunohdmacedo.tech/brumare/): arraste os arquivos |
 | **Aplicativo de computador** (`brumare-gui`) | a **mesma interface do site**, numa janela, **sem internet** | `pip install "brumare[gui]"` e `brumare-gui` |
-| **Programa para Windows** (`BrUMaRe.exe`) | o mesmo aplicativo, para quem não usa Python | instalador `BrUMaRe-Setup-2.0.1.exe` em [Releases](https://github.com/brunohdmacedo/brumare/releases/latest) |
+| **Programa para Windows** (`BrUMaRe.exe`) | o mesmo aplicativo, para quem não usa Python | instalador `BrUMaRe-Setup-3.0.5.exe` em [Releases](https://github.com/brunohdmacedo/brumare/releases/latest) |
 | **Linha de comando** (`brumare`) | cluster e scripts, sem interface gráfica | `pip install brumare` e `brumare mgh2_Fe` |
 
 Todas têm uma parte **Sobre**, com nome, versão, autor, links e como citar. Na linha de comando, use `brumare --sobre`.
@@ -63,7 +92,7 @@ O `brumare-gui` e o `BrUMaRe.exe` abrem **a própria interface do site** (`bruma
 
 - as dez abas: bandas, DOS, PDOS, bandas projetadas, análise, defeito e termodinâmica, densidade 3D/2D, diferença de densidade, comparação e sobre;
 - os gráficos interativos, o 3D e as exportações para o Origin e o VESTA;
-- a leitura de CASTEP, VASP e SIESTA, inclusive de pastas.
+- a leitura dos 21 programas suportados (CASTEP, VASP, SIESTA, Quantum ESPRESSO, ORCA, CP2K, ABINIT, FHI-aims, Elk, exciting, OpenMX, DFTB+, CRYSTAL, WIEN2k, GPAW, Wannier90, Gaussian, NWChem, Psi4, xtb e Molden), inclusive de pastas.
 
 Sem internet, ele usa as **mesmas versões** das bibliotecas do site, embutidas: Plotly.js 2.27.0, JSZip 3.10.1, MathJax 3.2.2 e as fontes do site (veja `vendor/LEIAME.md`). A única coisa que precisa de internet é a foto do autor, que vem do Lattes.
 
@@ -111,7 +140,7 @@ O workflow `.github/workflows/windows.yml` compila numa máquina Windows do GitH
 - `brumare.exe`: a linha de comando;
 - `BrUMaRe-Setup-<versão>.exe`: o instalador, com atalhos no menu Iniciar, atalho na área de trabalho, opção de pôr o `brumare` no PATH e desinstalador.
 
-Para publicar uma versão: `git tag v2.0.1 && git push --tags`. O workflow monta a interface offline, compila e cria a Release com os três arquivos. Para compilar localmente num Windows, use `packaging\windows\build_windows.bat`.
+Para publicar uma versão: `git tag v3.0.5 && git push --tags`. O workflow monta a interface offline, compila e cria a Release com os três arquivos. Para compilar localmente num Windows, use `packaging\windows\build_windows.bat`.
 
 ---
 
@@ -761,14 +790,14 @@ Os títulos do TCC e da dissertação foram tirados do portfólio e estão marca
 
 ## Como citar
 
-> MACEDO, B. H. D. **BrUMaRe**: análise de estrutura de bandas, DOS, PDOS, densidade de carga, defeitos e termodinâmica a partir de cálculos CASTEP, VASP e SIESTA. Versão 2.0.1. Foz do Iguaçu, 2026. Software. Disponível em: https://brunohdmacedo.tech/brumare/.
+> MACEDO, B. H. D. **BrUMaRe**: análise de estrutura de bandas, DOS, PDOS, densidade de carga, defeitos e termodinâmica a partir de cálculos CASTEP, VASP e SIESTA. Versão 3.0.5. Foz do Iguaçu, 2026. Software. Disponível em: https://brunohdmacedo.tech/brumare/.
 
 ```bibtex
 @misc{macedo2026brumare,
   author       = {Macedo, Bruno Henrique Dourado},
   title        = {BrUMaRe: análise de estrutura de bandas, {DOS}, {PDOS}, densidade de carga, defeitos e termodinâmica a partir de cálculos {CASTEP}, {VASP} e {SIESTA}},
   year         = {2026},
-  version      = {2.0.1},
+  version      = {3.0.5},
   howpublished = {\url{https://brunohdmacedo.tech/brumare/}},
   note         = {Código-fonte: \url{https://github.com/brunohdmacedo/brumare}}
 }
@@ -823,7 +852,7 @@ brumare/
 
 ```bash
 pip install pytest                      # testes básicos (só numpy e matplotlib)
-cd tests && pytest -q                   # 80 testes com saídas reais de CASTEP, VASP, SIESTA, QE e ORCA
+cd tests && pytest -q                   # testes com saídas reais dos 21 programas suportados
 
 pip install pymatgen sumo sisl cclib pybader imagecodecs
 python tools/comparar_ferramentas.py    # comparação com ferramentas consolidadas -> docs/comparacao/
@@ -842,3 +871,12 @@ brumare --estrutura Bi2Se3.cif           # grupo espacial, células padronizadas
 ```
 
 Teoria completa do software: `docs/teoria/teoria-brumare.pdf`.
+
+## Salvar na nuvem (3.0.3)
+
+O painel 👤 salva os resultados no Google Drive ou no OneDrive do usuário. Tudo é cifrado no navegador (AES-256-GCM, chave PBKDF2-SHA-256 com 310 000 iterações) antes do envio; o BrUMaRe não tem servidor e não guarda senha nem token. Para ativar o login, registre os apps e cole os IDs públicos em `NUVEM` no fim do `index.html`:
+
+- **Google:** Google Cloud Console → APIs e serviços → ative a *Google Drive API* → Credenciais → *ID do cliente OAuth* (Aplicativo da Web), origem JavaScript autorizada `https://brunohdmacedo.tech`; escopo `drive.file` (só os arquivos criados pelo BrUMaRe). Copie o ID para `NUVEM.google`.
+- **Microsoft:** portal do Microsoft Entra → Registros de aplicativo → Novo registro (contas pessoais e organizacionais), plataforma *SPA* com URI de redirecionamento `https://brunohdmacedo.tech/brumare/`; permissão delegada `Files.ReadWrite.AppFolder`. Copie o ID do aplicativo para `NUVEM.microsoft`.
+
+Sem os IDs, o botão explica isso e o usuário pode salvar o arquivo cifrado no computador. No programa local (sem internet) o login não aparece; o arquivo cifrado funciona igual.
