@@ -65,3 +65,36 @@ Gap direto mínimo (eV) ¦ Minimum direct gap (eV) ¦ Gap directo mínimo (eV) �
 Gap da matriz hospedeira E_CBM − E_VBM (eV) ¦ Host-matrix gap E_CBM − E_VBM (eV) ¦ Gap de la matriz huésped E_CBM − E_VBM (eV) ¦ Gap de la matrice hôte E_CBM − E_VBM (eV) ¦ Gap della matrice ospite E_CBM − E_VBM (eV) ¦ Hiatus matricis hospitis E_CBM − E_VBM (eV)
 Níveis do dopante no gap ¦ Dopant levels in the gap ¦ Niveles del dopante en el gap ¦ Niveaux du dopant dans le gap ¦ Livelli del drogante nel gap ¦ Gradus dopantis in hiatu
 nenhum: o gap efetivo é o próprio gap da matriz ¦ none: the effective gap is the host gap itself ¦ ninguno: el gap efectivo es el propio gap de la matriz ¦ aucun : le gap effectif est le gap de la matrice ¦ nessuno: il gap effettivo è il gap della matrice ¦ nullus: hiatus efficax est ipse hiatus matricis
+programa local · sem internet ¦ local program · no internet ¦ programa local · sin internet ¦ programme local · sans internet ¦ programma locale · senza internet ¦ programma localis · sine interreti
+
+# 3.0.1: novos programas
+Um cálculo por pasta: arraste a pasta inteira. ¦ One calculation per folder: drop the whole folder. ¦ Un cálculo por carpeta: arrastre la carpeta entera. ¦ Un calcul par dossier : déposez le dossier entier. ¦ Un calcolo per cartella: trascina l’intera cartella. ¦ Una computatio per capsam: totam capsam trahe.
+Pastas de cálculo (VASP, SIESTA, QE, CP2K, FHI-aims, Elk, exciting, OpenMX, DFTB+, CRYSTAL, WIEN2k, Wannier90), arquivos de CASTEP (.bands, .castep), saídas do ABINIT, ORCA, Gaussian, NWChem, Psi4 e xtb, .gpw, .molden ou estruturas (CIF, POSCAR, XSF). ¦ Calculation folders (VASP, SIESTA, QE, CP2K, FHI-aims, Elk, exciting, OpenMX, DFTB+, CRYSTAL, WIEN2k, Wannier90), CASTEP files (.bands, .castep), ABINIT, ORCA, Gaussian, NWChem, Psi4 and xtb outputs, .gpw, .molden or structures (CIF, POSCAR, XSF). ¦ Carpetas de cálculo (VASP, SIESTA, QE, CP2K, FHI-aims, Elk, exciting, OpenMX, DFTB+, CRYSTAL, WIEN2k, Wannier90), archivos de CASTEP (.bands, .castep), salidas de ABINIT, ORCA, Gaussian, NWChem, Psi4 y xtb, .gpw, .molden o estructuras (CIF, POSCAR, XSF). ¦ Dossiers de calcul (VASP, SIESTA, QE, CP2K, FHI-aims, Elk, exciting, OpenMX, DFTB+, CRYSTAL, WIEN2k, Wannier90), fichiers CASTEP (.bands, .castep), sorties d’ABINIT, ORCA, Gaussian, NWChem, Psi4 et xtb, .gpw, .molden ou structures (CIF, POSCAR, XSF). ¦ Cartelle di calcolo (VASP, SIESTA, QE, CP2K, FHI-aims, Elk, exciting, OpenMX, DFTB+, CRYSTAL, WIEN2k, Wannier90), file di CASTEP (.bands, .castep), output di ABINIT, ORCA, Gaussian, NWChem, Psi4 e xtb, .gpw, .molden o strutture (CIF, POSCAR, XSF). ¦ Capsae computationum (VASP, SIESTA, QE, CP2K, FHI-aims, Elk, exciting, OpenMX, DFTB+, CRYSTAL, WIEN2k, Wannier90), fasciculi CASTEP (.bands, .castep), exitus ABINIT, ORCA, Gaussian, NWChem, Psi4 et xtb, .gpw, .molden vel structurae (CIF, POSCAR, XSF).
+
+# 3.0.2
+(SCF e properties) ¦ (SCF and properties) ¦ (SCF y properties) ¦ (SCF et properties) ¦ (SCF e properties) ¦ (SCF et properties)
+
+# 3.0.3: conta, contato e contadores
+Controles ¦ Controls ¦ Controles ¦ Commandes ¦ Controlli ¦ Moderamina
+visualizações ¦ views ¦ visualizaciones ¦ vues ¦ visualizzazioni ¦ aspectus
+acessos ¦ visitors ¦ accesos ¦ accès ¦ accessi ¦ aditus
+downloads ¦ downloads ¦ descargas ¦ téléchargements ¦ download ¦ depromptiones
+Salvar na nuvem ¦ Save to the cloud ¦ Guardar en la nube ¦ Enregistrer dans le cloud ¦ Salva nel cloud ¦ In nube servare
+Contato ¦ Contact ¦ Contacto ¦ Contact ¦ Contatto ¦ Nuntius
+Entrar e salvar os resultados no seu drive ¦ Sign in and save the results to your drive ¦ Inicie sesión y guarde los resultados en su drive ¦ Connectez-vous et enregistrez les résultats dans votre drive ¦ Accedi e salva i risultati nel tuo drive ¦ Intra et eventus in tuo repositorio serva
+Senha de criptografia (mín. 8 caracteres) ¦ Encryption password (min. 8 characters) ¦ Contraseña de cifrado (mín. 8 caracteres) ¦ Mot de passe de chiffrement (min. 8 caractères) ¦ Password di cifratura (min. 8 caratteri) ¦ Tessera cryptographica (min. 8 litterae)
+Entrar com Google e salvar ¦ Sign in with Google and save ¦ Entrar con Google y guardar ¦ Se connecter avec Google et enregistrer ¦ Accedi con Google e salva ¦ Intra per Google et serva
+Entrar com Microsoft (OneDrive) e salvar ¦ Sign in with Microsoft (OneDrive) and save ¦ Entrar con Microsoft (OneDrive) y guardar ¦ Se connecter avec Microsoft (OneDrive) et enregistrer ¦ Accedi con Microsoft (OneDrive) e salva ¦ Intra per Microsoft (OneDrive) et serva
+Salvar cifrado neste computador ¦ Save encrypted on this computer ¦ Guardar cifrado en este equipo ¦ Enregistrer chiffré sur cet ordinateur ¦ Salva cifrato su questo computer ¦ Cifratum in hoc computatro serva
+Abrir um arquivo .brumare ¦ Open a .brumare file ¦ Abrir un archivo .brumare ¦ Ouvrir un fichier .brumare ¦ Apri un file .brumare ¦ Fasciculum .brumare aperi
+Fale com o autor ¦ Contact the author ¦ Hable con el autor ¦ Contacter l’auteur ¦ Contatta l’autore ¦ Auctorem alloquere
+Nome ¦ Name ¦ Nombre ¦ Nom ¦ Nome ¦ Nomen
+Assunto ¦ Subject ¦ Asunto ¦ Objet ¦ Oggetto ¦ Argumentum
+Mensagem ¦ Message ¦ Mensaje ¦ Message ¦ Messaggio ¦ Nuntius
+Enviar pelo meu e-mail ¦ Send from my e-mail ¦ Enviar desde mi correo ¦ Envoyer depuis mon e-mail ¦ Invia dalla mia e-mail ¦ Per meam epistulam mitte
+Copiar o endereço ¦ Copy the address ¦ Copiar la dirección ¦ Copier l’adresse ¦ Copia l’indirizzo ¦ Inscriptionem exscribe
+Abre o seu programa de e-mail já preenchido para brunohdmacedo@gmail.com. ¦ Opens your e-mail program already filled in for brunohdmacedo@gmail.com. ¦ Abre su programa de correo ya rellenado para brunohdmacedo@gmail.com. ¦ Ouvre votre logiciel de messagerie déjà rempli pour brunohdmacedo@gmail.com. ¦ Apre il tuo programma di posta già compilato per brunohdmacedo@gmail.com. ¦ Programma epistularum tuum aperit iam scriptum ad brunohdmacedo@gmail.com.
+Tudo criptografado. ¦ Everything encrypted. ¦ Todo cifrado. ¦ Tout est chiffré. ¦ Tutto cifrato. ¦ Omnia cifrata.
+
+# 3.0.4: menu comum
+Trajetória ¦ Path ¦ Trayectoria ¦ Parcours ¦ Percorso ¦ Iter
