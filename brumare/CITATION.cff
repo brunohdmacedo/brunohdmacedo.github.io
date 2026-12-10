@@ -7,8 +7,8 @@ authors:
     given-names: "Bruno Henrique Dourado"
     orcid: "https://orcid.org/0000-0002-8152-0950"
     affiliation: "Universidade Federal da Integração Latino-Americana (UNILA), PPGFISA"
-version: "2.0.1"
-date-released: "2026-12-04"
+version: "3.0.5"
+date-released: "2026-12-07"
 url: "https://brunohdmacedo.tech/brumare/"
 repository-code: "https://github.com/brunohdmacedo/brumare"
 keywords:
