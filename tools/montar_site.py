@@ -8,6 +8,8 @@ Para mudar um texto: edite _fontes/paginas/<pagina>.html (português) e a linha 
 _fontes/i18n.tsv (pt ¦ en ¦ es). O cabeçalho, o menu e o rodapé ficam em _fontes/layout.html.
 """
 import html
+import sys
+sys.path.insert(0, __import__('os').path.dirname(__import__('os').path.abspath(__file__)))
 import json
 import re
 import sys
@@ -20,11 +22,11 @@ F = RAIZ / "_fontes"
 # arquivo, nome interno, rótulo no menu, título da aba, descrição, título do cabeçalho, linha de apoio
 PAGINAS = [
     ("index.html", "inicio", "Início", "Bruno H. D. Macedo · física computacional e materiais",
-     "Bruno Macedo: engenheiro físico e mestrando em Física Aplicada (UNILA). DFT, aprendizado de máquina e defeitos em hidretos para armazenamento de hidrogênio.",
+     "Bruno H. D. Macedo: engenheiro físico e mestrando em Física Aplicada (UNILA). DFT, aprendizado de máquina e defeitos em hidretos para armazenamento de hidrogênio.",
      None, None),
     ("sobre.html", "sobre", "Sobre", "Sobre · Bruno H. D. Macedo",
      "Formação, orientação e ferramentas de Bruno H. D. Macedo, engenheiro físico e mestrando em Física Aplicada na UNILA.",
-     "Física, computação e dados", "Engenheiro físico pela UNILA, mestrando em Física Aplicada com bolsa CNPq."),
+     "Física, computação e dados", "Engenheiro físico pela Universidade Federal da Integração Latino-Americana - UNILA, mestrando em Física Aplicada com bolsa CNPq."),
     ("pesquisa.html", "pesquisa", "Pesquisa", "Pesquisa · Bruno H. D. Macedo",
      "Linhas de pesquisa: defeitos substitucionais no MgH₂ por DFT, aprendizado de máquina para novos materiais e exoplanetas em curvas de luz.",
      "Linhas de pesquisa", "Três frentes ligadas por simulação, dados e física da matéria condensada."),
@@ -40,8 +42,8 @@ PAGINAS = [
     ("producao.html", "producao", "Produção", "Produção · Bruno H. D. Macedo",
      "Artigos, trabalhos em congressos, TCC, dataset e software de Bruno H. D. Macedo, com citações atualizadas toda semana.",
      "Produção científica", "Artigos, congressos, TCC, dataset e software."),
-    ("github.html", "github", "GitHub", "GitHub · Bruno Macedo",
-     "Repositórios de Bruno Macedo no GitHub em linha do tempo, dos mais recentes aos mais antigos, com descrição, linguagem, estrelas e datas.",
+    ("github.html", "github", "GitHub", "GitHub · Bruno H. D. Macedo",
+     "Repositórios de Bruno H. D. Macedo no GitHub em linha do tempo, dos mais recentes aos mais antigos, com descrição, linguagem, estrelas e datas.",
      "Repositórios no GitHub", "Todos os projetos públicos, dos mais recentes aos mais antigos."),
     ("contato.html", "contato", "Contato", "Contato · Bruno H. D. Macedo",
      "Contato de Bruno H. D. Macedo: e-mail, Lattes, ORCID, Google Scholar, GitHub e redes.",
@@ -49,11 +51,14 @@ PAGINAS = [
 ]
 EXTRA = [("404.html", "erro", None, "Página não encontrada · Bruno H. D. Macedo", "Esta página não existe.", None, None)]
 
-JSONLD = """<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Bruno Macedo","url":"https://brunohdmacedo.tech/","jobTitle":"Engenheiro físico e pesquisador","affiliation":{"@type":"CollegeOrUniversity","name":"Universidade Federal da Integração Latino-Americana (UNILA)"},"sameAs":["http://lattes.cnpq.br/7842985016416991","https://orcid.org/0000-0002-8152-0950","https://scholar.google.com/citations?user=zl-LdTMAAAAJ"],"knowsAbout":["Density Functional Theory","Machine Learning","Materials Science","Hydrogen storage","MgH2"]}</script>"""
+JSONLD = """<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Bruno H. D. Macedo","url":"https://brunohdmacedo.tech/","jobTitle":"Engenheiro físico e pesquisador","affiliation":{"@type":"CollegeOrUniversity","name":"Universidade Federal da Integração Latino-Americana (UNILA)"},"sameAs":["http://lattes.cnpq.br/7842985016416991","https://orcid.org/0000-0002-8152-0950","https://scholar.google.com/citations?user=zl-LdTMAAAAJ"],"knowsAbout":["Density Functional Theory","Machine Learning","Materials Science","Hydrogen storage","MgH2"]}</script>"""
 
 
 def nav_html():
-    return "\n".join(f'      <a href="{a}">{rot}</a>' for a, _n, rot, *_ in PAGINAS)
+    """Mesmo menu do BrUMaRe (tools/menu_comum.py): mesmas páginas, cor e ícone de cada uma, BrUMaRe com as cores do logo."""
+    import menu_comum as M
+    return "\n".join(M.link(k, "/brumare/" if k == "brumare" else "/brumare/tutorial.html" if k == "tutorial" else arq, None, "      ")
+                     for k, _r, arq, _c, _i in M.ITENS)
 
 
 def cabecalho(titulo, lead):
@@ -126,7 +131,7 @@ def checar(dic):
         for m in re.finditer(r"\bt\('((?:[^'\\]|\\.)+)'\)", js.read_text(encoding="utf-8")):
             if m.group(1) not in dic:
                 falta.add(m.group(1))
-    ignorar = {"Bruno Macedo", "BrUMaRe", "GitHub", "ORCID", "Lattes", "LinkedIn", "YouTube", "Instagram", "Google Scholar", "PT", "EN", "ES", "DFT", "CASTEP"}
+    ignorar = {"Bruno H. D. Macedo", "BrUMaRe", "GitHub", "ORCID", "Lattes", "LinkedIn", "YouTube", "Instagram", "Google Scholar", "PT", "EN", "ES", "DFT", "CASTEP"}
     falta = sorted(t for t in falta if t not in ignorar)
     for t in falta:
         print("SEM TRADUÇÃO:", t)

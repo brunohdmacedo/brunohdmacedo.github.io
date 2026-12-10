@@ -43,7 +43,7 @@
     status: function () {
       return [['Mestrado em Física Aplicada', 'PPGFISA/UNILA, com bolsa do CNPq. Orientação de J. R. C. Salgado e coorientação de R. S. da Lapa.'],
         ['Defeitos substitucionais no MgH₂', 'Cálculos DFT com o CASTEP para entender como dopantes mudam a estabilidade e a liberação de hidrogênio.'],
-        ['BrUMaRe 2.0.1', 'Software livre que transforma a saída de cálculos DFT em bandas, DOS, mapas de densidade e análise de defeitos.']]
+        ['BrUMaRe 2.0.3', 'Software livre que transforma a saída de cálculos DFT em bandas, DOS, mapas de densidade e análise de defeitos.']]
         .map(function (x) { return '<div><span class="ano">●</span><b>' + T(x[0]) + '</b><br><span class="ano"></span>' + T(x[1]) + '</div>'; }).join('');
     },
     historico: function () {
@@ -59,7 +59,7 @@
       return '<p>' + T('Repositórios públicos em linha do tempo, dos mais recentes aos mais antigos.') + '</p><p><a href="github.html">github.html</a> · <a href="https://github.com/brunohdmacedo">github.com/brunohdmacedo</a></p>';
     },
     brumare: function () {
-      return '<p>' + T('BrUMaRe 2.0.1: bandas, DOS, PDOS, densidade de carga, diferença de densidade e defeitos a partir de CASTEP, VASP, SIESTA, Quantum ESPRESSO e ORCA.') + '</p><p><a href="/brumare/">/brumare/</a> · <a href="software.html">software.html</a></p>';
+      return '<p>' + T('BrUMaRe 2.0.3: bandas, DOS, PDOS, densidade de carga, diferença de densidade e defeitos a partir de CASTEP, VASP, SIESTA, Quantum ESPRESSO e ORCA.') + '</p><p><a href="/brumare/">/brumare/</a> · <a href="software.html">software.html</a></p>';
     }
   };
   var ALIAS = {help: 'ajuda', ayuda: 'ajuda', '?': 'ajuda', about: 'sobre', whoami: 'sobre', 'acerca': 'sobre', research: 'pesquisa', investigacion: 'pesquisa', 'investigación': 'pesquisa',
