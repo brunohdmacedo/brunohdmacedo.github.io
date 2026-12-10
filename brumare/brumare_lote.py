@@ -17,6 +17,11 @@ aba Resultados. A aba Sobre traz o autor, os links e como citar.
 Autor: Bruno Henrique Dourado Macedo · https://brunohdmacedo.tech/brumare/
 """
 import contextlib
+for _s in (__import__("sys").stdout, __import__("sys").stderr):   # console do Windows: nunca quebrar por acento
+    try:
+        _s.reconfigure(errors="replace")
+    except Exception:
+        pass
 import io
 import os
 import queue
@@ -357,6 +362,15 @@ def open_path(path):
         messagebox.showerror("BrUMaRe", f"Não consegui abrir {path}:\n{e}")
 
 
+
+def _novo_programa(p):
+    """3.0.1: o arquivo ou a pasta e de CP2K, ABINIT, FHI-aims, Elk, exciting, Gaussian ou Molden?"""
+    try:
+        import brumare
+        return bool(brumare.novo_programa(p))
+    except Exception:
+        return False
+
 class QueueWriter(io.TextIOBase):
     def __init__(self, q):
         self.q = q
@@ -578,6 +592,10 @@ class App(tk.Tk):
                     seeds.add(m.group(1))
                 if os.path.isfile(os.path.join(folder, f, "vasprun.xml")):    # VASP: subpastas com vasprun.xml
                     seeds.add(f)
+                if re.search(r"\.(abo|fchk|fch|molden|mold|gpw|gpw2)$", f, re.I):  # ABINIT, Gaussian, Molden, GPAW
+                    seeds.add(f)
+            if _novo_programa(folder):                                       # 3.0.1: CP2K, FHI-aims, Elk, exciting (a pasta)
+                seeds.add(".")
         except OSError:
             pass
         seeds = sorted(seeds)
@@ -600,13 +618,15 @@ class App(tk.Tk):
 
     def _pick_file(self):
         f = filedialog.askopenfilename(title="Arquivo do cálculo", filetypes=[
-            ("CASTEP, VASP e SIESTA", "*.bands *.cell *.castep *.den_fmt *.pdos_bin vasprun.xml *.xml *.EIG *.STRUCT_OUT *.XV *.PDOS *.RHO"),
+            ("Cálculos", "*.bands *.cell *.castep *.den_fmt *.pdos_bin vasprun.xml *.xml *.EIG *.STRUCT_OUT *.XV *.PDOS *.RHO *.abo *.log *.out *.fchk *.molden *.bs *.gpw *.gpw2 *.ref *.struct *.win"),
             ("CASTEP", "*.bands *.cell *.castep *.den_fmt *.pdos_bin"), ("VASP", "vasprun.xml *.xml"),
             ("SIESTA", "*.bands *.EIG *.STRUCT_OUT *.XV *.PDOS *.RHO"), ("Todos", "*.*")])
         if f:
             self.v["folder"].set(os.path.dirname(f))
             if os.path.basename(f).lower().endswith(".xml") and "vasprun" in os.path.basename(f).lower():
                 self.v["seed"].set(".")
+            elif _novo_programa(f):                                          # 3.0.1: o proprio arquivo (.abo, .log, .fchk, .molden)
+                self.v["seed"].set(os.path.basename(f))
             else:
                 self.v["seed"].set(re.sub(r"\.(bands|cell|castep|den_fmt|pdos_bin|EIG|STRUCT_OUT|XV|PDOS|RHO)$", "", os.path.basename(f)))
             self._scan()

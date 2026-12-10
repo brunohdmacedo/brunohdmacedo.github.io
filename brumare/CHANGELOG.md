@@ -1,5 +1,52 @@
 # Histórico de versões
 
+## 3.0.5 — dezembro de 2026
+- Foto do autor igual à do GitHub na aba Sobre (página, programa local e executável) e no painel 👤, com nome e vínculo; sem internet, ficam as iniciais.
+
+## 3.0.4 — dezembro de 2026
+- Menu igual no site brunohdmacedo.tech e no BrUMaRe (página, tutoriais e programa local): Início, Sobre, Pesquisa, Laboratório, BrUMaRe, Tutorial, Trajetória, Produção, GitHub e Contato, cada página com sua cor e seu ícone.
+- BrUMaRe no menu com as cores do logo (Br, UM, a, Re), nos temas escuro e claro.
+- Menu definido num só lugar (tools/menu.py, cópia em site/tools/menu_comum.py).
+
+## 3.0.3 — dezembro de 2026
+- Controles (Dados, janela, projeção…) num painel flutuante aberto pelo botão "⚙ Controles": a tela fica para os resultados.
+- Botão 👤 ao lado da troca de tema abre um painel flutuante com visualizações, acessos e downloads (contadores públicos e downloads das versões no GitHub), o contato por e-mail e "Salvar na nuvem".
+- Salvar na nuvem: os gráficos desenhados e um resumo vão para o Google Drive ou o OneDrive do usuário depois do login, cifrados no próprio computador com AES-256-GCM (chave PBKDF2-SHA-256 de uma senha só do usuário); também dá para salvar o arquivo cifrado no computador e abri-lo de volta.
+- Contato: formulário que abre o e-mail do usuário já preenchido.
+
+## 3.0.2 — dezembro de 2026
+- Todos os programas da lista da 3.0.1: OpenMX (.out, .BANDDAT1/2, .DOS.Tetrahedron/.Gaussian), DFTB+ (band.out, detailed.out, geo_end.gen, dp_dos), CRYSTAL (saídas do SCF e do properties, BAND.DAT, DOSS.DAT, fort.25), WIEN2k (.struct, .scf, .energy, .spaghetti_ene, .klist_band, .dos1ev), GPAW (.gpw em tar e .gpw2/ULM, lidos sem o GPAW instalado, também na página), Wannier90 (.win, _band.dat, _band.kpt, .eig, -dos.dat, .wout), NWChem, Psi4 e xtb (moléculas).
+- DOS do programa: a DOS que o próprio programa escreve (ABINIT _DOS, FHI-aims KS_DOS_total, Elk/exciting TDOS.OUT, OpenMX, DFTB+, CRYSTAL, Wannier90) aparece como curva tracejada ao lado da DOS do BrUMaRe, sem reescala; a linha de comando grava dos_programa.dat.
+- Rótulos do caminho escritos pelo programa também no OpenMX (Band.kpath), no CRYSTAL (BAND) e no Wannier90 (kpoint_path).
+- PDOS do WIEN2k (.dos*ev) e spin do OpenMX, WIEN2k, GPAW, NWChem e Psi4; spinores do OpenMX (NC) e do WIEN2k (energyso).
+- Moléculas com números diferentes de orbitais nos dois spins (ex.: NWPW só com os ocupados) sem erro: o gap fica indefinido quando faltam os vazios.
+- Citação (.bib) com OpenMX, DFTB+, CRYSTAL, WIEN2k, GPAW, Wannier90, NWChem, Psi4 e xtb.
+- Testes com arquivos reais de todos os novos programas, conferindo valores com as saídas (gap do xtb, VBM do CRYSTAL, fort.25 contra DOSS.DAT) e a página contra o Python (136 testes).
+
+## 3.0.1 — dezembro de 2026
+- Novos programas: CP2K (.bs, .pdos, .out), ABINIT (.abo, um cálculo por dataset), FHI-aims (band*.out, control.in, geometry.in, saída e PDOS), Elk e exciting (EIGVAL.OUT, bandstructure.dat, PDOS_S*_A*.OUT, INFO.OUT, input.xml), Gaussian (.log, .fchk) e Molden.
+- Um cálculo por pasta: a página e a linha de comando (brumare pasta/) reconhecem os arquivos pelo nome e pelo conteúdo.
+- Rótulos de alta simetria escritos pelo próprio programa (CP2K, FHI-aims, exciting) no lugar dos automáticos.
+- E_F sempre o do programa: FHI-aims soma o μ às bandas (que vêm como E − μ); Elk/exciting somam o EFERMI.OUT; ABINIT usa o do SCF no dataset de bandas.
+- Spin colinear do Elk/exciting separado em up e down; spin–órbita (ocupação 1 por banda) contado certo nos gaps.
+- Citação (.bib) com CP2K, ABINIT, FHI-aims, exciting, Elk, Gaussian e Molden.
+- Testes com arquivos reais dos próprios programas e de bibliotecas abertas (tests/data/programas), conferindo os gaps com os das saídas e a página contra o Python (110 testes).
+
+## 2.0.3 — dezembro de 2026
+- Correção: o programa para computador não abria a janela no Windows (travava no WebView2 via pythonnet, sem erro).
+- Janela nova: o Edge (Windows) ou o Chrome/Chromium (Linux) em modo aplicativo, sem barra de endereço; pywebview fica de reserva e o navegador padrão por último.
+- Tudo local: páginas, bibliotecas e análise em Python servidas em 127.0.0.1, com chave de acesso; nenhum pedido à internet, nem a foto da aba Sobre.
+- Versão de computador com cara de programa: selo "programa local · sem internet", menu só com BrUMaRe e Tutorial; links da internet abrem no navegador do sistema.
+- Análise local: resultados ao lado dos arquivos (nunca na pasta do programa); janelas de abrir e salvar do próprio sistema.
+- Windows portátil: na primeira vez oferece criar atalhos (ou `BrUMaRe.exe --atalhos`); o .zip portátil é o download recomendado.
+- `--teste-janela` e `--motor auto|app|webview`; o GitHub testa a janela de verdade antes de publicar. Registro mais completo em brumare.log.
+
+## 2.0.2 — dezembro de 2026
+- Correção: no console do Windows (cp1252), o autoteste e o programa para computador paravam ao escrever planos como (1̄10).
+- Publicação em um passo: Actions → "Publicar versão" pergunta a versão e publica PyPI, .exe e Release juntos.
+- Release no GitHub com instalador, versão portátil (.zip), .whl e .tar.gz, e as notas do CHANGELOG.
+- PyPI: versão já publicada é pulada em vez de dar erro 400.
+
 ## 2.0.1 — dezembro de 2026
 - Caixa "Nível de Fermi em 0 eV" nas abas de bandas e DOS; desmarcada, sem ajuste (`--ef-zero` na linha de comando).
 - Todos os gaps no topo das abas de bandas e DOS: efetivo (E_N+1 − E_N), total, direto mínimo, matriz hospedeira (E_CBM − E_VBM), puro e corrigido.

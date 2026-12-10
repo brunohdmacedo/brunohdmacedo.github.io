@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 ##############################################################################
-#  BrUMaRe 2.0.1  -  Brillouin-zone Utilities for Materials Research          #
+#  BrUMaRe 3.0.5  -  Brillouin-zone Utilities for Materials Research          #
 #  Bandas, DOS, PDOS, densidade de carga, defeitos e termodinamica a partir  #
 #  de calculos CASTEP, VASP e SIESTA.                                        #
 #                                                                            #
@@ -36,9 +36,84 @@ from matplotlib.lines import Line2D
 # --------------------------------------------------------------------------- #
 NOME = "BrUMaRe"
 SUBTITULO = "Brillouin-zone Utilities for Materials Research"
-VERSAO = "2.0.1"
+VERSAO = "3.0.5"
 # <historico> gerado por tools/log_build.py a partir do CHANGELOG.md: não edite à mão
 HISTORICO = [
+ {
+  "versao": "3.0.5",
+  "data": "dezembro de 2026",
+  "itens": [
+   "Foto do autor igual à do GitHub na aba Sobre (página, programa local e executável) e no painel 👤, com nome e vínculo; sem internet, ficam as iniciais"
+  ]
+ },
+ {
+  "versao": "3.0.4",
+  "data": "dezembro de 2026",
+  "itens": [
+   "Menu igual no site brunohdmacedo.tech e no BrUMaRe (página, tutoriais e programa local): Início, Sobre, Pesquisa, Laboratório, BrUMaRe, Tutorial, Trajetória, Produção…",
+   "BrUMaRe no menu com as cores do logo (Br, UM, a, Re), nos temas escuro e claro",
+   "Menu definido num só lugar (tools/menu.py, cópia em site/tools/menu_comum.py)"
+  ]
+ },
+ {
+  "versao": "3.0.3",
+  "data": "dezembro de 2026",
+  "itens": [
+   "Controles (Dados, janela, projeção…) num painel flutuante aberto pelo botão \"⚙ Controles\": a tela fica para os resultados",
+   "Botão 👤 ao lado da troca de tema abre um painel flutuante com visualizações, acessos e downloads (contadores públicos e downloads das versões no GitHub), o contato por…",
+   "Salvar na nuvem: os gráficos desenhados e um resumo vão para o Google Drive ou o OneDrive do usuário depois do login, cifrados no próprio computador com AES-256-GCM…",
+   "Contato: formulário que abre o e-mail do usuário já preenchido"
+  ]
+ },
+ {
+  "versao": "3.0.2",
+  "data": "dezembro de 2026",
+  "itens": [
+   "Todos os programas da lista da 3.0.1: OpenMX (.out, .BANDDAT1/2, .DOS.Tetrahedron/.Gaussian), DFTB+ (band.out, detailed.out, geo_end.gen, dp_dos), CRYSTAL (saídas do SCF…",
+   "DOS do programa: a DOS que o próprio programa escreve (ABINIT _DOS, FHI-aims KS_DOS_total, Elk/exciting TDOS.OUT, OpenMX, DFTB+, CRYSTAL, Wannier90) aparece como curva…",
+   "Rótulos do caminho escritos pelo programa também no OpenMX (Band.kpath), no CRYSTAL (BAND) e no Wannier90 (kpoint_path)",
+   "PDOS do WIEN2k (.dos*ev) e spin do OpenMX, WIEN2k, GPAW, NWChem e Psi4; spinores do OpenMX (NC) e do WIEN2k (energyso)",
+   "Moléculas com números diferentes de orbitais nos dois spins (ex.: NWPW só com os ocupados) sem erro: o gap fica indefinido quando faltam os vazios",
+   "Citação (.bib) com OpenMX, DFTB+, CRYSTAL, WIEN2k, GPAW, Wannier90, NWChem, Psi4 e xtb",
+   "Testes com arquivos reais de todos os novos programas, conferindo valores com as saídas (gap do xtb, VBM do CRYSTAL, fort.25 contra DOSS.DAT) e a página contra o Python…"
+  ]
+ },
+ {
+  "versao": "3.0.1",
+  "data": "dezembro de 2026",
+  "itens": [
+   "Novos programas: CP2K (.bs, .pdos, .out), ABINIT (.abo, um cálculo por dataset), FHI-aims (band*.out, control.in, geometry.in, saída e PDOS), Elk e exciting (EIGVAL.OUT…",
+   "Um cálculo por pasta: a página e a linha de comando (brumare pasta/) reconhecem os arquivos pelo nome e pelo conteúdo",
+   "Rótulos de alta simetria escritos pelo próprio programa (CP2K, FHI-aims, exciting) no lugar dos automáticos",
+   "E_F sempre o do programa: FHI-aims soma o μ às bandas (que vêm como E − μ); Elk/exciting somam o EFERMI.OUT; ABINIT usa o do SCF no dataset de bandas",
+   "Spin colinear do Elk/exciting separado em up e down; spin–órbita (ocupação 1 por banda) contado certo nos gaps",
+   "Citação (.bib) com CP2K, ABINIT, FHI-aims, exciting, Elk, Gaussian e Molden",
+   "Testes com arquivos reais dos próprios programas e de bibliotecas abertas (tests/data/programas), conferindo os gaps com os das saídas e a página contra o Python (110…"
+  ]
+ },
+ {
+  "versao": "2.0.3",
+  "data": "dezembro de 2026",
+  "itens": [
+   "Correção: o programa para computador não abria a janela no Windows (travava no WebView2 via pythonnet, sem erro)",
+   "Janela nova: o Edge (Windows) ou o Chrome/Chromium (Linux) em modo aplicativo, sem barra de endereço; pywebview fica de reserva e o navegador padrão por último",
+   "Tudo local: páginas, bibliotecas e análise em Python servidas em 127.0.0.1, com chave de acesso; nenhum pedido à internet, nem a foto da aba Sobre",
+   "Versão de computador com cara de programa: selo \"programa local · sem internet\", menu só com BrUMaRe e Tutorial; links da internet abrem no navegador do sistema",
+   "Análise local: resultados ao lado dos arquivos (nunca na pasta do programa); janelas de abrir e salvar do próprio sistema",
+   "Windows portátil: na primeira vez oferece criar atalhos (ou BrUMaRe.exe --atalhos); o .zip portátil é o download recomendado",
+   "--teste-janela e --motor auto|app|webview; o GitHub testa a janela de verdade antes de publicar. Registro mais completo em brumare.log"
+  ]
+ },
+ {
+  "versao": "2.0.2",
+  "data": "dezembro de 2026",
+  "itens": [
+   "Correção: no console do Windows (cp1252), o autoteste e o programa para computador paravam ao escrever planos como (1̄10)",
+   "Publicação em um passo: Actions → \"Publicar versão\" pergunta a versão e publica PyPI, .exe e Release juntos",
+   "Release no GitHub com instalador, versão portátil (.zip), .whl e .tar.gz, e as notas do CHANGELOG",
+   "PyPI: versão já publicada é pulada em vez de dar erro 400"
+  ]
+ },
  {
   "versao": "2.0.1",
   "data": "dezembro de 2026",
@@ -134,7 +209,7 @@ HISTORICO = [
 DESCRICAO = "Brillouin-zone Utilities for Materials Research: bandas, DOS, PDOS, densidade de carga, defeitos e termodinâmica a partir de cálculos CASTEP, VASP e SIESTA"
 AUTOR = "Bruno Henrique Dourado Macedo"
 AFILIACAO = "Engenheiro Físico (UNILA) e mestrando em Física Aplicada (PPGFISA/UNILA), bolsista CNPq"
-FOTO_URL = "https://wwws.cnpq.br/cvlattesweb/pkg_util_img.show_foto?v_cod=K4494050P3"
+FOTO_URL = "https://avatars.githubusercontent.com/u/16247638?v=4"
 LINKS = [("Site", "https://brunohdmacedo.tech/"), ("BrUMaRe", "https://brunohdmacedo.tech/brumare/"),
          ("Codigo-fonte", "https://github.com/brunohdmacedo/brumare"), ("Lattes", "http://lattes.cnpq.br/7842985016416991"),
          ("ORCID", "https://orcid.org/0000-0002-8152-0950"), ("Google Academico", "https://scholar.google.com/citations?user=zl-LdTMAAAAJ&hl=pt-BR"),
@@ -164,7 +239,24 @@ CITACAO_BIBTEX = """@misc{macedo2026brumare,
 CITACAO_CASTEP = "S. J. Clark et al., Z. Kristallogr. 220, 567-570 (2005), doi:10.1524/zkri.220.5.567.65075"
 CITACAO_VASP = "G. Kresse e J. Furthmuller, Phys. Rev. B 54, 11169 (1996), doi:10.1103/PhysRevB.54.11169"
 CITACAO_SIESTA = "J. M. Soler et al., J. Phys.: Condens. Matter 14, 2745 (2002), doi:10.1088/0953-8984/14/11/302"
-CITACAO_PROGRAMAS = [("CASTEP", CITACAO_CASTEP), ("VASP", CITACAO_VASP), ("SIESTA", CITACAO_SIESTA)]
+CITACAO_PROGRAMAS = [("CASTEP", CITACAO_CASTEP), ("VASP", CITACAO_VASP), ("SIESTA", CITACAO_SIESTA)] + [
+    ('CP2K', 'T. D. Kühne et al., J. Chem. Phys. 152, 194103 (2020), doi:10.1063/5.0007045'),
+    ('ABINIT', 'X. Gonze et al., Comput. Phys. Commun. 248, 107042 (2020), doi:10.1016/j.cpc.2019.107042'),
+    ('FHI-aims', 'V. Blum et al., Comput. Phys. Commun. 180, 2175 (2009), doi:10.1016/j.cpc.2009.06.022'),
+    ('exciting', 'A. Gulans et al., J. Phys.: Condens. Matter 26, 363202 (2014), doi:10.1088/0953-8984/26/36/363202'),
+    ('Elk', 'The Elk Code, http://elk.sourceforge.net'),
+    ('Gaussian', 'M. J. Frisch et al., Gaussian (Gaussian, Inc., Wallingford CT); cite a versão e a revisão que aparecem na saída'),
+    ('Molden', 'G. Schaftenaar e J. H. Noordik, J. Comput.-Aided Mol. Des. 14, 123 (2000), doi:10.1023/A:1008193805436'),
+    ('OpenMX', 'T. Ozaki, Phys. Rev. B 67, 155108 (2003), doi:10.1103/PhysRevB.67.155108'),
+    ('DFTB+', 'B. Hourahine et al., J. Chem. Phys. 152, 124101 (2020), doi:10.1063/1.5143190'),
+    ('CRYSTAL', 'R. Dovesi et al., WIREs Comput. Mol. Sci. 8, e1360 (2018), doi:10.1002/wcms.1360'),
+    ('WIEN2k', 'P. Blaha et al., J. Chem. Phys. 152, 074101 (2020), doi:10.1063/1.5143061'),
+    ('GPAW', 'J. J. Mortensen et al., J. Chem. Phys. 160, 092503 (2024), doi:10.1063/5.0182685'),
+    ('Wannier90', 'G. Pizzi et al., J. Phys.: Condens. Matter 32, 165902 (2020), doi:10.1088/1361-648X/ab51ff'),
+    ('NWChem', 'E. Aprà et al., J. Chem. Phys. 152, 184102 (2020), doi:10.1063/5.0004997'),
+    ('Psi4', 'D. G. A. Smith et al., J. Chem. Phys. 152, 184108 (2020), doi:10.1063/5.0006002'),
+    ('xtb', 'C. Bannwarth et al., WIREs Comput. Mol. Sci. 11, e1493 (2021), doi:10.1002/wcms.1493'),
+]
 BIB_PROGRAMAS = {
     "CASTEP": """@article{clark2005castep,
   author  = {Clark, Stewart J. and Segall, Matthew D. and Pickard, Chris J. and Hasnip, Phil J. and Probert, Matt I. J. and Refson, Keith and Payne, Mike C.},
@@ -196,6 +288,149 @@ BIB_PROGRAMAS = {
   year    = {2002},
   doi     = {10.1088/0953-8984/14/11/302}
 }""",
+    'CP2K': """@article{kuhne2020cp2k,
+  author  = {K{\\"u}hne, Thomas D. and Iannuzzi, Marcella and Del Ben, Mauro and Rybkin, Vladimir V. and Seewald, Patrick and Stein, Frederick and Laino, Teodoro and Khaliullin, Rustam Z. and Sch{\\"u}tt, Ole and Schiffmann, Florian and others},
+  title   = {{CP2K}: An electronic structure and molecular dynamics software package -- {Quickstep}: Efficient and accurate electronic structure calculations},
+  journal = {The Journal of Chemical Physics},
+  volume  = {152},
+  number  = {19},
+  pages   = {194103},
+  year    = {2020},
+  doi     = {10.1063/5.0007045}
+}""",
+    'ABINIT': """@article{gonze2020abinit,
+  author  = {Gonze, Xavier and Amadon, Bernard and Antonius, Gabriel and Arnardi, Fr{\\'e}d{\\'e}ric and Baguet, Lucas and Beuken, Jean-Michel and Bieder, Jordan and Bottin, Fran{\\c{c}}ois and Bouchet, Johann and Bousquet, Eric and others},
+  title   = {The {Abinit} project: Impact, environment and recent developments},
+  journal = {Computer Physics Communications},
+  volume  = {248},
+  pages   = {107042},
+  year    = {2020},
+  doi     = {10.1016/j.cpc.2019.107042}
+}""",
+    'FHI-aims': """@article{blum2009aims,
+  author  = {Blum, Volker and Gehrke, Ralf and Hanke, Felix and Havu, Paula and Havu, Ville and Ren, Xinguo and Reuter, Karsten and Scheffler, Matthias},
+  title   = {Ab initio molecular simulations with numeric atom-centered orbitals},
+  journal = {Computer Physics Communications},
+  volume  = {180},
+  number  = {11},
+  pages   = {2175--2196},
+  year    = {2009},
+  doi     = {10.1016/j.cpc.2009.06.022}
+}""",
+    'exciting': """@article{gulans2014exciting,
+  author  = {Gulans, Andris and Kontur, Stefan and Meisenbichler, Christian and Nabok, Dmitrii and Pavone, Pasquale and Rigamonti, Santiago and Sagmeister, Stephan and Werner, Ute and Draxl, Claudia},
+  title   = {exciting: a full-potential all-electron package implementing density-functional theory and many-body perturbation theory},
+  journal = {Journal of Physics: Condensed Matter},
+  volume  = {26},
+  number  = {36},
+  pages   = {363202},
+  year    = {2014},
+  doi     = {10.1088/0953-8984/26/36/363202}
+}""",
+    'Elk': """@misc{elkcode,
+  title        = {The {Elk} Code},
+  howpublished = {\\url{http://elk.sourceforge.net}},
+  note         = {All-electron full-potential linearised augmented-plane wave (FP-LAPW) code}
+}""",
+    'Gaussian': """@misc{gaussian,
+  author       = {Frisch, M. J. and others},
+  title        = {Gaussian},
+  publisher    = {Gaussian, Inc.},
+  address      = {Wallingford, CT},
+  note         = {Cite a vers{\\~a}o e a revis{\\~a}o exatas escritas no cabe{\\c{c}}alho da sa{\\'i}da do Gaussian}
+}""",
+    'Molden': """@article{schaftenaar2000molden,
+  author  = {Schaftenaar, G. and Noordik, J. H.},
+  title   = {Molden: a pre- and post-processing program for molecular and electronic structures},
+  journal = {Journal of Computer-Aided Molecular Design},
+  volume  = {14},
+  number  = {2},
+  pages   = {123--134},
+  year    = {2000},
+  doi     = {10.1023/A:1008193805436}
+}""",    'OpenMX': """@article{ozaki2003openmx,
+  author  = {Ozaki, T.},
+  title   = {Variationally optimized atomic orbitals for large-scale electronic structures},
+  journal = {Physical Review B},
+  volume  = {67},
+  pages   = {155108},
+  year    = {2003},
+  doi     = {10.1103/PhysRevB.67.155108}
+}""",
+    'DFTB+': """@article{hourahine2020dftb,
+  author  = {Hourahine, B. and Aradi, B. and Blum, V. and Bonaf{\\'e}, F. and Buccheri, A. and Camacho, C. and others},
+  title   = {{DFTB+}, a software package for efficient approximate density functional theory based atomistic simulations},
+  journal = {The Journal of Chemical Physics},
+  volume  = {152},
+  pages   = {124101},
+  year    = {2020},
+  doi     = {10.1063/1.5143190}
+}""",
+    'CRYSTAL': """@article{dovesi2018crystal,
+  author  = {Dovesi, R. and Erba, A. and Orlando, R. and Zicovich-Wilson, C. M. and Civalleri, B. and Maschio, L. and others},
+  title   = {Quantum-mechanical condensed matter simulations with {CRYSTAL}},
+  journal = {WIREs Computational Molecular Science},
+  volume  = {8},
+  pages   = {e1360},
+  year    = {2018},
+  doi     = {10.1002/wcms.1360}
+}""",
+    'WIEN2k': """@article{blaha2020wien2k,
+  author  = {Blaha, Peter and Schwarz, Karlheinz and Tran, Fabien and Laskowski, Robert and Madsen, Georg K. H. and Marks, Laurence D.},
+  title   = {{WIEN2k}: An {APW+lo} program for calculating the properties of solids},
+  journal = {The Journal of Chemical Physics},
+  volume  = {152},
+  pages   = {074101},
+  year    = {2020},
+  doi     = {10.1063/1.5143061}
+}""",
+    'GPAW': """@article{mortensen2024gpaw,
+  author  = {Mortensen, Jens J{\\o}rgen and Larsen, Ask Hjorth and Kuisma, Mikael and Ivanov, Aleksei V. and Taghizadeh, Alireza and others},
+  title   = {{GPAW}: An open {Python} package for electronic structure calculations},
+  journal = {The Journal of Chemical Physics},
+  volume  = {160},
+  number  = {9},
+  pages   = {092503},
+  year    = {2024},
+  doi     = {10.1063/5.0182685}
+}""",
+    'Wannier90': """@article{pizzi2020wannier90,
+  author  = {Pizzi, Giovanni and Vitale, Valerio and Arita, Ryotaro and Bl{\\"u}gel, Stefan and Freimuth, Frank and others},
+  title   = {{Wannier90} as a community code: new features and applications},
+  journal = {Journal of Physics: Condensed Matter},
+  volume  = {32},
+  pages   = {165902},
+  year    = {2020},
+  doi     = {10.1088/1361-648X/ab51ff}
+}""",
+    'NWChem': """@article{apra2020nwchem,
+  author  = {Apr{\\`a}, E. and Bylaska, E. J. and de Jong, W. A. and Govind, N. and Kowalski, K. and Straatsma, T. P. and others},
+  title   = {{NWChem}: Past, present, and future},
+  journal = {The Journal of Chemical Physics},
+  volume  = {152},
+  pages   = {184102},
+  year    = {2020},
+  doi     = {10.1063/5.0004997}
+}""",
+    'Psi4': """@article{smith2020psi4,
+  author  = {Smith, Daniel G. A. and Burns, Lori A. and Simmonett, Andrew C. and Parrish, Robert M. and Schieber, Matthew C. and others},
+  title   = {{PSI4} 1.4: Open-source software for high-throughput quantum chemistry},
+  journal = {The Journal of Chemical Physics},
+  volume  = {152},
+  pages   = {184108},
+  year    = {2020},
+  doi     = {10.1063/5.0006002}
+}""",
+    'xtb': """@article{bannwarth2021xtb,
+  author  = {Bannwarth, Christoph and Caldeweyher, Eike and Ehlert, Sebastian and Hansen, Andreas and Pracht, Philipp and Seibert, Jakob and Spicher, Sebastian and Grimme, Stefan},
+  title   = {Extended tight-binding quantum chemistry methods},
+  journal = {WIREs Computational Molecular Science},
+  volume  = {11},
+  pages   = {e1493},
+  year    = {2021},
+  doi     = {10.1002/wcms.1493}
+}""",
+
 }
 AGRADECIMENTO = "Agradecimento a Benedet, R. O. - sem ela, isso nunca teria acontecido."
 
@@ -279,7 +514,7 @@ USADOS = set()          # métodos efetivamente usados nesta execução (entram 
 def write_citation(outdir, base, programas):
     """.bib e texto ABNT com o BrUMaRe, o(s) programa(s) de cálculo e os métodos usados nesta execução."""
     os.makedirs(outdir, exist_ok=True)
-    progs = [p for p in ("CASTEP", "VASP", "SIESTA") if p in programas]
+    progs = [p for p in BIB_PROGRAMAS if p in {str(x).split(" (")[0] for x in programas}]
     partes = [f"% Citações geradas pelo {NOME} {VERSAO} ({SUBTITULO})", f"% Execução: {base}. Cite o {NOME} e o(s) programa(s) de cálculo.", "", CITACAO_BIBTEX]
     partes += [BIB_PROGRAMAS[p] for p in progs]
     met = [k for k in BIB_METODOS if k in USADOS]
@@ -396,7 +631,7 @@ def sobre_texto():
          f"{t('autor')}: {AUTOR}", f"       {AFILIACAO}", "",
          "Links:"] + [f"  {n:<17}{u}" for n, u in LINKS] + ["",
          f"{t('como_citar')}:", "  " + CITACAO_ABNT, "", "BibTeX:", CITACAO_BIBTEX, "",
-         t('cite_prog')] + [f"  {n:<7} {c}" for n, c in CITACAO_PROGRAMAS] + ["",
+         t('cite_prog')] + [f"  {n:<9} {c}" for n, c in CITACAO_PROGRAMAS] + ["",
          f"{t('licenca')}: {LICENCA} ({LICENCA_URL}). {COPYRIGHT}.", t('sem_garantia'),
          "", "-" * 72, FRASE, "", t('rodape'), "", t('agradecimento')]
     return "\n".join(L)
@@ -617,7 +852,7 @@ def read_castep_extra(fname):
     return out
 
 
-def band_edges(eig_ev, neig, nelec, ns, ef, dist, ticks, labels, kfrac):
+def band_edges(eig_ev, neig, nelec, ns, ef, dist, ticks, labels, kfrac, spinor=False):
     """VBM/CBM pela contagem de eletrons (banda N e N+1) e teste de E_F dentro
     de banda (tolerancia 5 meV). eig_ev: (nk, nb) em eV, absoluto."""
     lab = lambda k: next((labels[t] for t, x in enumerate(ticks) if abs(x - dist[k]) < 1e-6),
@@ -625,7 +860,7 @@ def band_edges(eig_ev, neig, nelec, ns, ef, dist, ticks, labels, kfrac):
     E = eig_ev[:, :neig]
     inside = [(b, (np.nanmax(E[:, b]) - np.nanmin(E[:, b])) * 1000) for b in range(neig)
               if np.nanmin(E[:, b]) < ef - 0.005 and np.nanmax(E[:, b]) > ef + 0.005]
-    ne = nelec / (2 if ns == 1 else 1)
+    ne = nelec / (2 if ns == 1 and not spinor else 1)
     N = int(round(ne))
     if abs(ne - N) < 1e-6 and 1 <= N < neig:
         vk, ck = int(np.nanargmax(E[:, N - 1])), int(np.nanargmin(E[:, N]))
@@ -636,6 +871,8 @@ def band_edges(eig_ev, neig, nelec, ns, ef, dist, ticks, labels, kfrac):
         vk, vb = np.unravel_index(np.argmax(occ), E.shape)
         ck, cb = np.unravel_index(np.argmin(emp), E.shape)
         vbm, cbm = E[vk, vb], E[ck, cb]
+        if not np.isfinite(emp).any():                      # sem estados vazios listados (ex.: so os ocupados)
+            cbm = float("nan")
     return dict(vbm=vbm, cbm=cbm, vb=vb, cb=cb, vk=int(vk), ck=int(ck), gap=cbm - vbm, vkl=lab(vk), ckl=lab(ck),
                 direct=abs(dist[vk] - dist[ck]) < 1e-6, inside=inside)
 
@@ -701,7 +938,7 @@ def eh_malha(kfrac, lat_ang):
 MALHA = {"v": False}
 
 
-def kpath(kfrac, lat_ang, user_labels=None):
+def kpath(kfrac, lat_ang, user_labels=None, label_map=None):
     USADOS.add("setyawan2010")
     rec = 2 * np.pi * np.linalg.inv(lat_ang).T            # 1/Angstrom
     cart = kfrac @ rec
@@ -726,6 +963,9 @@ def kpath(kfrac, lat_ang, user_labels=None):
     typ, table = special_points(lat_ang)
 
     def name(k):
+        for v, lab in (label_map or []):                    # rotulos escritos pelo programa (CP2K, FHI-aims, exciting)
+            if np.allclose(np.asarray(v, float), np.asarray(k, float), atol=1e-4):
+                return lab
         kk = (np.asarray(k) + 0.5) % 1.0 - 0.5            # reduz para [-0.5,0.5)
         for lab, v in table.items():
             for sgn in (1, -1):
@@ -2545,7 +2785,7 @@ GAPCORR = {}
 
 def _n_ocupadas(B):
     h = B["hdr"]; ns = h["ns"]
-    N = [h["nelec"][0] / 2.0] if ns == 1 else [float(x) for x in h["nelec"][:ns]]
+    N = [h["nelec"][0] / (1.0 if h.get("spinor") else 2.0)] if ns == 1 else [float(x) for x in h["nelec"][:ns]]
     if any(abs(n - round(n)) > 1e-3 for n in N):
         return None
     return [int(round(n)) for n in N]
@@ -3240,7 +3480,7 @@ GAPS_CTX = {}      # P (pesos do .pdos_bin), O (orbitais), seed e seed puro, pre
 
 
 def _n_ocup(h):
-    ns = h["ns"]; N = [h["nelec"][s] / (2 if ns == 1 else 1) for s in range(ns)]
+    ns = h["ns"]; N = [h["nelec"][s] / (2 if ns == 1 and not h.get("spinor") else 1) for s in range(ns)]
     return None if any(abs(n - round(n)) > 1e-3 for n in N) else [int(round(n)) for n in N]
 
 
@@ -3331,7 +3571,7 @@ def write_summary(fn, base, dname, B, D, X, species, lat, typ, dist, ticks, labe
     edges = []
     for s in range(ns):
         e = band_edges(B["eig"][s] * HA2EV, h["neig"][s], h["nelec"][s], ns, ef_ev[s],
-                       dist, ticks, labels, B["kfrac"])
+                       dist, ticks, labels, B["kfrac"], h.get("spinor", False))
         edges.append(e)
         i0 = int(np.argmin(np.abs(egrid - efpos[s])))
         w(f"Spin{sp_(s)}:")
@@ -4140,6 +4380,1875 @@ def load_orca(fn):
 
 
 
+# =========================================================================== #
+#   3.0.1: CP2K, ABINIT, FHI-aims, Elk, exciting, Gaussian e Molden            #
+#   Cada leitor devolve um dicionario comum (R) e gen_to_virt registra o       #
+#   calculo no formato interno, como load_qe/load_orca. Nada e recalculado:    #
+#   E_F, energias e projecoes sao as que o programa escreveu.                  #
+# =========================================================================== #
+_NUM = r"[-+]?(?:\d+\.?\d*|\.\d+)(?:[EeDd][-+]?\d+)?"
+
+
+def _num(x):
+    return float(str(x).replace("D", "E").replace("d", "e"))
+
+
+def _nums(s):
+    return [_num(x) for x in re.findall(_NUM, s)]
+
+
+def _txt(fn, n=None):
+    with open(fn, errors="replace") as f:
+        return f.read(n) if n else f.read()
+
+
+def _rotulo_k(lab):
+    lab = str(lab).strip().strip("'\"")
+    return "Γ" if lab.upper() in ("G", "GAMMA", "\\GAMMA", "GM", "\\G") or lab == "Γ" else lab
+
+
+def _simbolo(s):
+    """'Si_1', 'Fe1', 'Ce.xml', 'cerium' -> simbolo do elemento (ou o texto original)."""
+    m = re.match(r"([A-Z][a-z]?)", str(s).strip())
+    if m and m.group(1) in SYMBOLS:
+        return m.group(1)
+    m = re.match(r"([a-z][a-z]?)", str(s).strip())
+    if m and m.group(1).capitalize() in SYMBOLS:
+        return m.group(1).capitalize()
+    return str(s)
+
+
+_L_DE = {"s": 0, "p": 1, "d": 2, "f": 3, "g": 4}
+
+
+def _R(code, **kw):
+    R = dict(code=code, eig=None, occ=None, kfrac=None, kw=None, ef=None, ef_fonte="", nelec=None, labelmap=None,
+             malha=False, pre=None, lat=None, atoms=None, molecula=False, E=None, func="", proj=None, curves=None, avisos=[], spinor=None, dos_prog=None)
+    R.update(kw)
+    return R
+
+
+def gen_to_virt(R, seed):
+    """Registra R (formato comum dos leitores 3.0.1) em _VIRT com o seed dado. eig em Ha, (ns, nk, nb)."""
+    eig = np.asarray(R["eig"], float)
+    ns, nk, nb = eig.shape
+    for a_ in R["avisos"]:
+        print(f" AVISO ({R['code']}): {a_}")
+    if R["molecula"]:                                       # como o ORCA: diagrama de niveis num unico ponto
+        occ = np.asarray(R["occ"], float)
+        homo = float(np.nanmax(eig[occ > 0.5])) if np.any(occ > 0.5) else float(np.nanmin(eig))
+        nelec = [float(occ[s].sum()) for s in range(ns)]
+        xyz = np.array([p for _, p in R["atoms"]], float) if R["atoms"] else np.zeros((1, 3))
+        Lbox = float(np.ptp(xyz, axis=0).max() + 12.0)
+        lat = np.eye(3) * Lbox
+        f = (xyz - (xyz.max(axis=0) + xyz.min(axis=0)) / 2) / Lbox + 0.5
+        sp = [n for n, _ in R["atoms"]] if R["atoms"] else []
+        B = dict(hdr=dict(nk=2, ns=ns, nelec=nelec, neig=[int(np.isfinite(eig[s_, 0]).sum()) for s_ in range(ns)],
+                          efermi=[homo] * ns, lattice=lat / BOHR2ANG,
+                          spinor=ns == 1 and float(occ.max()) <= 1.0 + 1e-6),
+                 header_lines=[], kidx=np.array([1, 2]), kfrac=np.zeros((2, 3)), kw=np.array([0.5, 0.5]),
+                 eig=np.concatenate([eig, eig], axis=1), code=R["code"],
+                 pre=(np.array([0.0, 1.0]), np.array([0.0, 1.0]), ["", ""]))
+    else:
+        if nk == 1:                                           # um so ponto k (Gamma): repetido, como o diagrama de niveis
+            R = dict(R)
+            eig = np.concatenate([eig, eig], axis=1)
+            R["occ"] = None if R["occ"] is None else np.concatenate([np.asarray(R["occ"], float)] * 2, axis=1)
+            R["kfrac"] = None if R["kfrac"] is None else np.concatenate([np.asarray(R["kfrac"], float)] * 2)
+            R["kw"] = [0.5, 0.5]
+            if R["proj"] is not None:
+                R["proj"] = dict(R["proj"], w=np.concatenate([np.asarray(R["proj"]["w"], float)] * 2, axis=1))
+            lab = "\u0393" if R["kfrac"] is None or np.allclose(R["kfrac"][0], 0) else "k1"
+            R["pre"] = (np.array([0.0, 1.0]), np.array([0.0, 1.0]), [lab, lab])
+            nk = 2
+        kw = np.ones(nk) if R["kw"] is None else np.asarray(R["kw"], float)
+        kw = kw / kw.sum()
+        ef = R["ef"]
+        if ef is None and R["occ"] is None:
+            ef = [0.0] * ns
+            print(f" AVISO ({R['code']}): sem o nivel de Fermi e sem ocupacoes nos arquivos: E_F = 0 na escala do arquivo.")
+        if ef is None:                                       # sem E_F escrito: o topo dos estados ocupados do proprio arquivo
+            occ = np.asarray(R["occ"], float)
+            ef = [float(np.max(eig[occ > 0.5 * occ.max()]))] * ns
+            print(f" AVISO ({R['code']}): sem o nivel de Fermi escrito pelo programa; uso o maior autovalor ocupado"
+                  f" dos arquivos ({ef[0] * HA2EV:.4f} eV). Carregue a saida principal para usar o E_F do programa.")
+        ef = list(ef) if len(ef) == ns else [ef[0]] * ns
+        if R["nelec"] is not None:
+            nelec = list(R["nelec"])
+        elif R["occ"] is not None:
+            occ = np.asarray(R["occ"], float)
+            nelec = [float(np.sum(occ[s].sum(axis=1) * kw)) for s in range(ns)]
+        else:
+            nelec = [_nelec_from_ef(eig[s] * HA2EV, ef[s] * HA2EV, kw) for s in range(ns)]
+            if ns == 1 and not R.get("spinor"):
+                nelec = [2 * nelec[0]]
+        nelec = [round(x) if abs(x - round(x)) < 1e-3 else x for x in nelec]
+        nelec = [sum(nelec)] if ns == 1 else nelec
+        spinor = R["spinor"] if R["spinor"] is not None else \
+            (ns == 1 and R["occ"] is not None and float(np.max(R["occ"])) <= 1.0 + 1e-6)
+        lat = np.asarray(R["lat"], float) if R["lat"] is not None else np.eye(3)
+        kfrac = np.asarray(R["kfrac"], float) if R["kfrac"] is not None else np.zeros((nk, 3))
+        B = dict(hdr=dict(nk=nk, ns=ns, nelec=nelec, neig=[nb] * ns, efermi=ef, lattice=lat / BOHR2ANG, spinor=spinor),
+                 header_lines=[], kidx=np.arange(1, nk + 1), kfrac=kfrac, kw=kw, eig=eig, code=R["code"])
+        if spinor:
+            print(f" AVISO ({R['code']}): ocupacao maxima 1 por estado (spin-orbita ou spin na segunda variacao): cada banda"
+                  " guarda um eletron e conta como um estado nos gaps.")
+        if R["pre"] is not None:
+            B["pre"] = R["pre"]
+        elif R["malha"] or R["kfrac"] is None or R["lat"] is None:
+            x = np.linspace(0, 1, nk)
+            B["pre"] = (x, np.array([0.0, 1.0]), ["k1", f"k{nk}"])
+            if nk > 1:
+                print(f" AVISO ({R['code']}): {os.path.basename(seed)} e uma malha de k-pontos (ou nao tem a rede), nao um"
+                      " caminho: o grafico de bandas segue a ordem da malha. Gap, DOS e PDOS continuam validos.")
+        if R["labelmap"]:
+            B["labelmap"] = R["labelmap"]
+        f = None
+        sp = []
+        if R["atoms"]:
+            sp = [n for n, _ in R["atoms"]]
+            f = np.array([p for _, p in R["atoms"]], float)
+    if R.get("dos_prog") is not None:
+        B["dos_prog"] = R["dos_prog"]
+    species = list(dict.fromkeys(sp))
+    Ef = R["E"]
+    struct = dict(lat=lat, sp=sp, f=f if f is not None else np.zeros((0, 3)), masses={}, src=R["code"])
+    C = dict(lat=lat, sp=sp or None, f=f, forces=None, pressure=None, E=dict(final=Ef, free=None, zeroK=None),
+             info=dict(functional=R["func"], cutoff=""))
+    X = dict(mull=[], bonds=[], species=species, zion={}, info=dict(functional=R["func"], cutoff="", energy=str(Ef)))
+    _VIRT[seed + ".bands"] = B
+    if sp:
+        _VIRT[seed + ".cell"] = dict(species=species, struct=struct)
+    _VIRT[seed + ".castep"] = dict(extra=X, struct=C, orbitals=({}, {}), zion={})
+    for chave in ("proj", "curves"):
+        Pj = R[chave]
+        if Pj is None:
+            continue
+        orbs = Pj["orbs"]
+        for o in orbs:
+            if o["sp"] not in species:
+                species.append(o["sp"])
+        P = _orbital_record([species.index(o["sp"]) + 1 for o in orbs], [o["ion"] for o in orbs], [o["l"] for o in orbs],
+                            [o["m"] for o in orbs], [o["shell"] for o in orbs])
+        if chave == "proj":
+            P["w"] = np.asarray(Pj["w"], float)              # (ns, nk, nb, norb)
+            P["kidx"], P["kfrac"] = np.arange(1, nk + 1), np.asarray(B["kfrac"], float)
+        else:
+            P["curves"] = dict(E=np.asarray(Pj["E"], float), ns=Pj["ns"], orbs=orbs, data=np.asarray(Pj["data"], float),
+                               ef=float(np.mean(B["hdr"]["efermi"])) * HA2EV)
+        _VIRT[seed + ".pdos_bin"] = P
+        break
+    return seed
+
+
+def _orb(sp, ion, l, m="", shell=None):
+    return dict(sp=sp, ion=int(ion), l=int(l), m=m or "spdfg"[min(l, 4)], shell=shell or "spdfg"[min(l, 4)])
+
+
+# ------------------------------- CP2K --------------------------------------- #
+def read_cp2k_bs(fn):
+    """Bandas do CP2K (PROJETO.bs, formato novo): por conjunto, pontos especiais com rotulo, k em fracionarias,
+    energias em eV e ocupacoes."""
+    pts, labelmap, cur = [], [], None
+    for l in _txt(fn).splitlines():
+        t = l.strip()
+        m = re.match(r"#\s*Special point\s+\d+\s+(" + _NUM + r")\s+(" + _NUM + r")\s+(" + _NUM + r")\s+(\S+)", t)
+        if m:
+            labelmap.append(([_num(m[1]), _num(m[2]), _num(m[3])], _rotulo_k(m[4])))
+            continue
+        m = re.match(r"#\s*Point\s+\d+\s+Spin\s+(\d+)\s*:\s*(" + _NUM + r")\s+(" + _NUM + r")\s+(" + _NUM + r")\s+(" + _NUM + r")", t)
+        if m:
+            cur = dict(s=int(m[1]) - 1, k=[_num(m[2]), _num(m[3]), _num(m[4])], w=_num(m[5]), e=[], o=[])
+            pts.append(cur)
+            continue
+        if t.startswith("#") or not t or cur is None:
+            continue
+        p = t.split()
+        if len(p) >= 3:
+            cur["e"].append(_num(p[1])); cur["o"].append(_num(p[2]))
+    if not pts:
+        raise ValueError(f"{fn}: nenhum ponto k no formato do CP2K (# Point ... Spin ...)")
+    ns = max(p["s"] for p in pts) + 1
+    por = [[p for p in pts if p["s"] == s] for s in range(ns)]
+    nk = min(len(x) for x in por)
+    nb = min(len(p["e"]) for p in pts)
+    eig = np.array([[p["e"][:nb] for p in x[:nk]] for x in por]) / HA2EV
+    occ = np.array([[p["o"][:nb] for p in x[:nk]] for x in por])
+    return dict(eig=eig, occ=occ, kfrac=np.array([p["k"] for p in por[0][:nk]]), kw=np.array([p["w"] for p in por[0][:nk]]),
+                labelmap=labelmap)
+
+
+def read_cp2k_out(fn):
+    t = _txt(fn)
+    O = dict(ef=None, lat=None, atoms=None, E=None, func="", nelec=None, uks="UKS" in t and "Spin unrestricted" in t)
+    ef = re.findall(r"Fermi [Ee]nergy\s*(\[eV\])?\s*:\s*(" + _NUM + ")", t)
+    if ef:
+        u, v = ef[-1]
+        O["ef"] = _num(v) / HA2EV if u else _num(v)
+    vec = re.findall(r"CELL\|\s*Vector\s+([abc])\s*\[angstrom\]\s*:\s*(" + _NUM + r")\s+(" + _NUM + r")\s+(" + _NUM + ")", t)
+    if len(vec) >= 3:
+        O["lat"] = np.array([[_num(x) for x in v[1:]] for v in vec[-3:]])
+    L = t.splitlines()
+    ini = [i for i, l in enumerate(L) if "ATOMIC COORDINATES IN" in l and "angstrom" in l.lower()]
+    if ini:
+        at = []
+        for l in L[ini[-1] + 3:]:
+            p = l.split()
+            if len(p) < 7 or not p[0].isdigit():
+                if at:
+                    break
+                continue
+            at.append((_simbolo(p[2]), np.array([_num(x) for x in p[4:7]])))
+        O["atoms"] = at or None
+    e = re.findall(r"ENERGY\|\s*Total FORCE_EVAL \( QS \) energy[^:]*:\s*(" + _NUM + ")", t)
+    if e:
+        O["E"] = _num(e[-1]) * HA2EV
+    f = re.findall(r"FUNCTIONAL\|\s*(.+)", t)
+    if f:
+        O["func"] = f[0].strip().rstrip(":")
+    ne = re.findall(r"Number of electrons:\s+(\d+)", t)
+    if ne:
+        O["nelec"] = [float(ne[0]), float(ne[1])] if O["uks"] and len(ne) > 1 else [float(ne[0])]
+    return O
+
+
+def read_cp2k_pdos(fns):
+    """Arquivos .pdos do CP2K (um por tipo de atomo e spin): autovalores no ponto Gamma com os pesos por orbital."""
+    por = {}
+    for fn in sorted(fns):
+        L = _txt(fn).splitlines()
+        h = re.search(r"atomic kind\s+(\S+).*E\(Fermi\)\s*=\s*(" + _NUM + ")", L[0])
+        if not h:
+            continue
+        cols = L[1].lstrip("#").split()
+        cols = cols[cols.index("Occupation") + 1:] if "Occupation" in cols else cols[3:]
+        s = 1 if re.search(r"BETA", os.path.basename(fn), re.I) else 0
+        d = np.array([_nums(l) for l in L[2:] if l.strip() and not l.lstrip().startswith("#")])
+        por.setdefault(s, []).append(dict(kind=h[1], ef=_num(h[2]), cols=cols, d=d, fn=fn))
+    if not por:
+        raise ValueError("nenhum .pdos do CP2K reconhecido")
+    ns = len(por)
+    ref = por[0][0]
+    nb = min(x["d"].shape[0] for v in por.values() for x in v)
+    eig = np.array([[por[s][0]["d"][:nb, 1]] for s in range(ns)])
+    occ = np.array([[por[s][0]["d"][:nb, 2]] for s in range(ns)])
+    orbs, cnt = [], {}
+    for x in por[0]:
+        el = _simbolo(x["kind"])
+        cnt[el] = cnt.get(el, 0) + 1
+        for c in x["cols"]:
+            l = _L_DE.get(c[0].lower(), 0)
+            orbs.append(_orb(el, cnt[el], l, c))
+    w = np.zeros((ns, 1, nb, len(orbs)))
+    for s in range(ns):
+        j = 0
+        for x in por[s]:
+            n = len(x["cols"])
+            w[s, 0, :, j:j + n] = x["d"][:nb, 3:3 + n]
+            j += n
+    av = ["PDOS do CP2K: autovalores e pesos do ponto Gamma escritos nos .pdos (um tipo de atomo por arquivo;"
+          " atomos do mesmo tipo vem somados)."]
+    return dict(eig=eig, occ=occ, ef=[ref["ef"]] * ns, orbs=orbs, w=w, avisos=av)
+
+
+def _cp2k_projeto(fn):
+    return re.sub(r"-(ALPHA|BETA)?_?k\d+-\d+\.pdos$|-(ALPHA|BETA)_list\d+-\d+\.pdos$|\.pdos$", "", os.path.basename(fn), flags=re.I)
+
+
+def load_cp2k(arqs, nome):
+    """arqs: arquivos do CP2K de uma pasta (.bs, .pdos, .out). Devolve (seed principal, seed da PDOS ou None)."""
+    out = next((f for f in arqs if f.lower().endswith((".out", ".log")) and "CP2K|" in _txt(f, 200000)), None)
+    O = read_cp2k_out(out) if out else dict(ef=None, lat=None, atoms=None, E=None, func="", nelec=None, uks=False)
+    frac = None
+    if O["atoms"] and O["lat"] is not None:
+        frac = [(n, p @ np.linalg.inv(O["lat"])) for n, p in O["atoms"]]
+    base = os.path.join(os.path.dirname(os.path.abspath(arqs[0])), nome)
+    seed = dseed = None
+    bs = [f for f in arqs if f.lower().endswith(".bs")]
+    pd = [f for f in arqs if f.lower().endswith(".pdos")]
+    projs = sorted({_cp2k_projeto(f) for f in pd})
+    if len(projs) > 1:                                        # varios projetos na pasta: so o primeiro (avisa)
+        print(f" AVISO (CP2K): .pdos de {len(projs)} projetos ({', '.join(projs)}); usando {projs[0]}.")
+        pd = [f for f in pd if _cp2k_projeto(f) == projs[0]]
+    if bs:
+        b = read_cp2k_bs(bs[0])
+        ns = b["eig"].shape[0]
+        R = _R("CP2K", eig=b["eig"], occ=b["occ"], kfrac=b["kfrac"], kw=b["kw"], labelmap=b["labelmap"],
+               ef=[O["ef"]] * ns if O["ef"] is not None else None, lat=O["lat"], atoms=frac, E=O["E"], func=O["func"])
+        seed = gen_to_virt(R, base)
+    if pd:
+        P = read_cp2k_pdos(pd)
+        R = _R("CP2K", eig=P["eig"], occ=P["occ"], kfrac=[[0, 0, 0]], kw=[1.0], ef=P["ef"], lat=O["lat"], atoms=frac,
+               E=O["E"], func=O["func"], malha=True, pre=(np.array([0.0, 1.0]), np.array([0.0, 1.0]), ["Γ", "Γ"]),
+               proj=dict(orbs=P["orbs"], w=P["w"]), avisos=P["avisos"])
+        if seed and P["eig"].shape[0] == _VIRT[seed + ".bands"]["hdr"]["ns"]:
+            dseed = gen_to_virt(R, base + "_PDOS")
+        elif seed:                                           # spins diferentes (ex.: so o ALPHA): calculo separado, DOS das bandas
+            gen_to_virt(R, base + "_PDOS")
+            print(f" AVISO (CP2K): os .pdos tem {P['eig'].shape[0]} spin(s) e o .bs tem {_VIRT[seed + '.bands']['hdr']['ns']};"
+                  f" a PDOS fica em {os.path.basename(base)}_PDOS (rode o BrUMaRe nela com --dos-seed) e a DOS usa as bandas.")
+        else:
+            seed = gen_to_virt(R, base)
+    if seed is None:
+        raise ValueError("CP2K: carregue o .bs (bandas) ou os .pdos")
+    return seed, dseed
+
+
+# ------------------------------- ABINIT ------------------------------------- #
+def _abinit_vars(t):
+    """Variaveis do eco final (depois de '== END DATASET(S)'): nome com sufixo do dataset -> lista de textos."""
+    i = t.find("END DATASET(S)")
+    L = t[i:].splitlines()[1:] if i >= 0 else []
+    V, cur = {}, None
+    for l in L:
+        if l.startswith("=" * 20):
+            if V:
+                break
+            continue
+        m = re.match(r"^[ -]\s*([a-z][a-z_]*?)(\d*)\s+(" + _NUM + r"\b.*)$", l)
+        if m:
+            cur = m[1] + m[2]; V[cur] = m[3].split(); continue
+        if cur and re.match(r"^\s+[-+.\d]", l):
+            V[cur] += l.split()
+        else:
+            cur = None
+    return V
+
+
+def _abinit_get(V, nome, ds):
+    return V.get(f"{nome}{ds}", V.get(nome))
+
+
+def read_abinit_abo(fn):
+    """Saida principal do ABINIT (.abo/.out): um R por dataset com bloco de autovalores."""
+    t = _txt(fn)
+    V = _abinit_vars(t)
+    corpo = t[:t.find("END DATASET(S)")] if "END DATASET(S)" in t else t
+    partes = re.split(r"\n== DATASET\s+(\d+)\s*=+", corpo)
+    dsets = [(partes[i], partes[i + 1]) for i in range(1, len(partes) - 1, 2)] or [("", corpo)]
+    natom = int(float(_abinit_get(V, "natom", "")[0]))
+    znucl = [_num(x) for x in _abinit_get(V, "znucl", "")]
+    out, ef_ant = [], None
+    for ds, txt in dsets:
+        dsn = ds if len(dsets) > 1 else ""
+        mf = re.findall(r"Fermi \(or HOMO\) energy \(hartree\)\s*=\s*(" + _NUM + ")", txt)
+        ef = _num(mf[-1]) if mf else ef_ant
+        ef_ant = ef
+        L = txt.splitlines()
+        ini = [i for i, l in enumerate(L) if re.match(r"\s*Eigenvalues \(\s*(hartree|eV)\s*\) for nkpt=", l)]
+        if not ini:
+            continue
+        i0 = ini[-1]
+        un = 1.0 / HA2EV if "eV" in L[i0].split("for")[0] else 1.0
+        blocos, cur, modo, trunc = {0: []}, None, "e", False
+        s = 0
+        for l in L[i0 + 1:]:
+            if "SPIN UP" in l:
+                s = 0; blocos.setdefault(0, []); continue
+            if "SPIN DOWN" in l:
+                s = 1; blocos.setdefault(1, []); continue
+            if "prtvol=0 or 1, do not print more k-points" in l:
+                trunc = True; continue
+            m = re.match(r"\s*kpt#\s*\d+,\s*nband=\s*(\d+),\s*wtk=\s*(" + _NUM + r"),\s*kpt=\s*(" + _NUM + r")\s+(" + _NUM + r")\s+(" + _NUM + ")", l)
+            if m:
+                cur = dict(nb=int(m[1]), w=_num(m[2]), k=[_num(m[3]), _num(m[4]), _num(m[5])], e=[], o=[])
+                blocos[s].append(cur); modo = "e"; continue
+            if "occupation numbers" in l:
+                modo = "o"; continue
+            if cur is not None and re.match(r"^\s*(" + _NUM + r"\s*)+$", l):
+                (cur["e"] if modo == "e" else cur["o"]).extend(_nums(l)); continue
+            if cur is not None and (not l.strip() or re.match(r"\s*(Total energy|Fermi|--|=)", l) or l.strip()[0].isalpha()):
+                break
+        ns = len([b for b in blocos.values() if b])
+        nk = min(len(blocos[x]) for x in range(ns))
+        nb = min(len(p["e"]) for x in range(ns) for p in blocos[x][:nk])
+        eig = np.array([[p["e"][:nb] for p in blocos[x][:nk]] for x in range(ns)]) * un
+        temocc = all(len(p["o"]) >= nb for x in range(ns) for p in blocos[x][:nk])
+        occ = np.array([[p["o"][:nb] for p in blocos[x][:nk]] for x in range(ns)]) if temocc else None
+        acell = [_num(x) for x in _abinit_get(V, "acell", dsn)[:3]] if _abinit_get(V, "acell", dsn) else [1.0, 1.0, 1.0]
+        if _abinit_get(V, "acell", dsn) and any(u.lower().startswith("angstr") for u in _abinit_get(V, "acell", dsn)):
+            acell = [x / BOHR2ANG for x in acell]
+        rp = _abinit_get(V, "rprim", dsn)
+        rprim = np.array([_num(x) for x in rp[:9]]).reshape(3, 3) if rp else np.eye(3)
+        lat = rprim * np.array(acell)[:, None] * BOHR2ANG              # linhas: vetores da rede (Angstrom)
+        xr = _abinit_get(V, "xred", dsn)
+        if xr:
+            f = np.array([_num(x) for x in xr[:3 * natom]]).reshape(natom, 3)
+        else:
+            xa = _abinit_get(V, "xangst", dsn)
+            f = np.array([_num(x) for x in xa[:3 * natom]]).reshape(natom, 3) @ np.linalg.inv(lat)
+        ty = [int(float(x)) for x in _abinit_get(V, "typat", dsn)[:natom]] if _abinit_get(V, "typat", dsn) else [1] * natom
+        sp = [SYMBOLS[int(round(znucl[i - 1]))] for i in ty]
+        kopt = _abinit_get(V, "kptopt", dsn)
+        caminho = kopt is not None and int(float(kopt[0])) < 0
+        et = _abinit_get(V, "etotal", dsn)
+        ne = re.findall(r"nelect:\s*(" + _NUM + ")", txt)
+        ixc = _abinit_get(V, "ixc", dsn)
+        av = []
+        if trunc:
+            av.append(f"DS{ds}: o .abo so lista {nk} k-pontos (prtvol 0/1); para todos use prtvol 1 ou o arquivo _EIG.")
+        if ef is None:
+            av.append(f"DS{ds}: sem 'Fermi (or HOMO) energy' no .abo.")
+        out.append((ds, _R("ABINIT", eig=eig, occ=occ, kfrac=[p["k"] for p in blocos[0][:nk]],
+                           kw=[p["w"] for p in blocos[0][:nk]], ef=[ef] * ns if ef is not None else None,
+                           nelec=[_num(ne[-1])] if (ne and ns == 1) else None, malha=not caminho,
+                           lat=lat, atoms=list(zip(sp, f)), E=_num(et[0]) * HA2EV if et else None,
+                           func=f"ixc = {ixc[0]}" if ixc else "", avisos=av)))
+    if not out:
+        raise ValueError(f"{fn}: sem bloco 'Eigenvalues (...) for nkpt=' no .abo")
+    return out
+
+
+def read_abinit_dos(fn):
+    """Arquivo _DOS do ABINIT (prtdos 1/2): energia (Ha) e DOS (estados/Ha); um bloco por spin."""
+    blocos, cur = [], []
+    for l in _txt(fn).splitlines():
+        if l.lstrip().startswith("#"):
+            if cur and re.search(r"[Ss]pin|isppol", l):
+                blocos.append(np.array(cur)); cur = []
+            continue
+        v = _nums(l)
+        if len(v) >= 2:
+            cur.append(v[:2])
+    if cur:
+        blocos.append(np.array(cur))
+    n = min(len(b) for b in blocos)
+    return _dos_prog(blocos[0][:n, 0] * HA2EV, [b[:n, 1] / HA2EV for b in blocos[:2]], fn)
+
+
+def load_abinit(fn):
+    base = re.sub(r"\.(abo|out|log)$", "", os.path.abspath(fn))
+    res = read_abinit_abo(fn)
+    seeds = []
+    pasta, raiz = os.path.dirname(base), os.path.basename(base)
+    for ds, R in res:                                       # DOS escrita pelo ABINIT (prtdos): RAIZo[_DSn]_DOS
+        for f in sorted(os.listdir(pasta)):
+            m = re.match(re.escape(raiz) + r"o?(?:_DS(\d+))?_DOS$", f)
+            if m and (m[1] is None or m[1] == str(ds) or len(res) == 1):
+                R["dos_prog"] = read_abinit_dos(os.path.join(pasta, f))
+        seeds.append((R, gen_to_virt(R, base + (f"_DS{ds}" if len(res) > 1 else ""))))
+    cam = [s for R, s in seeds if not R["malha"]]
+    mal = [s for R, s in seeds if R["malha"]]
+    principal = cam[-1] if cam else mal[-1]
+    return principal, (mal[-1] if cam and mal else None)
+
+
+# ------------------------------ FHI-aims ------------------------------------ #
+def _aims_geom(txt):
+    lat, atoms = [], []
+    for l in txt.splitlines():
+        p = l.split("#")[0].split()
+        if not p:
+            continue
+        if p[0] == "lattice_vector" and len(p) >= 4:
+            lat.append([_num(x) for x in p[1:4]])
+        elif p[0] in ("atom", "atom_frac") and len(p) >= 5:
+            atoms.append((p[0], [_num(x) for x in p[1:4]], _simbolo(p[4])))
+    return lat, atoms
+
+
+def read_aims_dir(arqs):
+    """Pasta do FHI-aims: band1XXX.out/band2XXX.out, control.in, geometry.in, saida principal e PDOS (atom_proj/l_proj)."""
+    nomes = {os.path.basename(f): f for f in arqs}
+    princ = next((f for f in arqs if f.lower().endswith((".out", ".log")) and not re.match(r"^(GW_)?band\d{4}\.out$", os.path.basename(f))
+                  and "FHI-aims" in _txt(f, 4000)), None)
+    tp = _txt(princ) if princ else ""
+    ctl = _txt(nomes["control.in"]) if "control.in" in nomes else ""
+    if not ctl and princ:
+        k = tp.find("Parsing control.in")
+        j = tp.find("Completed first pass over input file control.in", k)
+        ctl = tp[k:j] if k >= 0 and j > k else ""
+    geo = _txt(nomes["geometry.in"]) if "geometry.in" in nomes else tp
+    if princ and "geometry.in" not in nomes:                   # o eco do geometry.in na saida (antes da 1.a iteracao)
+        k = tp.find("Parsing geometry.in")
+        j = tp.find("Completed first pass over input file geometry.in", k)
+        geo = tp[k:j] if k >= 0 and j > k else ""
+    latl, at = _aims_geom(geo)
+    lat = np.array(latl) if len(latl) == 3 else None
+    atoms = None
+    if at:
+        atoms = []
+        for kind, v, el in at:
+            v = np.array(v)
+            atoms.append((el, v if kind == "atom_frac" or lat is None else v @ np.linalg.inv(lat)))
+        if lat is None:
+            atoms = [(el, np.array(v)) for kind, v, el in at]
+    segs = []
+    for l in ctl.splitlines():
+        p = l.split("#")[0].split()
+        if len(p) >= 8 and p[0] == "output" and p[1] == "band":
+            segs.append(([_num(x) for x in p[2:5]], [_num(x) for x in p[5:8]], p[9:11] if len(p) >= 11 else []))
+    ef, fonte = None, ""
+    mf = re.findall(r"Chemical potential(?: \(Fermi level\))?(?: in eV)?\s*(?:is|:)\s*(" + _NUM + ")", tp)
+    if mf:
+        ef, fonte = _num(mf[-1]) / HA2EV, "saida principal"
+    Et = re.findall(r"\| Total energy of the DFT / Hartree-Fock s\.c\.f\. calculation\s*:\s*(" + _NUM + ")", tp)
+    xc = re.findall(r"^\s*xc\s+(\S+)", ctl, re.M)
+    nel = re.findall(r"a total of\s+(" + _NUM + r")\s+electrons", tp)
+    av = []
+    bandas = sorted(f for f in nomes if re.match(r"^band[12]\d{3}\.out$", f))
+    R = None
+    if bandas:
+        ns = 2 if any(f.startswith("band2") for f in bandas) else 1
+        E_, O_, K_ = [[] for _ in range(ns)], [[] for _ in range(ns)], []
+        for s in range(ns):
+            for f in [x for x in bandas if x.startswith(f"band{s + 1}")]:
+                for l in _txt(nomes[f]).splitlines():
+                    v = _nums(l)
+                    if len(v) < 6:
+                        continue
+                    if s == 0:
+                        K_.append(v[1:4])
+                    O_[s].append(v[4::2]); E_[s].append(v[5::2])
+        nb = min(len(x) for s in range(ns) for x in E_[s])
+        nk = min(len(E_[s]) for s in range(ns))
+        eig = np.array([[x[:nb] for x in E_[s][:nk]] for s in range(ns)]) / HA2EV
+        occ = np.array([[x[:nb] for x in O_[s][:nk]] for s in range(ns)])
+        lm = []
+        for a, b, labs in segs:
+            if len(labs) == 2:
+                lm += [(a, _rotulo_k(labs[0])), (b, _rotulo_k(labs[1]))]
+        R = _R("FHI-aims", eig=eig, occ=occ, kfrac=np.array(K_[:nk]), labelmap=lm or None)
+        if nel and ns == 1 and occ.max() > 1.0 + 1e-6:
+            R["nelec"] = [_num(nel[-1])]                       # total da saida principal (as ocupacoes do caminho sao aproximadas)
+    elif princ:                                                 # sem band*.out: os autovalores impressos na saida
+        L = tp.splitlines()
+        i0 = max([i for i, l in enumerate(L) if "Writing Kohn-Sham eigenvalues" in l] or [-1])
+        if i0 >= 0:
+            blocos, cur, s = {}, None, 0
+            for l in L[i0 + 1:]:
+                if "Spin-up eigenvalues" in l:
+                    s = 0; continue
+                if "Spin-down eigenvalues" in l:
+                    s = 1; continue
+                m = re.match(r"\s*\|?\s*K-point:\s*\d+\s+at\s+(" + _NUM + r")\s+(" + _NUM + r")\s+(" + _NUM + ")", l)
+                if m:
+                    cur = dict(k=[_num(m[1]), _num(m[2]), _num(m[3])], e=[], o=[]); blocos.setdefault(s, []).append(cur); continue
+                m = re.match(r"\s*\d+\s+(" + _NUM + r")\s+(" + _NUM + r")\s+(" + _NUM + r")\s*$", l)
+                if m:
+                    if cur is None:
+                        cur = dict(k=[0.0, 0.0, 0.0], e=[], o=[]); blocos.setdefault(s, []).append(cur)
+                    cur["o"].append(_num(m[1])); cur["e"].append(_num(m[3])); continue
+                if "What follows are estimated values" in l or "Highest occupied state" in l or "Current spin moment" in l:
+                    break
+            if blocos:
+                ns = len(blocos)
+                nk = min(len(b) for b in blocos.values())
+                nb = min(len(p["e"]) for b in blocos.values() for p in b[:nk])
+                eig = np.array([[p["e"][:nb] for p in blocos[s][:nk]] for s in range(ns)]) / HA2EV
+                occ = np.array([[p["o"][:nb] for p in blocos[s][:nk]] for s in range(ns)])
+                R = _R("FHI-aims", eig=eig, occ=occ, kfrac=[p["k"] for p in blocos[0][:nk]], malha=True,
+                       molecula=lat is None)
+                if lat is not None:
+                    av.append("sem band*.out: autovalores dos k-pontos impressos na saida principal (nao e caminho).")
+    if R is None:
+        raise ValueError("FHI-aims: carregue os band1XXX.out ou a saida principal com os autovalores")
+    # PDOS ja calculada pelo FHI-aims (curvas)
+    pd = {}
+    for f in nomes:
+        m = re.match(r"^atom_proj(?:ected)?_dos_(?:spin_(up|dn|down))?_?([A-Z][a-z]?)(\d{4})(_raw)?\.dat$", f)
+        m2 = re.match(r"^([A-Z][a-z]?)_l_proj_dos(?:_spin_(up|dn|down))?(_raw)?\.dat$", f)
+        if m:
+            k = ("atom", m[2], int(m[3]), 1 if m[1] in ("dn", "down") else 0)
+            raw = bool(m[4])
+        elif m2:
+            k = ("sp", m2[1], 0, 1 if m2[2] in ("dn", "down") else 0)
+            raw = bool(m2[3])
+        else:
+            continue
+        if k not in pd or (pd[k][1] and not raw):
+            pd[k] = (nomes[f], raw)
+    if any(k[0] == "atom" for k in pd):
+        pd = {k: v for k, v in pd.items() if k[0] == "atom"}
+    curves = None
+    if pd:
+        nsP = 2 if any(k[3] == 1 for k in pd) else 1
+        chaves = sorted({k[:3] for k in pd}, key=lambda k: (k[2], k[1]))
+        cnt, ions = {}, {}
+        for k in chaves:
+            cnt[k[1]] = cnt.get(k[1], 0) + 1; ions[k] = cnt[k[1]] if k[0] == "atom" else 1
+        orbs, data, Eg = [], [], None
+        for k in chaves:
+            blocos = []
+            for s in range(nsP):
+                fn, raw = pd.get(k + (s,), (None, None))
+                if fn is None:
+                    blocos.append(None); continue
+                T = _txt(fn)
+                mu = re.search(r"mu\s*=\s*(" + _NUM + ")", T)
+                d = np.array([_nums(l) for l in T.splitlines() if l.strip() and not l.lstrip().startswith("#")])
+                E = d[:, 0] + (_num(mu[1]) if mu else 0.0)
+                if Eg is None:
+                    Eg = E
+                blocos.append(np.array([np.interp(Eg, E, d[:, c]) for c in range(2, d.shape[1])]))
+            nl = max(b.shape[0] for b in blocos if b is not None)
+            for l in range(nl):
+                orbs.append(_orb(k[1], ions[k], l))
+                data.append([blocos[s][l] if blocos[s] is not None else np.zeros_like(Eg) for s in range(nsP)])
+        curves = dict(E=Eg, ns=nsP, orbs=orbs, data=np.array(data))
+        if not any(k[0] == "atom" for k in pd):
+            av.append("PDOS por especie (arquivos *_l_proj_dos): os atomos de cada elemento vem somados.")
+    ns = R["eig"].shape[0]
+    if ef is None:
+        for f in [nomes[n] for n in nomes if n.endswith(".dat")]:
+            mu = re.search(r"mu\s*=\s*(" + _NUM + ")", _txt(f, 600))
+            if mu:
+                ef, fonte = _num(mu[1]) / HA2EV, "cabecalho da DOS"
+                break
+    if bandas:                                                 # band*.out: o FHI-aims escreve E - mu
+        if ef is not None:
+            R["eig"] = R["eig"] + ef
+            av.append(f"band*.out traz E - mu; somei mu = {ef * HA2EV:.4f} eV ({fonte}).")
+        else:
+            ef = 0.0
+            av.append("band*.out traz E - mu e nao achei mu (saida principal ou DOS): E_F = 0 na escala do arquivo.")
+    dosp = None
+    kd = next((nomes[n] for n in ("KS_DOS_total.dat", "KS_DOS_total_tetrahedron.dat", "KS_DOS_total_raw.dat") if n in nomes), None)
+    if kd:
+        T = _txt(kd)
+        mu = re.search(r"mu\s*=\s*(" + _NUM + ")", T)
+        d = _colunas(kd, 2)
+        dosp = _dos_prog(d[:, 0] + (_num(mu[1]) if mu else 0.0), [d[:, c] for c in range(1, min(d.shape[1], 3))], kd)
+    R.update(ef=[ef] * ns if ef is not None else None, lat=lat, atoms=atoms, E=_num(Et[-1]) if Et else None,
+             func=xc[0] if xc else "", curves=curves, avisos=av, dos_prog=dosp)
+    if R["molecula"]:
+        R["atoms"] = [(el, np.array(v)) for kind, v, el in at]
+    return R
+
+
+def load_aims(arqs, nome):
+    R = read_aims_dir(arqs)
+    return gen_to_virt(R, os.path.join(os.path.dirname(os.path.abspath(arqs[0])), nome)), None
+
+
+# ---------------------------- Elk e exciting --------------------------------- #
+def _elk_info_struct(t):
+    L = t.splitlines()
+    i = next((k for k, l in enumerate(L) if re.match(r"\s*Lattice vectors(?: \(cartesian\))?\s*:", l)), None)
+    if i is None:
+        return None, None
+    lat = np.array([_nums(L[i + j])[:3] for j in (1, 2, 3)]) * BOHR2ANG
+    atoms, el = [], None
+    for l in L[i:]:
+        m = re.match(r"\s*Species\s*:\s*\d+\s*\((\w+)\)", l)
+        if m:
+            el = _simbolo(m[1]); continue
+        m = re.match(r"\s*\d+\s*:\s*(" + _NUM + r")\s+(" + _NUM + r")\s+(" + _NUM + ")", l)
+        if m and el:
+            atoms.append((el, np.array([_num(m[1]), _num(m[2]), _num(m[3])])))
+        if re.match(r"\s*Total number of atoms per unit cell", l) or "Spin treatment" in l or "Brillouin zone sampling" in l and atoms:
+            break
+    return lat, atoms
+
+
+def _exciting_input(t):
+    m = re.search(r"<crystal([^>]*)>(.*?)</crystal>", t, re.S)
+    if not m:
+        return None, None
+    sc = re.search(r'scale\s*=\s*"\s*(' + _NUM + ')', m[1])
+    sc = _num(sc[1]) if sc else 1.0
+    st = re.search(r'stretch\s*=\s*"([^"]*)"', m[1])
+    st = _nums(st[1]) if st else [1.0, 1.0, 1.0]
+    lat = np.array([_nums(v)[:3] for v in re.findall(r"<basevect>([^<]*)</basevect>", m[2])]) * sc * np.array(st)[:, None] * BOHR2ANG
+    cart = re.search(r'<structure[^>]*cartesian\s*=\s*"true"', t) is not None
+    atoms = []
+    for sp_, corpo in re.findall(r'<species([^>]*)>(.*?)</species>', t, re.S):
+        nm = re.search(r'chemicalSymbol\s*=\s*"([^"]+)"', sp_) or re.search(r'speciesfile\s*=\s*"([^".]+)', sp_)
+        el = _simbolo(nm[1])
+        for c in re.findall(r'<atom[^>]*coord\s*=\s*"([^"]*)"', corpo):
+            v = np.array(_nums(c)[:3])
+            atoms.append((el, np.linalg.solve((lat / BOHR2ANG).T, v) if cart else v))
+    return lat, atoms
+
+
+def _elk_blocos(fn):
+    """Arquivo com blocos separados por linha em branco (TDOS.OUT, PDOS_*.OUT, BAND.OUT): lista de arrays (n, 2)."""
+    B, cur = [], []
+    for l in _txt(fn).splitlines():
+        v = _nums(l)
+        if len(v) >= 2:
+            cur.append(v[:2])
+        elif cur:
+            B.append(np.array(cur)); cur = []
+    if cur:
+        B.append(np.array(cur))
+    return B
+
+
+def read_elk_dir(arqs):
+    nomes = {os.path.basename(f): f for f in arqs}
+    info = _txt(nomes["INFO.OUT"]) if "INFO.OUT" in nomes else ""
+    exc = "input.xml" in nomes or "EXCITING" in info[:3000]
+    code = "exciting" if exc else "Elk"
+    lat = atoms = None
+    if "input.xml" in nomes:
+        lat, atoms = _exciting_input(_txt(nomes["input.xml"]))
+    if lat is None and info:
+        lat, atoms = _elk_info_struct(info)
+    ef, fonte = None, ""
+    if "EFERMI.OUT" in nomes:
+        ef = _nums(_txt(nomes["EFERMI.OUT"]))[0]
+    else:
+        m = re.findall(r"^\s*Fermi(?: energy)?\s*:\s*(" + _NUM + ")", info, re.M)
+        if m:
+            ef = _num(m[-1])
+    Et = re.findall(r"^\s*total energy\s*:\s*(" + _NUM + ")", info, re.M | re.I)
+    xc = re.findall(r"Exchange-correlation (?:functional|type)\s*:\s*(.+)", info)
+    av = []
+    R = None
+    if "bandstructure.dat" in nomes:                            # exciting: k em fracionarias e E - E_F (Ha)
+        rows = [_nums(l) for l in _txt(nomes["bandstructure.dat"]).splitlines() if l.strip() and not l.lstrip().startswith("#")]
+        rows = np.array([r for r in rows if len(r) >= 7])
+        nb, nk = int(rows[:, 0].max()), int(rows[:, 1].max())
+        eig = np.full((1, nk, nb), np.nan); K = np.zeros((nk, 3))
+        for r in rows:
+            b, k = int(r[0]) - 1, int(r[1]) - 1
+            eig[0, k, b] = r[6]; K[k] = r[2:5]
+        eig += ef or 0.0
+        lm = None
+        if "bandstructure.xml" in nomes:
+            lm = [(_nums(c)[:3], _rotulo_k(lb)) for lb, c in
+                  re.findall(r'<vertex[^>]*label="([^"]*)"[^>]*coord="([^"]*)"', _txt(nomes["bandstructure.xml"]))]
+        R = _R(code, eig=eig, kfrac=K, labelmap=lm or None, nelec=None)
+        av.append("bandstructure.dat: energias somadas ao E_F do EFERMI.OUT/INFO.OUT (o arquivo traz E - E_F).")
+    elif "BAND.OUT" in nomes and "BANDLINES.OUT" in nomes:     # Elk: distancia e E - E_F, sem k
+        B = _elk_blocos(nomes["BAND.OUT"])
+        nb, nk = len(B), min(len(b) for b in B)
+        eig = np.array([[b[:nk, 1] for b in B]]).transpose(0, 2, 1) + (ef or 0.0)
+        dist = B[0][:nk, 0]
+        vt = sorted({round(x, 8) for x in _nums(_txt(nomes["BANDLINES.OUT"]))[::2]})
+        R = _R(code, eig=eig, pre=(dist, np.array(vt), [""] * len(vt)))
+        av.append("BAND.OUT do Elk nao traz os k-pontos: sem rotulos automaticos (digite-os em Rotulos).")
+    if "EIGVAL.OUT" in nomes:                                    # malha do SCF, com ocupacoes
+        L = _txt(nomes["EIGVAL.OUT"]).splitlines()
+        K, E_, O_ = [], [], []
+        for l in L:
+            if "k-point, vkl" in l:
+                K.append(_nums(l)[1:4]); E_.append([]); O_.append([])
+            elif K:
+                v = _nums(l)
+                if len(v) == 3 and "nst" not in l:
+                    E_[-1].append(v[1]); O_[-1].append(v[2])
+        nb = min(len(x) for x in E_)
+        kw = None
+        if "KPOINTS.OUT" in nomes:
+            kw = [_nums(l)[4] for l in _txt(nomes["KPOINTS.OUT"]).splitlines()[1:] if len(_nums(l)) >= 5][:len(K)]
+        M = _R(code, eig=np.array([[x[:nb] for x in E_]]), occ=np.array([[x[:nb] for x in O_]]), kfrac=K, kw=kw, malha=True)
+        if R is None:
+            R, M = M, None
+    else:
+        M = None
+    if R is None:
+        raise ValueError(f"{code}: carregue EIGVAL.OUT, bandstructure.dat ou BAND.OUT + BANDLINES.OUT")
+    curves = None
+    pd = sorted(f for f in nomes if re.match(r"^PDOS_S\d+_A\d+\.OUT$", f))
+    if pd and atoms:
+        els = list(dict.fromkeys(el for el, _ in atoms))
+        orbs, data, Eg, nsP = [], [], None, 1
+        for f in pd:
+            si, ai = [int(x) for x in re.findall(r"\d+", f)[:2]]
+            Bk = _elk_blocos(nomes[f])
+            n = len(Bk)
+            nsF = 1 if round(np.sqrt(n)) ** 2 == n else 2           # spin down: segunda metade dos blocos (negativa)
+            nlm = int(round(np.sqrt(n / nsF)))
+            nsP = max(nsP, nsF)
+            if Eg is None:
+                Eg = (Bk[0][:, 0] + (ef or 0.0)) * HA2EV
+            el = els[si - 1] if si - 1 < len(els) else f"S{si}"
+            for l in range(nlm):
+                for m in range(-l, l + 1):
+                    j = l * l + l + m
+                    ys = [np.abs(Bk[j + s * nlm * nlm][:, 1]) / HA2EV for s in range(nsF)]
+                    orbs.append(_orb(el, ai, l, f"{'spdfg'[min(l, 4)]}{m:+d}" if l else "s"))
+                    data.append(ys)
+        data = np.array([d + [d[0] * 0] * (nsP - len(d)) for d in data])
+        curves = dict(E=Eg, ns=nsP, orbs=orbs, data=data)
+    spin = re.search(r"Spin treatment\s*:\s*\n?\s*spin-polarised", info) is not None
+    soc = re.search(r"[Ss]pin-orbit (?:coupling|interaction)", info) is not None
+    if spin and not soc:                                      # colinear: 1.a metade dos estados = spin up, 2.a = spin down
+        for X in (R, M):
+            if X is None or X["eig"] is None or X["pre"] is not None or np.asarray(X["eig"]).shape[2] % 2:
+                continue
+            e = np.asarray(X["eig"], float); h = e.shape[2] // 2
+            X["eig"] = np.stack([e[0, :, :h], e[0, :, h:]])
+            if X["occ"] is not None:
+                o = np.asarray(X["occ"], float); X["occ"] = np.stack([o[0, :, :h], o[0, :, h:]])
+        av.append("spin colinear: a primeira metade dos estados do arquivo e o spin up e a segunda, o spin down.")
+    if R["occ"] is None and M is not None and M["occ"] is not None:      # eletrons da malha do SCF (o caminho nao traz ocupacoes)
+        kwm = np.ones(len(M["kfrac"])) if M["kw"] is None else np.asarray(M["kw"], float)
+        oc = np.asarray(M["occ"], float)
+        nel = [float(np.sum(oc[x].sum(axis=1) * kwm / kwm.sum())) for x in range(oc.shape[0])]
+        nel = [round(a) if abs(a - round(a)) < 1e-3 else a for a in nel]
+        if np.asarray(R["eig"]).shape[0] == oc.shape[0]:
+            R["nelec"] = nel if oc.shape[0] == 2 else nel
+            R["spinor"] = oc.shape[0] == 1 and float(np.max(oc)) <= 1.0 + 1e-6
+    dosp = None
+    if "TDOS.OUT" in nomes:
+        Bt = _elk_blocos(nomes["TDOS.OUT"])
+        dosp = _dos_prog((Bt[0][:, 0] + (ef or 0.0)) * HA2EV, [np.abs(b[:len(Bt[0]), 1]) / HA2EV for b in Bt[:2]], nomes["TDOS.OUT"])
+    R.update(ef=[ef] if ef is not None else None, lat=lat, atoms=atoms, E=_num(Et[-1]) * HA2EV if Et else None,
+             func=xc[0].strip() if xc else "", curves=curves, avisos=av, dos_prog=dosp)
+    if M is not None:
+        M.update(ef=R["ef"], lat=lat, atoms=atoms, E=R["E"], func=R["func"], curves=curves, dos_prog=dosp)
+    return R, M
+
+
+def load_elk(arqs, nome):
+    R, M = read_elk_dir(arqs)
+    base = os.path.join(os.path.dirname(os.path.abspath(arqs[0])), nome)
+    seed = gen_to_virt(R, base)
+    return seed, (gen_to_virt(M, base + "_EIG") if M is not None else None)
+
+
+# ------------------------- Gaussian e Molden (moleculas) --------------------- #
+def read_gaussian_log(fn):
+    L = _txt(fn).splitlines()
+    grupos, cur, prev = [], None, False
+    for l in L:
+        m = re.match(r"\s*(Alpha|Beta)\s+(occ|virt)\.\s+eigenvalues\s*--(.*)", l)
+        if m:
+            if not prev:
+                cur = {"Alpha": [], "Beta": []}; grupos.append(cur)
+            cur[m[1]] += [(_num(x), m[2] == "occ") for x in re.findall(r"-?\d+\.\d+", m[3])]
+            prev = True
+        else:
+            prev = False
+    if not grupos:
+        raise ValueError(f"{fn}: sem 'occ. eigenvalues' (saida do Gaussian)")
+    G = grupos[-1]
+    ns = 2 if G["Beta"] else 1
+    blocos = [G["Alpha"]] + ([G["Beta"]] if ns == 2 else [])
+    nb = min(len(b) for b in blocos)
+    eig = np.array([[[e for e, _ in b[:nb]]] for b in blocos])
+    occ = np.array([[[(1.0 if ns == 2 else 2.0) if o else 0.0 for _, o in b[:nb]]] for b in blocos])
+    ori = [i for i, l in enumerate(L) if "Standard orientation:" in l] or [i for i, l in enumerate(L) if "Input orientation:" in l]
+    atoms = []
+    if ori:
+        for l in L[ori[-1] + 5:]:
+            p = l.split()
+            if len(p) < 6 or not p[0].isdigit():
+                break
+            atoms.append((SYMBOLS[int(p[1])] if 0 < int(p[1]) < len(SYMBOLS) else "X", np.array([_num(x) for x in p[3:6]])))
+    E = [(m[1], _num(m[2])) for m in (re.search(r"SCF Done:\s+E\((\S+)\)\s*=\s*(" + _NUM + ")", l) for l in L) if m]
+    func = re.sub(r"^(R|U|RO)(?=[A-Z])", "", E[-1][0]) if E else ""
+    return _R("Gaussian", molecula=True, eig=eig, occ=occ, atoms=atoms, E=E[-1][1] * HA2EV if E else None, func=func)
+
+
+def read_gaussian_fchk(fn):
+    t = _txt(fn)
+
+    def arr(nome):
+        m = re.search(r"^" + re.escape(nome) + r"\s+[IR]\s+N=\s*(\d+)\s*\n", t, re.M)
+        if not m:
+            return None
+        n = int(m[1])
+        return _nums(t[m.end():m.end() + n * 18 + n // 5 * 2 + 200])[:n]
+
+    def val(nome):
+        m = re.search(r"^" + re.escape(nome) + r"\s+[IR]\s+(" + _NUM + r")\s*$", t, re.M)
+        return _num(m[1]) if m else None
+    a, b = arr("Alpha Orbital Energies"), arr("Beta Orbital Energies")
+    if a is None:
+        raise ValueError(f"{fn}: sem 'Alpha Orbital Energies' (.fchk)")
+    na, nb_ = int(val("Number of alpha electrons") or 0), int(val("Number of beta electrons") or 0)
+    ns = 2 if b is not None else 1
+    blocos = [a] + ([b] if ns == 2 else [])
+    nb = min(len(x) for x in blocos)
+    eig = np.array([[x[:nb]] for x in blocos])
+    if ns == 2:
+        occ = np.array([[[1.0 if i < n else 0.0 for i in range(nb)]] for n in (na, nb_)])
+    else:
+        occ = np.array([[[(1.0 if i < na else 0.0) + (1.0 if i < nb_ else 0.0) for i in range(nb)]]])
+    Z = [int(round(x)) for x in (arr("Atomic numbers") or [])]
+    xyz = np.array(arr("Current cartesian coordinates") or []).reshape(-1, 3) * BOHR2ANG
+    E = val("Total Energy")
+    return _R("Gaussian", molecula=True, eig=eig, occ=occ, atoms=[(SYMBOLS[z], p) for z, p in zip(Z, xyz)],
+              E=E * HA2EV if E is not None else None)
+
+
+def read_molden(fn):
+    t = _txt(fn)
+    sec = {m.group(1).lower(): m for m in re.finditer(r"^\s*\[([^\]]+)\]([^\n]*)", t, re.M)}
+    atoms = []
+    m = sec.get("atoms")
+    if m:
+        un = BOHR2ANG if "au" in m.group(2).lower() else 1.0
+        for l in t[m.end():].splitlines()[1:]:
+            if l.strip().startswith("["):
+                break
+            p = l.split()
+            if len(p) >= 6:
+                z = int(float(p[2]))
+                atoms.append((SYMBOLS[z] if 0 < z < len(SYMBOLS) else _simbolo(p[0]), np.array([_num(x) for x in p[3:6]]) * un))
+    mo = sec.get("mo")
+    if not mo:
+        raise ValueError(f"{fn}: sem a secao [MO] (Molden)")
+    orb, cur = {"alpha": [], "beta": []}, None
+    for l in t[mo.end():].splitlines():
+        if l.strip().startswith("["):
+            break
+        m = re.match(r"\s*(Ene|Spin|Occup)\s*=\s*(\S+)", l, re.I)
+        if not m:
+            continue
+        k = m[1].lower()
+        if k == "ene":
+            cur = dict(e=_num(m[2]), s="alpha", o=0.0)
+        elif cur is not None and k == "spin":
+            cur["s"] = m[2].lower()
+        elif cur is not None and k == "occup":
+            cur["o"] = _num(m[2]); orb[cur["s"] if cur["s"] in orb else "alpha"].append(cur); cur = None
+    blocos = [orb["alpha"]] + ([orb["beta"]] if orb["beta"] else [])
+    blocos = [sorted(b, key=lambda x: x["e"]) for b in blocos]
+    nb = min(len(b) for b in blocos)
+    prog = "Molden"
+    for nm, rx in (("ORCA", r"orca"), ("Psi4", r"psi4"), ("Molpro", r"molpro"), ("Turbomole", r"turbomole"), ("CFOUR", r"cfour")):
+        if re.search(rx, os.path.basename(fn) + t[:400], re.I):
+            prog = f"Molden ({nm})"
+    return _R(prog, molecula=True, eig=np.array([[[o["e"] for o in b[:nb]]] for b in blocos]),
+              occ=np.array([[[o["o"] for o in b[:nb]]] for b in blocos]), atoms=atoms)
+
+
+def load_molecula(fn):
+    low = fn.lower()
+    if low.endswith((".fchk", ".fch")):
+        R = read_gaussian_fchk(fn)
+    elif low.endswith((".molden", ".mold")) or "[molden format]" in _txt(fn, 2000).lower():
+        R = read_molden(fn)
+    else:
+        h = _txt(fn, 20000)
+        if "Psi4: An Open-Source" in h:
+            R = read_psi4(fn)
+        elif "Northwest Computational Chemistry Package" in h:
+            R = read_nwchem(fn)
+        elif "xtb version" in h or "x T B" in h:
+            R = read_xtb(fn)
+        else:
+            R = read_gaussian_log(fn)
+    return gen_to_virt(R, os.path.splitext(os.path.abspath(fn))[0]), R["code"]
+
+
+# ------------------------- reconhecimento dos arquivos ----------------------- #
+# =========================================================================== #
+#   3.0.2: OpenMX, DFTB+, CRYSTAL, WIEN2k, GPAW, Wannier90, NWChem, Psi4, xtb  #
+#   e a DOS escrita pelo proprio programa (curva "DOS do programa").           #
+# =========================================================================== #
+def _dos_prog(E_ev_abs, dados, fonte):
+    """DOS ja calculada pelo programa: energias absolutas (eV) e uma linha por spin (estados/eV)."""
+    d = np.atleast_2d(np.asarray(dados, float))
+    return dict(E=np.asarray(E_ev_abs, float), data=np.abs(d), ns=d.shape[0], fonte=os.path.basename(fonte))
+
+
+def _colunas(fn, minc=2):
+    return np.array([v for v in (_nums(l) for l in _txt(fn).splitlines() if l.strip() and not l.lstrip().startswith(("#", "@", "!")))
+                     if len(v) >= minc])
+
+
+# ------------------------------- OpenMX ------------------------------------- #
+def _openmx_bloco(t, nome):
+    m = re.search(r"<" + re.escape(nome) + r"\s*\n(.*?)\n\s*" + re.escape(nome) + r">", t, re.S | re.I)
+    return [l.split() for l in m[1].splitlines() if l.strip() and not l.lstrip().startswith("#")] if m else []
+
+
+def _openmx_kw(t, nome):
+    m = re.search(r"^\s*" + re.escape(nome) + r"\s+(\S+)", t, re.M | re.I)
+    return m[1] if m else None
+
+
+def read_openmx_dir(arqs):
+    nomes = {os.path.basename(f): f for f in arqs}
+    out = next((f for f in arqs if f.lower().endswith(".out") and "OpenMX" in _txt(f, 400000)), None) or \
+        next((f for f in arqs if f.lower().endswith(".out") and "<Atoms.UnitVectors" in _txt(f, 400000)), None)
+    dat = next((f for f in arqs if f.lower().endswith(".dat") and "<Atoms.UnitVectors" in _txt(f, 100000)), None)
+    t = _txt(out) if out else ""
+    ent = t if "<Atoms.UnitVectors" in t else (_txt(dat) if dat else "")
+    lat = atoms = None
+    uv = _openmx_bloco(ent, "Atoms.UnitVectors")
+    if len(uv) >= 3:
+        lat = np.array([[_num(x) for x in r[:3]] for r in uv[:3]])
+        if (_openmx_kw(ent, "Atoms.UnitVectors.Unit") or "Ang").lower().startswith("au"):
+            lat = lat * BOHR2ANG
+    esp = {r[0]: _simbolo(r[2] if len(r) > 2 else r[0]) for r in _openmx_bloco(ent, "Definition.of.Atomic.Species")}
+    sc = _openmx_bloco(ent, "Atoms.SpeciesAndCoordinates")
+    if sc and lat is not None:
+        un = (_openmx_kw(ent, "Atoms.SpeciesAndCoordinates.Unit") or "Ang").lower()
+        atoms = []
+        for r in sc:
+            v = np.array([_num(x) for x in r[2:5]])
+            if un.startswith("frac"):
+                f = v
+            else:
+                f = (v * (BOHR2ANG if un.startswith("au") else 1.0)) @ np.linalg.inv(lat)
+            atoms.append((esp.get(r[1], _simbolo(r[1])), f))
+    m = re.findall(r"Chemical [Pp]otential \(Ha(?:r)?tree\)\s*=?\s*(" + _NUM + ")", t)
+    ef = _num(m[-1]) if m else None
+    ne = re.findall(r"Number of States\s*=\s*(" + _NUM + ")", t)
+    Et = re.findall(r"^\s*Utot\.\s+(" + _NUM + ")", t, re.M)
+    xc = _openmx_kw(ent, "scf.XcType") or ""
+    spin = (_openmx_kw(ent, "scf.SpinPolarization") or "off").lower()
+    av, R, M = [], None, None
+    # caminho: .BANDDAT1 (bandgnu13: E - E_F em eV) e os k do bloco Band.kpath
+    bd = sorted(f for f in nomes if re.search(r"\.BANDDAT[12]$", f))
+    kp = _openmx_bloco(ent, "Band.kpath")
+    if bd:
+        canais = []
+        for f in bd:
+            blocos = [b for b in _elk_blocos(nomes[f]) if np.ptp(b[:, 0]) > 1e-9]     # tira as linhas verticais dos vertices
+            canais.append(blocos)
+        nseg = len(kp) if kp else 1
+        nb = min(len(c) // nseg for c in canais)
+        eig = []
+        for c in canais:
+            bandas = [np.concatenate([c[i * nseg + j][:, 1] for j in range(nseg)]) for i in range(nb)]
+            eig.append(np.array(bandas).T)
+        nk = min(e.shape[0] for e in eig)
+        eig = np.array([e[:nk] for e in eig]) / HA2EV + (ef or 0.0)
+        K, lm = None, None
+        if kp and sum(int(r[0]) for r in kp) == nk:
+            K, lm = [], []
+            for r in kp:
+                n, a, b = int(r[0]), np.array([_num(x) for x in r[1:4]]), np.array([_num(x) for x in r[4:7]])
+                K += [a + (b - a) * i / max(n - 1, 1) for i in range(n)]
+                if len(r) >= 9:
+                    lm += [(list(a), _rotulo_k(r[7])), (list(b), _rotulo_k(r[8]))]
+        else:
+            x = np.concatenate([c for c in [canais[0][j][:, 0] for j in range(nseg)]])[:nk]
+            vt = sorted({round(float(canais[0][j][0, 0]), 8) for j in range(nseg)} | {round(float(x[-1]), 8)})
+            R = _R("OpenMX", eig=eig, pre=(x, np.array(vt), [""] * len(vt)))
+        if R is None:
+            R = _R("OpenMX", eig=eig, kfrac=np.array(K), labelmap=lm or None)
+        if ef is None:
+            ef = 0.0
+            av.append(".BANDDAT traz E - E_F (eV) e nao ha saida (.out): E_F = 0 na escala do arquivo.")
+        else:
+            av.append(".BANDDAT traz E - E_F (eV); somei o potencial quimico da saida.")
+        if spin.startswith("nc"):
+            R["spinor"] = True
+    # malha: autovalores do SCF listados na saida
+    i0 = t.find("Eigenvalues (Hartree) of SCF KS-eq.")
+    if i0 >= 0:
+        K, E_ = [], [[], []]
+        for l in t[i0:].splitlines()[1:]:
+            mk = re.match(r"\s*k1=\s*(" + _NUM + r")\s*k2=\s*(" + _NUM + r")\s*k3=\s*(" + _NUM + ")", l)
+            if mk:
+                K.append([_num(mk[1]), _num(mk[2]), _num(mk[3])]); E_[0].append([]); E_[1].append([]); continue
+            v = _nums(l)
+            if K and re.match(r"^\s*\d+\s+" + _NUM, l) and len(v) in (2, 3):
+                E_[0][-1].append(v[1])
+                if len(v) == 3:
+                    E_[1][-1].append(v[2])
+            elif K and l.strip() and not re.match(r"^\s*(kloop|\d)", l.strip()):
+                if "*****" in l or "Chemical" in l or "Mulliken" in l:
+                    break
+        if K:
+            ns = 2 if E_[1][0] else 1
+            nb = min(len(x) for s in range(ns) for x in E_[s])
+            M = _R("OpenMX", eig=np.array([[x[:nb] for x in E_[s]] for s in range(ns)]), kfrac=K, malha=True)
+            av.append("autovalores da malha do SCF listados na saida (a saida nao traz os pesos dos k-pontos: pesos iguais).")
+    if R is None and M is None:
+        raise ValueError("OpenMX: carregue a saida (.out) com os autovalores ou os .BANDDAT1")
+    if R is None:
+        R, M = M, None
+    nel = _num(ne[-1]) if ne else None
+    dosp = None
+    df = [f for f in nomes if re.search(r"\.DOS\.(Tetrahedron|Gaussian)$", f)]
+    if df:
+        d = _colunas(nomes[sorted(df)[0]], 2)
+        cols = [d[:, 1]] + ([d[:, 2]] if d.shape[1] >= 5 else [])
+        dosp = _dos_prog(d[:, 0] + (ef or 0.0) * HA2EV, cols, sorted(df)[0])
+    for X in (R, M):
+        if X is None:
+            continue
+        nsX = np.asarray(X["eig"]).shape[0]
+        X.update(ef=[ef] * nsX if ef is not None else None, lat=lat, atoms=atoms, E=_num(Et[-1]) * HA2EV if Et else None, func=xc,
+                 dos_prog=dosp, avisos=av)
+        if nel is not None:
+            X["nelec"] = [nel] if nsX == 1 else None
+        if X.get("spinor") is None and spin.startswith("nc"):
+            X["spinor"] = True
+    return R, M
+
+
+def load_openmx(arqs, nome):
+    R, M = read_openmx_dir(arqs)
+    base = os.path.join(os.path.dirname(os.path.abspath(arqs[0])), nome)
+    s = gen_to_virt(R, base)
+    return s, (gen_to_virt(M, base + "_SCF") if M is not None else None)
+
+
+# ------------------------------- DFTB+ -------------------------------------- #
+def _gen_struct(t):
+    """Formato .gen do DFTB+ (geo_end.gen): N tipo / especies / atomos / origem e rede."""
+    L = [l.split("#")[0] for l in t.splitlines() if l.split("#")[0].strip()]
+    n, tipo = int(L[0].split()[0]), L[0].split()[1].upper()
+    esp = L[1].split()
+    pos = [(_simbolo(esp[int(L[2 + i].split()[1]) - 1]), np.array([_num(x) for x in L[2 + i].split()[2:5]])) for i in range(n)]
+    if tipo == "C":
+        return None, pos
+    lat = np.array([[_num(x) for x in L[3 + n + j].split()[:3]] for j in range(3)])
+    if tipo == "S":
+        pos = [(e, p @ np.linalg.inv(lat)) for e, p in pos]
+    return lat, pos
+
+
+def read_dftb_dir(arqs):
+    nomes = {os.path.basename(f): f for f in arqs}
+    bo = next((f for f in arqs if "KWEIGHT" in _txt(f, 300) and "KPT" in _txt(f, 300)), None)
+    if bo is None:
+        raise ValueError("DFTB+: carregue o band.out")
+    blocos = []
+    for l in _txt(bo).splitlines():
+        m = re.match(r"\s*KPT\s+(\d+)\s+SPIN\s+(\d+)\s+KWEIGHT\s+(" + _NUM + ")", l)
+        if m:
+            blocos.append(dict(k=int(m[1]), s=int(m[2]) - 1, w=_num(m[3]), e=[], o=[])); continue
+        v = _nums(l)
+        if blocos and len(v) >= 2:
+            blocos[-1]["e"].append(v[-2]); blocos[-1]["o"].append(v[-1])
+    ns = max(b["s"] for b in blocos) + 1
+    por = [[b for b in blocos if b["s"] == s] for s in range(ns)]
+    nk, nb = min(len(x) for x in por), min(len(b["e"]) for b in blocos)
+    eig = np.array([[b["e"][:nb] for b in x[:nk]] for x in por]) / HA2EV
+    occ = np.array([[b["o"][:nb] for b in x[:nk]] for x in por])
+    det = _txt(nomes["detailed.out"]) if "detailed.out" in nomes else ""
+    m = re.findall(r"Fermi level:\s*(" + _NUM + r")\s*H", det)
+    ef = [_num(m[-1])] * ns if m else None
+    Et = re.findall(r"Total energy:\s*(" + _NUM + r")\s*H", det)
+    gen = next((nomes[n] for n in ("geo_end.gen",) if n in nomes), None) or next((f for f in arqs if f.lower().endswith(".gen")), None)
+    lat, atoms = _gen_struct(_txt(gen)) if gen else (None, None)
+    av = []
+    if not gen:
+        av.append("sem geo_end.gen: sem estrutura.")
+    if not det:
+        av.append("sem detailed.out: E_F e energia total ausentes.")
+    kw = [b["w"] for b in por[0][:nk]]
+    caminho = False                                       # band.out nao traz os k: tratado como malha (eixo pelo indice)
+    R = _R("DFTB+", eig=eig, occ=occ, kw=kw, ef=ef, lat=lat, atoms=atoms, E=_num(Et[-1]) * HA2EV if Et else None,
+           malha=not caminho, molecula=lat is None and atoms is not None, avisos=av)
+    if lat is None and atoms is not None:
+        R["atoms"] = atoms
+    else:
+        R["pre"] = (np.arange(nk) / max(nk - 1, 1), np.array([0.0, 1.0]), ["k1", f"k{nk}"])
+    dd = [f for f in arqs if f.lower().endswith(".dat") and f != bo]
+    for f in dd:
+        try:
+            d = _colunas(f, 2)
+        except Exception:
+            continue
+        if d.ndim == 2 and d.shape[0] > 20 and np.all(np.diff(d[:, 0]) > 0):
+            R["dos_prog"] = _dos_prog(d[:, 0], [d[:, c] for c in range(1, min(d.shape[1], 3))], f)
+            break
+    return R
+
+
+def load_dftb(arqs, nome):
+    return gen_to_virt(read_dftb_dir(arqs), os.path.join(os.path.dirname(os.path.abspath(arqs[0])), nome)), None
+
+
+# ------------------------------- CRYSTAL ------------------------------------ #
+def _crystal_geo(t):
+    lat = atoms = None
+    for rot in ("DIRECT LATTICE VECTORS CARTESIAN COMPONENTS (ANGSTROM)", "DIRECT LATTICE VECTOR COMPONENTS (ANGSTROM)"):
+        i = t.rfind(rot)
+        if i >= 0:
+            L = [l for l in t[i:].splitlines()[1:6] if len(_nums(l)) == 3]
+            if len(L) >= 3:
+                lat = np.array([_nums(l) for l in L[:3]]); break
+    i = t.rfind("CARTESIAN COORDINATES - PRIMITIVE CELL")
+    if i >= 0 and lat is not None:
+        atoms = []
+        for l in t[i:].splitlines()[4:]:
+            p = l.split()
+            if len(p) < 6 or not p[0].isdigit():
+                if atoms:
+                    break
+                continue
+            z = int(p[1]) % 100
+            atoms.append((SYMBOLS[z] if 0 < z < len(SYMBOLS) else _simbolo(p[2].capitalize()), np.array([_num(x) for x in p[3:6]]) @ np.linalg.inv(lat)))
+    return lat, atoms or None
+
+
+def read_crystal_dir(arqs):
+    nomes = {os.path.basename(f): f for f in arqs}
+    outs = [f for f in arqs if re.search(r"\.(out|o|log|outp)$", f, re.I) and "CRYSTAL" in _txt(f, 6000)]
+    T = {f: _txt(f) for f in outs}
+    lat = atoms = None
+    for f in outs:
+        l2, a2 = _crystal_geo(T[f])
+        if a2:
+            lat, atoms = l2, a2; break
+        if l2 is not None and lat is None:
+            lat = l2
+    ef, Et = None, None
+    for f in outs:
+        t = T[f]
+        if "INSULATING STATE" in t:
+            m = re.findall(r"TOP OF VALENCE BANDS.*?EIG\s*(" + _NUM + ")", t)
+            if m:
+                ef = _num(m[-1])
+        m = re.findall(r"FERMI ENERGY\s+(" + _NUM + ")", t)
+        if ef is None and m:
+            ef = _num(m[-1])
+        m = re.findall(r"SCF ENDED.*E\(AU\)\s*(" + _NUM + ")", t) or re.findall(r"TOTAL ENERGY\s+(" + _NUM + r")\s+CONVERGENCE", t)
+        if m:
+            Et = _num(m[-1]) * HA2EV
+    av, R = [], None
+    for f in outs:                                       # bandas listadas pelo properties (k em fracoes de SHRINK, Ha absolutos)
+        t = T[f]
+        i = t.find("BAND STRUCTURE")
+        if i < 0 or "LINE  1" not in t[i:]:
+            continue
+        K, E = [], []
+        for l in t[i:].splitlines():
+            m = re.match(r"\s*\d+\(\s*(-?\d+)/(\d+)\s*(-?\d+)/\2\s*(-?\d+)/\2\)", l)
+            if m:
+                d = int(m[2]); K.append([int(m[1]) / d, int(m[3]) / d, int(m[4]) / d]); E.append([]); continue
+            if K and re.match(r"^\s+(" + _NUM + r"\s*)+$", l) and "(" not in l:
+                E[-1] += _nums(l)
+            if K and l.startswith(" TTTTT"):
+                break
+        if K:
+            nb = min(len(x) for x in E)
+            lm = []
+            mi = re.search(r"^BAND\s*\n.*\n\s*\d+\s+\d+\s+\d+\s+\d+\s+\d+\s+\d+\s+\d+\s*\n((?:[A-Z][A-Z0-9]*\s+[A-Z][A-Z0-9]*\s*\n)+)", t, re.M)
+            segs = re.findall(r"LINE\s+\d+\s*\(\s*(" + _NUM + r")\s+(" + _NUM + r")\s+(" + _NUM + r")\s*:\s*(" + _NUM + r")\s+(" + _NUM + r")\s+(" + _NUM + r")\)", t)
+            if mi and segs:
+                labs = [l.split() for l in mi[1].strip().splitlines()]
+                for (a1, a2, a3, b1, b2, b3), lab in zip(segs, labs):
+                    lm += [([_num(a1), _num(a2), _num(a3)], _rotulo_k(lab[0])), ([_num(b1), _num(b2), _num(b3)], _rotulo_k(lab[1]))]
+            R = _R("CRYSTAL", eig=np.array([[x[:nb] for x in E]]), kfrac=np.array(K), labelmap=lm or None)
+            break
+    if R is None:
+        bd = next((nomes[n] for n in nomes if re.search(r"(BAND\.DAT|_dat\.BAND)$", n, re.I)), None)
+        if bd:
+            L = _txt(bd).splitlines()
+            h = re.search(r"NKPT\s+(\d+)\s+NBND\s+(\d+)\s+NSPIN\s+(\d+)", L[0])
+            nk, nb, ns = int(h[1]), int(h[2]), int(h[3])
+            ip = [int(x.split()[1]) for x in L if re.match(r"#\s+\d+\s+\S", x) and not re.search(r"N(KPT|PANEL)", x)]
+            d = np.array([v for v in (_nums(l) for l in L if l.strip() and l[0] not in "#@") if len(v) == nb + 1])
+            eig = np.array([d[s * nk:(s + 1) * nk, 1:] for s in range(ns)]) + (ef or 0.0)
+            x = d[:nk, 0]
+            vt = [float(x[i - 1]) for i in ip if 0 < i <= nk]
+            R = _R("CRYSTAL", eig=eig, pre=(x, np.array(vt), [""] * len(vt)))
+            av.append("BAND.DAT traz E - E_F (Ha); somei o E_F da saida.")
+    if R is None:
+        raise ValueError("CRYSTAL: carregue a saida do properties com BAND (ou o BAND.DAT) e a saida do SCF")
+    ns = np.asarray(R["eig"]).shape[0]
+    if ef is None:
+        av.append("sem E_F na saida; E_F = 0.")
+    dosp = None
+    dd = next((nomes[n] for n in nomes if re.search(r"(DOSS\.DAT|_dat\.DOSS)$", n, re.I)), None)
+    if dd:
+        L = _txt(dd).splitlines()
+        h = re.search(r"NEPTS\s+(\d+)\s+NPROJ\s+(\d+)\s+NSPIN\s+(\d+)", L[0])
+        d = _colunas(dd, 2)
+        nep, ns_d = int(h[1]), int(h[3])
+        dosp = _dos_prog((d[:nep, 0] + (ef or 0.0)) * HA2EV, [d[s * nep:(s + 1) * nep, -1] / HA2EV for s in range(ns_d)], dd)
+    else:
+        f25 = next((nomes[n] for n in nomes if n.lower() == "fort.25" or n.lower().endswith(".f25")), None)
+        if f25:
+            dosp = _crystal_f25_dos(_txt(f25), f25)
+    R.update(ef=[ef if ef is not None else 0.0] * ns, lat=lat, atoms=atoms, E=Et, dos_prog=dosp, avisos=av)
+    if np.asarray(R["eig"]).shape[0] == 1:
+        m = [re.findall(r"N\. OF ELECTRONS PER CELL\s+(\d+)", T[f]) for f in outs]
+        core = [re.findall(r"CORE ELECTRONS PER CELL\s+(\d+)", T[f]) for f in outs]
+        ne = next((int(x[-1]) for x in m if x), None)
+        if ne is not None:
+            R["nelec"] = [ne]
+    return R
+
+
+def _crystal_f25_dos(t, fn):
+    """Bloco DOSS do fort.25: npts, passo (Ha), E_F (Ha), E inicial (Ha) e os valores (estados/Ha). Ultima projecao = total."""
+    L = t.splitlines(); ult = None
+    for i, l in enumerate(L):
+        if l.startswith("-%-") and "DOSS" in l:
+            h = l[l.index("DOSS") + 4:]
+            ip, n = int(h[:5]), int(h[5:10])
+            v = _nums(h[10:])
+            de, efa = v[1], v[2]
+            e0 = _nums(L[i + 1])[1]
+            vals = []
+            for l2 in L[i + 3:]:
+                if l2.startswith("-%-"):
+                    break
+                vals += _nums(l2)
+            ult = (e0, de, efa, np.array(vals[:n]))
+    if ult is None:
+        return None
+    e0, de, efa, y = ult
+    return _dos_prog((e0 + de * np.arange(len(y))) * HA2EV, [y / HA2EV], fn)
+
+
+def load_crystal(arqs, nome):
+    return gen_to_virt(read_crystal_dir(arqs), os.path.join(os.path.dirname(os.path.abspath(arqs[0])), nome)), None
+
+
+# ------------------------------- WIEN2k ------------------------------------- #
+def read_wien_struct(t):
+    L = t.splitlines()
+    tipo = L[1][:4].strip()
+    p = _nums(L[3][:60]) if len(_nums(L[3])) >= 6 else _nums(L[3])
+    a, b, c, al, be, ga = [p[i] for i in range(6)]
+    a, b, c = a * BOHR2ANG, b * BOHR2ANG, c * BOHR2ANG
+    ca, cb, cg = (np.cos(np.radians(x)) for x in (al, be, ga))
+    sg = np.sin(np.radians(ga))
+    if tipo == "H":
+        lat = np.array([[a * np.sqrt(3) / 2, -a / 2, 0], [0, a, 0], [0, 0, c]])
+    elif tipo == "R":
+        lat = np.array([[a / 2, -a / (2 * np.sqrt(3)), c / 3], [0, a / np.sqrt(3), c / 3], [-a / 2, -a / (2 * np.sqrt(3)), c / 3]])
+    else:
+        lat = np.array([[a, 0, 0], [b * cg, b * sg, 0],
+                        [c * cb, c * (ca - cb * cg) / sg, c * np.sqrt(max(0.0, 1 - ca ** 2 - cb ** 2 - cg ** 2 + 2 * ca * cb * cg)) / sg]])
+    centr = {"F": [(0, .5, .5), (.5, 0, .5), (.5, .5, 0)], "B": [(.5, .5, .5)], "CXY": [(.5, .5, 0)], "CXZ": [(.5, 0, .5)],
+             "CYZ": [(0, .5, .5)]}.get(tipo, [])
+    atoms, pos = [], []
+    for l in L[4:]:
+        m = re.match(r"\s*(?:ATOM\s*)?-?\d+:\s*X=\s*(" + _NUM + r")\s*Y=\s*(" + _NUM + r")\s*Z=\s*(" + _NUM + ")", l)
+        if m:
+            pos.append([_num(m[1]), _num(m[2]), _num(m[3])]); continue
+        m = re.match(r"^(\S+)\s+NPT=", l)
+        if m:
+            el = _simbolo(re.sub(r"\d+$", "", m[1]))
+            for v in pos:
+                atoms.append((el, np.array(v)))
+                for tr in centr:
+                    atoms.append((el, (np.array(v) + tr) % 1.0))
+            pos = []
+        if "NUMBER OF SYMMETRY OPERATIONS" in l:
+            break
+    nineq = len(re.findall(r"^ATOM", t, re.M))
+    return lat, atoms, nineq, tipo
+
+
+def _wien_energia(fns):
+    """case.energy (ou up/dn, _1.._N): k-pontos (nome, peso) e autovalores em Ry."""
+    K, W, N, E = [], [], [], []
+    rk = re.compile(r"^\s*(" + _NUM + r")\s*(" + _NUM + r")\s*(" + _NUM + r")(.{10})\s*(\d+)\s+(\d+)\s+(" + _NUM + r")\s*$")
+    for fn in fns:
+        cur = 0
+        for l in _txt(fn).splitlines():
+            m = rk.match(l)
+            if m and re.search(r"E[-+]\d\d", l[:60]):
+                K.append([_num(m[1]), _num(m[2]), _num(m[3])]); N.append(m[4].strip()); W.append(_num(m[7])); E.append([])
+                cur = int(m[6]); continue
+            if E and cur and len(E[-1]) < cur:
+                v = _nums(l)
+                if len(v) == 2:
+                    E[-1].append(v[1])
+    return K, W, N, E
+
+
+def read_wien_dir(arqs):
+    nomes = {os.path.basename(f): f for f in arqs}
+    st = next((f for f in arqs if f.endswith(".struct")), None)
+    lat, atoms, nineq, tipo = read_wien_struct(_txt(st)) if st else (None, None, 0, "")
+    case = os.path.basename(st)[:-7] if st else None
+    scf = next((f for f in arqs if re.search(r"\.scf$", f) and (case is None or os.path.basename(f) == case + ".scf")), None)
+    ts = _txt(scf) if scf else ""
+    mf = re.findall(r":FER\s*:.*?=\s*(" + _NUM + ")", ts)
+    ef = _num(mf[-1]) / 2.0 if mf else None                             # Ry -> Ha
+    me = re.findall(r":ENE\s*:.*?=\s*(" + _NUM + ")", ts)
+    av, R, M = [], None, None
+    sp = sorted(f for f in nomes if re.search(r"\.spaghetti(up|dn)?_ene$", f))
+    if sp:
+        canais = []
+        for f in sp:
+            blocos, cur = [], None
+            for l in _txt(nomes[f]).splitlines():
+                if "bandindex" in l:
+                    cur = []; blocos.append(cur); continue
+                v = _nums(l)
+                if cur is not None and len(v) >= 5:
+                    cur.append(v[:5])
+            canais.append([np.array(b) for b in blocos if b])
+        nk = min(len(b) for c in canais for b in c)
+        eig = np.array([np.array([b[:nk, 4] for b in c]).T for c in canais]) / HA2EV + (ef or 0.0)
+        kc, x = canais[0][0][:nk, :3], canais[0][0][:nk, 3]
+        dv = np.diff(kc, axis=0)
+        n_ = np.linalg.norm(dv, axis=1)
+        vt = [0]
+        for i in range(1, len(dv)):
+            if n_[i] < 1e-9 or n_[i - 1] < 1e-9 or np.dot(dv[i], dv[i - 1]) / (n_[i] * n_[i - 1]) < 0.999:
+                vt.append(i)
+        vt.append(nk - 1)
+        labs = [""] * len(vt)
+        kb = next((f for f in nomes if f.endswith(".klist_band")), None)
+        if kb:
+            nm = [l[:10].strip() for l in _txt(nomes[kb]).splitlines() if l.strip() and not l.startswith("END")]
+            labs = [_rotulo_k(nm[i]) if i < len(nm) and nm[i] else "" for i in vt]
+        R = _R("WIEN2k", eig=eig, pre=(x, np.array([x[i] for i in vt]), labs))
+        if ef is None:
+            ef = 0.0
+            av.append("spaghetti_ene traz E - E_F (eV) e nao ha .scf: E_F = 0 na escala do arquivo.")
+        else:
+            av.append("spaghetti_ene traz E - E_F (eV); somei o :FER do .scf.")
+    en = sorted(f for f in nomes if re.search(r"\.energy(so)?(up|dn)?(_\d+)?$", f) and os.path.getsize(nomes[f]) > 0)
+    if en:
+        grupos = {}
+        for f in en:
+            m = re.search(r"\.energy(so)?(up|dn)?(_\d+)?$", f)
+            grupos.setdefault(m[2] or "", []).append(nomes[f])
+        canais = [grupos[k] for k in ("", "up", "dn") if k in grupos]
+        dados = [_wien_energia(sorted(c, key=lambda s: int(re.search(r"_(\d+)$", s)[1]) if re.search(r"_(\d+)$", s) else 0)) for c in canais]
+        nk = min(len(d[0]) for d in dados)
+        nb = min(len(e) for d in dados for e in d[3][:nk])
+        eig = np.array([[e[:nb] for e in d[3][:nk]] for d in dados]) / 2.0
+        nmk = dados[0][2][:nk]
+        caminho = sum(1 for n in nmk if n) >= 2 and R is None and len(set(dados[0][1][:nk])) == 1
+        X = _R("WIEN2k", eig=eig, kw=dados[0][1][:nk], malha=not caminho)
+        if caminho:
+            X["pre"] = (np.arange(nk) / max(nk - 1, 1), np.array([i / max(nk - 1, 1) for i, n in enumerate(nmk) if n]),
+                        [_rotulo_k(n) for n in nmk if n])
+            av.append(".energy de um caminho (klist_band): eixo pelo indice do ponto.")
+        if R is None:
+            R = X
+        else:
+            M = X
+        if any("so" in f for f in en):
+            R["spinor"] = True
+    if R is None:
+        raise ValueError("WIEN2k: carregue o .energy (ou .spaghetti_ene), o .struct e o .scf")
+    curves = None
+    dfs = sorted(f for f in nomes if re.search(r"\.dos\dev(up|dn)?$", f))
+    if dfs and atoms:
+        els = []
+        for l in _txt(st).splitlines():
+            m = re.match(r"^(\S+)\s+NPT=", l)
+            if m:
+                els.append(_simbolo(re.sub(r"\d+$", "", m[1])))
+        cols, Eg = {}, None
+        for f in dfs:
+            s = 1 if f.endswith("dn") else 0
+            L = _txt(nomes[f]).splitlines()
+            hdr = next((l for l in L if re.match(r"#\s*ENERGY", l)), None)
+            if hdr is None:
+                continue
+            nm = hdr.split()[2:]
+            d = _colunas(nomes[f], 2)
+            if Eg is None:
+                Eg = d[:, 0] + (ef or 0.0) * HA2EV
+            for j, c in enumerate(nm):
+                m = re.match(r"(\d+):([spdf])$", c, re.I)
+                if m and j + 1 < d.shape[1]:
+                    cols[(int(m[1]), "spdf".index(m[2].lower()), s)] = np.interp(Eg, d[:, 0] + (ef or 0.0) * HA2EV, d[:, j + 1])
+        if cols:
+            nsP = 2 if any(k[2] == 1 for k in cols) else 1
+            chaves = sorted({k[:2] for k in cols})
+            orbs = [_orb(els[a - 1] if a - 1 < len(els) else f"A{a}", a, l) for a, l in chaves]
+            data = np.array([[cols.get((a, l, s), np.zeros_like(Eg)) for s in range(nsP)] for a, l in chaves])
+            curves = dict(E=Eg, ns=nsP, orbs=orbs, data=data)
+            av.append("PDOS dos arquivos .dos*ev (um atomo de cada tipo, sem somar a multiplicidade).")
+    ns = np.asarray(R["eig"]).shape[0]
+    for X in (R, M):
+        if X is None:
+            continue
+        nsX = np.asarray(X["eig"]).shape[0]
+        X.update(ef=[ef] * nsX if ef is not None else None, lat=lat, atoms=atoms, E=_num(me[-1]) / 2.0 * HA2EV if me else None,
+                 curves=curves if nsX == (curves or {}).get("ns", nsX) else None, avisos=av)
+    if ef is None:
+        av.append("sem .scf: E_F ausente.")
+    return R, M
+
+
+def load_wien(arqs, nome):
+    R, M = read_wien_dir(arqs)
+    base = os.path.join(os.path.dirname(os.path.abspath(arqs[0])), nome)
+    s = gen_to_virt(R, base)
+    return s, (gen_to_virt(M, base + "_SCF") if M is not None else None)
+
+
+# -------------------------------- GPAW -------------------------------------- #
+def _ulm(fn):
+    b = open(fn, "rb").read()
+    if b[:8] not in (b"- of Ulm", b"AFFormat"):
+        return None
+    import json, struct
+    v, n, op = struct.unpack("<3q", b[24:48])
+    o = struct.unpack("<%dq" % n, b[op:op + 8 * n])[-1]
+    sz = struct.unpack("<q", b[o:o + 8])[0]
+    J = json.loads(b[o + 8:o + 8 + sz].decode().replace("NaN", "null"))
+
+    def A(d):
+        if not isinstance(d, dict) or "ndarray" not in d:
+            return d
+        sh, dt, off = d["ndarray"]
+        return np.frombuffer(b, dtype=np.dtype(dt).newbyteorder("<"), count=int(np.prod(sh)), offset=off).reshape(sh)
+    return J, A
+
+
+def read_gpaw(fn):
+    U = _ulm(fn)
+    av = []
+    if U is not None:
+        J, A = U
+        at = J["atoms."]
+        Z = A(at["numbers."]).astype(int); pos = np.asarray(A(at["positions."]), float); cell = np.asarray(at["cell"], float)
+        pbc = at.get("pbc", [True] * 3)
+        wf = J["wave_functions."]
+        eig = np.asarray(A(wf["eigenvalues."]), float) / HA2EV
+        ns = eig.shape[0]
+        occ = np.asarray(A(wf["occupations."]), float) * (2.0 / ns)
+        kp = wf.get("kpts.") or J.get("kpts.") or {}
+        K = A(kp["ibzkpts."]) if "ibzkpts." in kp else None
+        W = A(kp["weights."]) if "weights." in kp else None
+        ef = J.get("occupations.", {}).get("fermilevel")
+        ef = None if ef is None else ef / HA2EV
+        E = J.get("results.", {}).get("free_energy", J.get("results.", {}).get("energy"))
+        xc = J.get("parameters.", {}).get("xc", "")
+        if W is None:
+            av.append("o .gpw nao guarda os pesos dos k-pontos irredutiveis: DOS com pesos iguais.")
+    else:
+        import tarfile
+        import xml.etree.ElementTree as ET
+        T = tarfile.open(fn)
+        X = ET.fromstring(T.extractfile("info.xml").read())
+        par = {p.get("name"): p.get("value") for p in X.iter("parameter")}
+        shp = {a.get("name"): ([int(d.get("length")) for d in a.iter("dimension")], a.get("type")) for a in X.iter("array")}
+
+        def arr(nm):
+            sh, ty = shp[nm]
+            dt = {"int": "<i4", "float": "<f8", "complex": "<c16"}[ty]
+            return np.frombuffer(T.extractfile(nm).read(), dtype=dt).reshape(sh)
+        Z = arr("AtomicNumbers").astype(int); pos = arr("CartesianPositions") * BOHR2ANG; cell = arr("UnitCell") * BOHR2ANG
+        pbc = [bool(x) for x in arr("BoundaryConditions")] if "BoundaryConditions" in shp else [True] * 3
+        eig = arr("Eigenvalues").astype(float)
+        ns = eig.shape[0]
+        W = arr("IBZKPointWeights"); K = arr("IBZKPoints")
+        occ = arr("OccupationNumbers") / W[None, :, None]
+        ef = _num(par["FermiLevel"]) if par.get("FermiLevel") not in (None, "None") else None
+        E = None
+        xc = par.get("XCFunctional", "")
+    sp = [SYMBOLS[z] for z in Z]
+    if not any(pbc):
+        return _R("GPAW", molecula=True, eig=eig[:, :1], occ=occ[:, :1], atoms=list(zip(sp, pos)), E=E, func=str(xc), avisos=av)
+    return _R("GPAW", eig=eig, occ=occ, kfrac=K, kw=W, ef=[ef] * ns if ef is not None else None, malha=True, lat=cell,
+              atoms=[(e, p @ np.linalg.inv(cell)) for e, p in zip(sp, pos)], E=E, func=str(xc), avisos=av)
+
+
+# ------------------------------ Wannier90 ----------------------------------- #
+def _w90_bloco(t, nome):
+    m = re.search(r"^\s*begin\s+" + nome + r"\s*\n(.*?)^\s*end\s+" + nome, t, re.S | re.I | re.M)
+    return [l.split("!")[0].split("#")[0] for l in m[1].splitlines()] if m else []
+
+
+def read_w90_dir(arqs):
+    nomes = {os.path.basename(f): f for f in arqs}
+    win = next((f for f in arqs if f.endswith(".win")), None)
+    tw = _txt(win) if win else ""
+    wout = next((f for f in arqs if f.endswith(".wout")), None)
+    to = _txt(wout) if wout else ""
+    lat = None
+    uc = [l for l in _w90_bloco(tw, "unit_cell_cart") if l.strip()]
+    if uc:
+        un = 1.0
+        if len(uc[0].split()) == 1:
+            un = BOHR2ANG if uc[0].strip().lower().startswith("bohr") else 1.0
+            uc = uc[1:]
+        lat = np.array([_nums(l)[:3] for l in uc[:3]]) * un
+    elif to:
+        m = re.findall(r"a_\d\s+(" + _NUM + r")\s+(" + _NUM + r")\s+(" + _NUM + ")", to)
+        if len(m) >= 3:
+            lat = np.array([[_num(x) for x in r] for r in m[:3]])
+    atoms = None
+    af = [l.split() for l in _w90_bloco(tw, "atoms_frac") if l.strip()]
+    ac = [l.split() for l in _w90_bloco(tw, "atoms_cart") if l.strip()]
+    if af:
+        atoms = [(_simbolo(r[0]), np.array([_num(x) for x in r[1:4]])) for r in af]
+    elif ac and lat is not None:
+        un = BOHR2ANG if len(ac[0]) == 1 and ac[0][0].lower().startswith("bohr") else 1.0
+        ac = ac[1:] if len(ac[0]) == 1 else ac
+        atoms = [(_simbolo(r[0]), (np.array([_num(x) for x in r[1:4]]) * un) @ np.linalg.inv(lat)) for r in ac]
+    m = re.search(r"^\s*fermi_energy\s*[=:]?\s*(" + _NUM + ")", tw, re.M | re.I) or re.search(r"Fermi energy[^:\n]*:\s*(" + _NUM + ")", to)
+    ef = _num(m[1]) / HA2EV if m else None
+    av = []
+    if ef is None:
+        av.append("o Wannier90 nao escreve o nivel de Fermi: E_F = 0 eV na escala do arquivo (defina fermi_energy no .win).")
+        ef = 0.0
+    segs = []
+    for l in _w90_bloco(tw, "kpoint_path"):
+        p = l.split()
+        if len(p) >= 8:
+            segs.append((p[0], np.array([_num(x) for x in p[1:4]]), p[4], np.array([_num(x) for x in p[5:8]])))
+    R = M = None
+    bd = next((f for f in nomes if f.endswith("_band.dat")), None)
+    if bd:
+        B = _elk_blocos(nomes[bd])
+        nk = min(len(b) for b in B)
+        eig = np.array([[b[:nk, 1] for b in B]]).transpose(0, 2, 1) / HA2EV
+        x = B[0][:nk, 0]
+        kpt = next((f for f in nomes if f.endswith("_band.kpt")), None)
+        if kpt:
+            d = _colunas(nomes[kpt], 4)[:nk]
+            lm = [(list(a), _rotulo_k(la)) for la, a, lb, b in segs] + [(list(b), _rotulo_k(lb)) for la, a, lb, b in segs]
+            R = _R("Wannier90", eig=eig, kfrac=d[:, :3], labelmap=lm or None)
+        else:
+            vt, labs = [0.0], []
+            if segs and lat is not None:
+                rec = 2 * np.pi * np.linalg.inv(lat).T
+                for i, (la, a, lb, b) in enumerate(segs):
+                    vt.append(vt[-1] + np.linalg.norm((b - a) @ rec))
+                    if i == 0:
+                        labs.append(_rotulo_k(la))
+                    elif _rotulo_k(la) != labs[-1]:
+                        labs[-1] = f"{labs[-1]}|{_rotulo_k(la)}"
+                    labs.append(_rotulo_k(lb))
+                vt = list(np.array(vt) * x[-1] / vt[-1])
+            else:
+                vt, labs = [0.0, float(x[-1])], ["", ""]
+            R = _R("Wannier90", eig=eig, pre=(x, np.array(vt), labs))
+    eg = next((f for f in nomes if f.endswith(".eig")), None)
+    if eg:
+        d = _colunas(nomes[eg], 3)
+        nb, nk = int(d[:, 0].max()), int(d[:, 1].max())
+        eig = np.zeros((1, nk, nb))
+        for b, k, e in d[:, :3]:
+            eig[0, int(k) - 1, int(b) - 1] = e
+        K = [_nums(l)[:3] for l in _w90_bloco(tw, "kpoints") if len(_nums(l)) >= 3][:nk]
+        X = _R("Wannier90", eig=eig / HA2EV, kfrac=K if len(K) == nk else None, malha=True)
+        av.append(".eig: autovalores do codigo DFT na malha do Wannier90 (sem ocupacoes).")
+        if R is None:
+            R = X
+        else:
+            M = X
+    if R is None:
+        raise ValueError("Wannier90: carregue o _band.dat (e o .win) ou o .eig")
+    dosp = None
+    ds = next((f for f in nomes if f.endswith("-dos.dat")), None)
+    if ds:
+        d = _colunas(nomes[ds], 2)
+        dosp = _dos_prog(d[:, 0], [d[:, c] for c in range(1, min(d.shape[1], 3))], ds)
+    for X in (R, M):
+        if X is not None:
+            X.update(ef=[ef], lat=lat, atoms=atoms, dos_prog=dosp, avisos=av)
+    return R, M
+
+
+def load_w90(arqs, nome):
+    R, M = read_w90_dir(arqs)
+    base = os.path.join(os.path.dirname(os.path.abspath(arqs[0])), nome)
+    s = gen_to_virt(R, base)
+    return s, (gen_to_virt(M, base + "_eig") if M is not None else None)
+
+
+# ---------------------- NWChem, Psi4 e xtb (moleculas) ----------------------- #
+def _niveis(blocos, nome, avisos=None, atoms=None, E=None, func=""):
+    """blocos: lista (um por spin) de pares (energia em Ha, ocupacao)."""
+    blocos = [sorted(b) for b in blocos if b]
+    if not blocos:
+        raise ValueError(f"{nome}: nenhum orbital na saida")
+    nb = max(len(b) for b in blocos)
+    if any(len(b) != nb for b in blocos):                  # spins com numeros diferentes de orbitais listados: completa com NaN
+        (avisos if avisos is not None else []).append("os dois spins tem numeros diferentes de orbitais listados.")
+        blocos = [b + [(float("nan"), 0.0)] * (nb - len(b)) for b in blocos]
+    return _R(nome, molecula=True, eig=np.array([[[e for e, _ in b]] for b in blocos]),
+              occ=np.array([[[o for _, o in b]] for b in blocos]), atoms=atoms or [], E=E, func=func, avisos=avisos or [])
+
+
+def read_nwchem(fn):
+    t = _txt(fn)
+    av, atoms = [], []
+    i = t.rfind("Output coordinates in angstroms")
+    if i >= 0:
+        for l in t[i:].splitlines()[4:]:
+            p = l.split()
+            if len(p) < 6 or not p[0].isdigit():
+                break
+            atoms.append((_simbolo(p[1]) if _simbolo(p[1]) in SYMBOLS else SYMBOLS[int(round(_num(p[2])))], np.array([_num(x) for x in p[3:6]])))
+    Et = re.findall(r"Total (?:DFT|SCF) energy\s*=\s*(" + _NUM + ")", t)
+    blocos = {}
+    for m in re.finditer(r"(?:DFT|ROHF|UHF|RHF)?\s*Final\s*(Alpha|Beta)?\s*Molecular Orbital Analysis", t):
+        chave = (m[1] or "Alpha").lower()
+        seg = t[m.end():m.end() + 2000000]
+        fim = re.search(r"\n\s*(?:center of mass|Mulliken|Task\s+times|\s*Final\s*(?:Alpha|Beta)|Multipole)", seg)
+        seg = seg[:fim.start()] if fim else seg
+        blocos[chave] = [(_num(e), _num(o)) for o, e in re.findall(r"Vector\s+\d+\s+Occ=\s*(" + _NUM + r")\s+E=\s*(" + _NUM + ")", seg)]
+    if blocos:
+        av.append("o NWChem lista so parte dos orbitais (em torno do HOMO).")
+        return _niveis([blocos.get("alpha"), blocos.get("beta")], "NWChem", av, atoms, _num(Et[-1]) * HA2EV if Et else None)
+    i = t.rfind("orbital energies:")
+    if i >= 0:                                           # NWPW (PSPW/BAND): so os ocupados, uma coluna por spin
+        ne = re.findall(r"number of electrons: spin up=\s*(" + _NUM + r")\s*\(.*?down=\s*(" + _NUM + ")", t)
+        cols = [[], []]
+        for l in t[i:].splitlines()[1:]:
+            v = re.findall(r"(" + _NUM + r")\s*\(\s*" + _NUM + r"eV\)", l)
+            if not v:
+                if cols[0]:
+                    break
+                continue
+            for j, x in enumerate(v[:2]):
+                cols[j].append((_num(x), 1.0))
+        if not cols[1]:
+            cols = [[(e, 2.0) for e, _ in cols[0]], []]
+        E = re.findall(r"Total (?:PSPW|BAND) energy\s*:\s*(" + _NUM + ")", t)
+        lat = re.findall(r"a[123]=<\s*(" + _NUM + r")\s+(" + _NUM + r")\s+(" + _NUM + r")\s*>", t)
+        av.append("NWPW: so os orbitais ocupados (sem virtuais), ponto Gamma.")
+        at2 = []
+        k = t.rfind("position of ions")
+        if k < 0:
+            k = t.rfind("positions of ions")
+        for l in t[k:].splitlines()[1:] if k >= 0 else []:
+            mm = re.match(r"\s*\d+\s+([A-Z][a-z]?)\s*\(\s*(" + _NUM + r")\s+(" + _NUM + r")\s+(" + _NUM + r")\s*\)", l)
+            if mm:
+                at2.append((_simbolo(mm[1]), np.array([_num(mm[2]), _num(mm[3]), _num(mm[4])]) * BOHR2ANG))
+            elif at2:
+                break
+        return _niveis([cols[0], cols[1]], "NWChem", av, at2 or atoms, _num(E[-1]) * HA2EV if E else None)
+    raise ValueError(f"{fn}: sem orbitais na saida do NWChem")
+
+
+def read_psi4(fn):
+    t = _txt(fn)
+    i = t.rfind("Orbital Energies")
+    if i < 0:
+        raise ValueError(f"{fn}: sem 'Orbital Energies' (Psi4)")
+    seg = t[i:t.find("Final Occupation", i) if t.find("Final Occupation", i) > 0 else i + 200000]
+    blocos = {"a": [], "b": []}
+    for nome, corpo in re.findall(r"(Doubly Occupied|Singly Occupied|Virtual|Alpha Occupied|Beta Occupied|Alpha Virtual|Beta Virtual):\s*\n(.*?)(?=\n\s*\n\s*(?:Doubly|Singly|Virtual|Alpha|Beta)|\Z)", seg, re.S):
+        v = [_num(x) for x in re.findall(r"\d+[A-Za-z][A-Za-z0-9'\"]*\s+(" + _NUM + ")", corpo)]
+        if nome == "Doubly Occupied":
+            blocos["a"] += [(e, 2.0) for e in v]
+        elif nome == "Singly Occupied":
+            blocos["a"] += [(e, 1.0) for e in v]
+        elif nome == "Virtual":
+            blocos["a"] += [(e, 0.0) for e in v]
+        else:
+            s = "a" if nome.startswith("Alpha") else "b"
+            blocos[s] += [(e, 1.0 if "Occupied" in nome else 0.0) for e in v]
+    atoms = []
+    k = t.rfind("Geometry (in Angstrom)")
+    if k >= 0:
+        for l in t[k:].splitlines()[4:]:
+            p = l.split()
+            if len(p) < 4 or not re.match(r"^[A-Z][a-z]?\d*$", p[0]):
+                if atoms:
+                    break
+                continue
+            atoms.append((_simbolo(re.sub(r"\d+$", "", p[0])), np.array([_num(x) for x in p[1:4]])))
+    E = re.findall(r"Total Energy =\s*(" + _NUM + ")", t)
+    fu = re.findall(r"=> (\S+) Functional <=", t)
+    return _niveis([blocos["a"], blocos["b"]], "Psi4", [], atoms, _num(E[-1]) * HA2EV if E else None, fu[-1] if fu else "")
+
+
+def read_xtb(fn):
+    t = _txt(fn)
+    i = t.rfind("Occupation            Energy/Eh")
+    if i < 0:
+        i = t.rfind("Energy/Eh")
+    if i < 0:
+        raise ValueError(f"{fn}: sem a tabela de orbitais do xtb")
+    niv = []
+    for l in t[i:].splitlines()[2:]:
+        if "HL-Gap" in l or "Fermi-level" in l:
+            break
+        m = re.match(r"\s*(\d+)\s+(" + _NUM + r")?\s+(" + _NUM + r")\s+(" + _NUM + r")", l)
+        m2 = re.match(r"\s*(\d+)\s+(" + _NUM + r")\s+(" + _NUM + r")(?:\s*\(\w+\))?\s*$", l)
+        v = _nums(l.split("(")[0])
+        if len(v) == 4:
+            niv.append((v[2], v[1]))
+        elif len(v) == 3:
+            niv.append((v[1], 0.0))
+    atoms = []
+    k = t.rfind("final structure:")
+    if k >= 0:
+        L = t[k:].splitlines()
+        n = int(L[2].split()[0]) if L[2].split() and L[2].split()[0].isdigit() else 0
+        for l in L[4:4 + n]:
+            p = l.split()
+            atoms.append((_simbolo(p[0]), np.array([_num(x) for x in p[1:4]])))
+    E = re.findall(r"TOTAL ENERGY\s+(" + _NUM + r")\s*Eh", t)
+    av = ["o xtb lista so parte dos orbitais (os do meio sao omitidos com '...')."]
+    if not atoms:
+        av.append("sem 'final structure' (rode com --opt para a geometria na saida): sem estrutura.")
+    return _niveis([niv], "xtb", av, atoms, _num(E[-1]) * HA2EV if E else None, "GFN-xTB")
+
+
+def novo_programa(arq):
+    """Programa 3.0.1 de um arquivo ou pasta: ('cp2k'|'abinit'|'aims'|'elk'|'mol', lista de arquivos) ou None."""
+    if os.path.isdir(arq):
+        fs = sorted(os.path.join(arq, f) for f in os.listdir(arq) if os.path.isfile(os.path.join(arq, f)))
+    elif os.path.isfile(arq):
+        fs = [arq]
+    else:
+        return None
+    nomes = [os.path.basename(f) for f in fs]
+    if any(n.endswith(".bs") or n.endswith(".pdos") for n in nomes):
+        return "cp2k", fs
+    if any(re.search(r"\.BANDDAT[12]$|\.DOS\.(Tetrahedron|Gaussian)$", n) for n in nomes):
+        return "openmx", fs
+    if any(n.endswith(".struct") or re.search(r"\.spaghetti(up|dn)?_ene$|\.dos\dev(up|dn)?$|\.energy(so)?(up|dn)?(_\d+)?$", n) for n in nomes):
+        return "wien2k", fs
+    if any(n.endswith((".win", "_band.dat", ".wout", "-dos.dat")) for n in nomes):
+        return "w90", fs
+    if any(re.search(r"(BAND\.DAT|_dat\.BAND|DOSS\.DAT|_dat\.DOSS)$", n, re.I) or n.lower() == "fort.25" for n in nomes):
+        return "crystal", fs
+    if "detailed.out" in nomes or "dftb_in.hsd" in nomes or any(n.endswith(".gen") for n in nomes) or \
+            any(n.endswith(".out") and "KWEIGHT" in _txt(f, 300) for n, f in zip(nomes, fs)):
+        return "dftb", fs
+    if any(re.match(r"^band[12]\d{3}\.out$", n) for n in nomes) or "control.in" in nomes:
+        return "aims", fs
+    if any(n in ("EIGVAL.OUT", "bandstructure.dat", "BAND.OUT", "elk.in") for n in nomes) or \
+            ("input.xml" in nomes and "<input" in _txt(fs[nomes.index("input.xml")], 3000)):
+        return "elk", fs
+    for f in fs:
+        n = os.path.basename(f).lower()
+        if n.endswith((".fchk", ".fch", ".molden", ".mold")):
+            return "mol", [f]
+        if n.endswith((".gpw", ".gpw2")):
+            return "gpaw", [f]
+        if n.endswith("_dos") and "ABINIT" in _txt(f, 3000):
+            return "abinit_dos", [f]
+        if n.endswith((".abo", ".out", ".log", ".o", ".ref")):
+            h = _txt(f, 20000)
+            if re.search(r"\.Version [\d.]+ of ABINIT", h):
+                return "abinit", [f]
+            if "CP2K|" in h or "PROGRAM STARTED AT" in h and "CP2K" in h:
+                return "cp2k", fs
+            if "FHI-aims" in h:
+                return "aims", fs
+            if "Entering Gaussian System" in h or "Gaussian, Inc." in h:
+                return "mol", [f]
+            if "[Molden Format]" in h:
+                return "mol", [f]
+            if "Psi4: An Open-Source" in h or "Northwest Computational Chemistry Package" in h:
+                return "mol", [f]
+            if re.search(r"xtb version", h) or "x T B" in h:
+                return "mol", [f]
+            if re.search(r"\*\s+CRYSTAL\d\d", h):
+                return "crystal", fs
+            if "Welcome to OpenMX" in h or ("<Atoms.UnitVectors" in h and "OpenMX" in _txt(f, 400000)):
+                return "openmx", fs
+    return None
+
+
+def load_novo(arq):
+    """Carrega um calculo 3.0.1. Devolve (seed, seed_dos, nome do programa)."""
+    tipo, fs = novo_programa(arq)
+    nome = os.path.basename(os.path.normpath(arq)) if os.path.isdir(arq) else os.path.splitext(os.path.basename(arq))[0]
+    if tipo == "cp2k":
+        s, d = load_cp2k(fs, nome)
+        return s, d, "CP2K"
+    if tipo == "abinit_dos":
+        raise ValueError("ABINIT: o arquivo _DOS precisa da saida .abo do mesmo calculo (na mesma pasta), que traz os autovalores")
+    if tipo == "abinit":
+        s, d = load_abinit(fs[0])
+        return s, d, "ABINIT"
+    if tipo == "aims":
+        s, d = load_aims(fs, nome)
+        return s, d, "FHI-aims"
+    if tipo == "elk":
+        s, d = load_elk(fs, nome)
+        return s, d, _VIRT[s + ".bands"]["code"]
+    for t_, fn_, nm_ in (("openmx", load_openmx, "OpenMX"), ("dftb", load_dftb, "DFTB+"), ("crystal", load_crystal, "CRYSTAL"),
+                         ("wien2k", load_wien, "WIEN2k"), ("w90", load_w90, "Wannier90")):
+        if tipo == t_:
+            s, d = fn_(fs, nome)
+            return s, d, nm_
+    if tipo == "gpaw":
+        R = read_gpaw(fs[0])
+        return gen_to_virt(R, os.path.splitext(os.path.abspath(fs[0]))[0]), None, "GPAW"
+    s, code = load_molecula(fs[0])
+    return s, None, code
+
+
 def _bader_refinar(rho, lab, tgt, A, iters=4):
     """Refinamento das bordas das bacias (near-grid; Tang, Sanville e Henkelman, 2009).
     Os pontos de fronteira refazem a subida pelo gradiente verdadeiro, com vetor de correção que
@@ -4314,9 +6423,14 @@ def massas_efetivas(E_ev, dist, ticks, idx_band, k0, sinal):
 
 
 def detect_code(arg):
-    """'vasp', 'siesta' ou 'castep' para o argumento de linha de comando."""
+    """'vasp', 'siesta', 'qe', 'orca', 'novo' (3.0.1) ou 'castep' para o argumento de linha de comando."""
     if not arg:
         return "castep"
+    try:
+        if novo_programa(arg):
+            return "novo"
+    except (OSError, ValueError):
+        pass
     if os.path.isdir(arg) and os.path.isfile(os.path.join(arg, "data-file-schema.xml")):
         return "qe"
     if os.path.isfile(arg) and arg.lower().endswith(".xml") and "<qes:espresso" in open(arg, errors="replace").read(3000):
@@ -4340,6 +6454,11 @@ def prepare_inputs(a):
     de VASP/SIESTA para o formato interno. Os de CASTEP ficam como estao."""
     def conv(x, main=False):
         code = detect_code(x)
+        if code == "novo":
+            s, ds, nm = load_novo(x)
+            if main:
+                CODE["name"] = nm
+            return s, ds
         if code in ("qe", "orca"):
             s = load_qe(x) if code == "qe" else load_orca(x)
             if main:
@@ -4360,7 +6479,8 @@ def prepare_inputs(a):
         a.seed, ds = conv(a.seed, True)
         if ds and not a.dos_seed:
             a.dos_seed = ds
-            print(f" SIESTA: bandas do {os.path.basename(a.seed)}.bands e DOS do {os.path.basename(a.seed)}.EIG (malha de k-pontos)")
+            print(f" SIESTA: bandas do {os.path.basename(a.seed)}.bands e DOS do {os.path.basename(a.seed)}.EIG (malha de k-pontos)"
+                  if CODE["name"] == "SIESTA" else f" {CODE['name']}: bandas de {os.path.basename(a.seed)} e DOS de {os.path.basename(ds)}")
         B = _virt(a.seed + ".bands")
         if B is not None and B.get("labels") and not a.labels:
             a.labels = B["labels"]
@@ -5059,8 +7179,8 @@ def compare_report(items, a, outdir):
             if B.get("pre") is not None:
                 dist, ticks, labels = B["pre"]
             else:
-                dist, ticks, labels, _ = kpath(B["kfrac"], lat, B.get("labels"))
-            ed = [band_edges(B["eig"][s_] * HA2EV, h["neig"][s_], h["nelec"][s_], ns, ef[s_], dist, ticks, labels, B["kfrac"]) for s_ in range(ns)]
+                dist, ticks, labels, _ = kpath(B["kfrac"], lat, B.get("labels"), B.get("labelmap"))
+            ed = [band_edges(B["eig"][s_] * HA2EV, h["neig"][s_], h["nelec"][s_], ns, ef[s_], dist, ticks, labels, B["kfrac"], h.get("spinor", False)) for s_ in range(ns)]
             R.update(EF_up=ef[0], gap_up=ed[0]["gap"], tipo_gap=" / ".join(f"{'direto' if e_['direct'] else 'indireto'} {e_['vkl']}->{e_['ckl']}" for e_ in ed))
             if ns == 2:
                 R.update(EF_down=ef[1], gap_down=ed[1]["gap"])
@@ -5388,7 +7508,7 @@ def main(argv=None):
             ul = [x.strip() for x in a.labels.split(",")]
             labels = ul if len(ul) == len(labels) else labels
     else:
-        dist, ticks, labels, typ = kpath(B["kfrac"], lat, a.labels)
+        dist, ticks, labels, typ = kpath(B["kfrac"], lat, a.labels, B.get("labelmap"))
         if eh_malha(B["kfrac"], lat):
             MALHA["v"] = True; a.no_fatbands = True
             typ = f"{typ}; k-pontos = malha do SCF ({len(B['kfrac'])} pontos), nao um caminho"
@@ -5524,7 +7644,7 @@ def main(argv=None):
     dos_tot, dos_g = [], []
     CUR = P.get("curves") if P is not None else None
     if CUR is not None:
-        print(f" SIESTA: PDOS calculada pelo proprio SIESTA ({len(CUR['orbs'])} orbitais); E_F do .PDOS = {CUR['ef']:.4f} eV")
+        print(f" {CODE['name']}: PDOS calculada pelo proprio programa ({len(CUR['orbs'])} orbitais); E_F = {CUR['ef']:.4f} eV")
     for s in range(ns):
         if CUR is not None:                             # PDOS ja calculada: interpola as curvas no eixo da DOS
             sc = min(s, CUR["ns"] - 1)
@@ -5543,6 +7663,14 @@ def main(argv=None):
         dos_tot.append(r[0])
         dos_g.append(r[1:])
 
+    DP = D.get("dos_prog")                                  # DOS escrita pelo proprio programa (curva a parte)
+    dos_prog = None
+    if DP is not None:
+        dos_prog = [np.interp(egrid + dref[s], DP["E"], DP["data"][min(s, DP["ns"] - 1)], left=0, right=0) for s in range(ns)]
+        write_table(out("dos_programa.dat"), [f"DOS escrita pelo {CODE['name']} ({DP['fonte']}), sem alteracao; estados/eV",
+                                              f"Energia: {'E - E_ref' if shifted else 'absoluta'} (eV), referencia = {a.fermi_ref}"],
+                    ["E(eV)"] + [f"DOS{tag(s)}" for s in range(ns)], np.column_stack([egrid] + dos_prog))
+        print(f" DOS do programa ({DP['fonte']}): curva cinza 'DOS do programa' em dos_total e dos_programa.dat")
     gidx = {(g["cat"], g["name"]): i for i, g in enumerate(groups)}
     sel = lambda *cats: [i for i, g in enumerate(groups) if g["cat"] in cats]
 
@@ -5646,8 +7774,9 @@ def main(argv=None):
 
     # 1) DOS total + elementos
     tot = ([dos_tot[s] for s in range(ns)], "Total", "k")
-    dos_figure("dos_total", [(None, [tot] + [gcurve(gidx[("el", el)], ecolor[el])
-                                             for el in elements])])
+    prg = [(dos_prog, "DOS do programa", "0.55")] if dos_prog is not None else []
+    dos_figure("dos_total", [(None, [tot] + prg + [gcurve(gidx[("el", el)], ecolor[el])
+                                                   for el in elements])])
     # 2) PDOS por elemento resolvida em l
     dos_figure("pdos_elementos", [
         (el, [gcurve(i, ORB_COLORS[groups[i]["name"].split("_")[-1]])
