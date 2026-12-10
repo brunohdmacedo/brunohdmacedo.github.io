@@ -152,7 +152,7 @@
     var nome = raiz.dataset.page = main.dataset.pagina || raiz.dataset.page;
     document.querySelectorAll('.nav a').forEach(function (a) {
       var alvo = a.getAttribute('href').replace(/^\.?\//, '') || 'index.html';
-      if (alvo === nome + '.html' || (nome === 'inicio' && alvo === 'index.html')) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
+      if (alvo === nome + '.html' || (nome === 'inicio' && alvo === 'index.html') || (nome === 'software' && alvo === 'brumare/')) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
     if (window.I18N) I18N.aplicar(document.body);
     desenharBandas();

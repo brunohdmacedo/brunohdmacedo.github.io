@@ -1,0 +1,22 @@
+Como publicar esta atualização em brunohdmacedo.github.io (brunohdmacedo.tech)
+
+Este zip parte do que está no ar hoje no GitHub (seus textos com "Bruno H. D. Macedo", o nome completo
+da UNILA, a frase de citação do rodapé, os workflows e citações atuais) e acrescenta:
+  - menu novo, igual ao do BrUMaRe: cada página com cor e ícone, BrUMaRe com as cores do logo e Tutorial;
+  - sua foto do GitHub no rodapé e em Sobre (e no BrUMaRe: aba Sobre e painel 👤);
+  - BrUMaRe 3.0.5 em /brumare/, com redirecionamentos de /bruma/ e /castep/;
+  - página 404 nova, página /capivatech/ e atualização semanal de data/github.json.
+
+1. No clone do repositório (branch main), remova o que sobrou de envios antigos e não pertence ao site:
+     git rm -r --quiet tools bader.p assets/brumare-* \
+       .github/workflows/gatsby.yml .github/workflows/jekyll-docker.yml .github/workflows/jekyll-gh-pages.yml \
+       .github/workflows/jekyll.yml .github/workflows/nextjs.yml .github/workflows/npm-publish.yml \
+       .github/workflows/npm-publish-github-packages.yml .github/workflows/windows.yml
+     git rm -r --quiet brumare
+   (tools/ e windows.yml são do repositório do BrUMaRe; os outros workflows são modelos do GitHub que falham a cada push.
+    snake.yml, static.yml e citacoes.yml continuam.)
+2. Copie TODO o conteúdo deste zip para a raiz do repositório, inclusive .github/ e _fontes/.
+3. git add -A && git commit -m "Menu comum com o BrUMaRe, foto, BrUMaRe 3.0.5" && git push
+4. Em Settings → Pages a fonte continua "GitHub Actions".
+
+Para mudar textos depois: edite _fontes/ e rode  python tools/montar_site.py --checar

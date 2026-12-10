@@ -2,7 +2,7 @@
 # Depois de editar: python tools/montar_site.py --checar
 # --- comum ---
 Pular para o conteúdo ¦ Skip to content ¦ Saltar al contenido
-Bruno Macedo, página inicial ¦ Bruno Macedo, home page ¦ Bruno Macedo, página de inicio
+Bruno H. D. Macedo, página inicial ¦ Bruno H. D. Macedo, home page ¦ Bruno H. D. Macedo, página de inicio
 Navegação principal ¦ Main navigation ¦ Navegación principal
 Início ¦ Home ¦ Inicio
 Sobre ¦ About ¦ Sobre mí
@@ -17,7 +17,7 @@ Alternar tema claro e escuro ¦ Switch between light and dark theme ¦ Cambiar e
 Usar tema escuro ¦ Use dark theme ¦ Usar tema oscuro
 Usar tema claro ¦ Use light theme ¦ Usar tema claro
 Abrir menu ¦ Open menu ¦ Abrir menú
-Engenharia Física e mestrado em Física Aplicada · PPGFISA · UNILA · Foz do Iguaçu, Brasil ¦ Engineering Physics and MSc in Applied Physics · PPGFISA · UNILA · Foz do Iguaçu, Brazil ¦ Ingeniería Física y maestría en Física Aplicada · PPGFISA · UNILA · Foz do Iguaçu, Brasil
+Engenharia Física e mestrado em Física Aplicada · PPGFISA · Universidade Federal da Integração Latino-Americana - UNILA · Foz do Iguaçu, Brasil ¦ Engineering Physics and MSc in Applied Physics · PPGFISA · Universidade Federal da Integração Latino-Americana - UNILA · Foz do Iguaçu, Brazil ¦ Ingeniería Física y maestría en Física Aplicada · PPGFISA · Universidade Federal da Integração Latino-Americana - UNILA · Foz do Iguaçu, Brasil
 BrUMaRe é um software livre e seu uso deve ser citado: desenvolvimento por Macedo, B. H. D., dissertação de mestrado em Física Aplicada (PPGFISA/UNILA). Agradecimento a Benedet, R. O. — sem ela, isso nunca teria acontecido. ¦ BrUMaRe is free software and its use must be cited: developed by Macedo, B. H. D., MSc dissertation in Applied Physics (PPGFISA/UNILA). Thanks to Benedet, R. O. — without her, this would never have happened. ¦ BrUMaRe es software libre y su uso debe citarse: desarrollado por Macedo, B. H. D., tesis de maestría en Física Aplicada (PPGFISA/UNILA). Agradecimiento a Benedet, R. O. — sin ella, esto nunca habría sucedido.
 # --- títulos das abas ---
 Bruno H. D. Macedo · física computacional e materiais ¦ Bruno H. D. Macedo · computational physics and materials ¦ Bruno H. D. Macedo · física computacional y materiales
@@ -43,7 +43,7 @@ Mestrado em Física Aplicada ¦ MSc in Applied Physics ¦ Maestría en Física A
 PPGFISA/UNILA, com bolsa do CNPq. Orientação de J. R. C. Salgado e coorientação de R. S. da Lapa. ¦ PPGFISA/UNILA, with a CNPq scholarship. Advised by J. R. C. Salgado and co-advised by R. S. da Lapa. ¦ PPGFISA/UNILA, con beca del CNPq. Dirigido por J. R. C. Salgado y codirigido por R. S. da Lapa.
 Defeitos substitucionais no MgH₂ ¦ Substitutional defects in MgH₂ ¦ Defectos sustitucionales en el MgH₂
 Cálculos DFT com o CASTEP para entender como dopantes mudam a estabilidade e a liberação de hidrogênio. ¦ DFT calculations with CASTEP to understand how dopants change stability and hydrogen release. ¦ Cálculos DFT con CASTEP para entender cómo los dopantes cambian la estabilidad y la liberación de hidrógeno.
-BrUMaRe 2.0.1 ¦ BrUMaRe 2.0.1 ¦ BrUMaRe 2.0.1
+BrUMaRe 3.0.5 ¦ BrUMaRe 3.0.5 ¦ BrUMaRe 3.0.5
 Software livre que transforma a saída de cálculos DFT em bandas, DOS, mapas de densidade e análise de defeitos. ¦ Free software that turns DFT output into band structures, DOS, density maps and defect analysis. ¦ Software libre que convierte la salida de cálculos DFT en bandas, DOS, mapas de densidad y análisis de defectos.
 Por onde começar ¦ Where to start ¦ Por dónde empezar
 Dopantes no hidreto de magnésio, aprendizado de máquina para novos materiais e exoplanetas. ¦ Dopants in magnesium hydride, machine learning for new materials, and exoplanets. ¦ Dopantes en el hidruro de magnesio, aprendizaje automático para nuevos materiales y exoplanetas.
@@ -55,8 +55,8 @@ Aberto a colaborações em física computacional, materiais para energia e apren
 Entrar em contato ¦ Get in touch ¦ Ponerse en contacto
 # --- sobre ---
 Física, computação e dados ¦ Physics, computing and data ¦ Física, computación y datos
-Engenheiro físico pela UNILA, mestrando em Física Aplicada com bolsa CNPq. ¦ Engineering physicist from UNILA, MSc student in Applied Physics with a CNPq scholarship. ¦ Ingeniero físico por la UNILA, estudiante de maestría en Física Aplicada con beca del CNPq.
-Retrato de Bruno Macedo ¦ Portrait of Bruno Macedo ¦ Retrato de Bruno Macedo
+Engenheiro físico pela Universidade Federal da Integração Latino-Americana - UNILA, mestrando em Física Aplicada com bolsa CNPq. ¦ Engineering physicist from Universidade Federal da Integração Latino-Americana - UNILA, MSc student in Applied Physics with a CNPq scholarship. ¦ Ingeniero físico por la Universidade Federal da Integração Latino-Americana - UNILA, estudiante de maestría en Física Aplicada con beca del CNPq.
+Retrato de Bruno H. D. Macedo ¦ Portrait of Bruno H. D. Macedo ¦ Retrato de Bruno H. D. Macedo
 Foz do Iguaçu, Paraná ¦ Foz do Iguaçu, Paraná ¦ Foz do Iguaçu, Paraná
 Sou ¦ I am an ¦ Soy
 engenheiro físico pela UNILA ¦ engineering physicist from UNILA ¦ ingeniero físico por la UNILA
@@ -315,7 +315,7 @@ Artigo ¦ Paper ¦ Artículo
 Congresso ¦ Conference ¦ Congreso
 Sobre o programa ¦ About the program ¦ Sobre el programa
 Ler o artigo ¦ Read the paper ¦ Leer el artículo
-Macedo, B. H. D. Software livre (navegador, Python e Windows), versão 2.0.1. ¦ Macedo, B. H. D. Free software (browser, Python and Windows), version 2.0.1. ¦ Macedo, B. H. D. Software libre (navegador, Python y Windows), versión 2.0.1.
+Macedo, B. H. D. Software livre (navegador, Python e Windows), versão 3.0.5. ¦ Macedo, B. H. D. Free software (browser, Python and Windows), version 3.0.5. ¦ Macedo, B. H. D. Software libre (navegador, Python y Windows), versión 3.0.5.
 Macedo, B. H. D. Trabalho de Conclusão de Curso, Engenharia Física, UNILA. Orientação de R. S. da Lapa. ¦ Macedo, B. H. D. Undergraduate thesis, Engineering Physics, UNILA. Advisor: R. S. da Lapa. ¦ Macedo, B. H. D. Tesis de grado, Ingeniería Física, UNILA. Director: R. S. da Lapa.
 Dourado Macedo, B. H.; Zalewski, W. Mendeley Data, v3. Curvas de luz do Kepler (Lightkurve, fluxo PDCSAP) prontas para aprendizado de máquina. ¦ Dourado Macedo, B. H.; Zalewski, W. Mendeley Data, v3. Kepler light curves (Lightkurve, PDCSAP flux) ready for machine learning. ¦ Dourado Macedo, B. H.; Zalewski, W. Mendeley Data, v3. Curvas de luz del Kepler (Lightkurve, flujo PDCSAP) listas para aprendizaje automático.
 # --- contato ---
@@ -364,10 +364,10 @@ Junto física, computação e dados: cálculos ab initio, aprendizado de máquin
 Defeitos substitucionais no MgH₂ por DFT (CASTEP): como dopantes mudam a estabilidade e a liberação de hidrogênio. ¦ Substitutional defects in MgH₂ with DFT (CASTEP): how dopants change stability and hydrogen release. ¦ Defectos sustitucionales en el MgH₂ por DFT (CASTEP): cómo los dopantes cambian la estabilidad y la liberación de hidrógeno.
 Aprendizado de máquina para prever propriedades de materiais 2D (bases C2DB e CMR). ¦ Machine learning to predict properties of 2D materials (C2DB and CMR databases). ¦ Aprendizaje automático para predecir propiedades de materiales 2D (bases C2DB y CMR).
 Exoplanetas em curvas de luz do Kepler: 16 algoritmos comparados; o LightGBM chegou a 82,92 % de acurácia. ¦ Exoplanets in Kepler light curves: 16 algorithms compared; LightGBM reached 82.92 % accuracy. ¦ Exoplanetas en curvas de luz del Kepler: 16 algoritmos comparados; LightGBM llegó al 82,92 % de exactitud.
-BrUMaRe 2.0.1: bandas, DOS, PDOS, densidade de carga, diferença de densidade e defeitos a partir de CASTEP, VASP, SIESTA, Quantum ESPRESSO e ORCA. ¦ BrUMaRe 2.0.1: bands, DOS, PDOS, charge density, density difference and defects from CASTEP, VASP, SIESTA, Quantum ESPRESSO and ORCA. ¦ BrUMaRe 2.0.1: bandas, DOS, PDOS, densidad de carga, diferencia de densidad y defectos a partir de CASTEP, VASP, SIESTA, Quantum ESPRESSO y ORCA.
+BrUMaRe 3.0.5: bandas, DOS, PDOS, densidade de carga, diferença de densidade e defeitos a partir de CASTEP, VASP, SIESTA, Quantum ESPRESSO e ORCA. ¦ BrUMaRe 3.0.5: bands, DOS, PDOS, charge density, density difference and defects from CASTEP, VASP, SIESTA, Quantum ESPRESSO and ORCA. ¦ BrUMaRe 3.0.5: bandas, DOS, PDOS, densidad de carga, diferencia de densidad y defectos a partir de CASTEP, VASP, SIESTA, Quantum ESPRESSO y ORCA.
 comando não encontrado: ¦ command not found: ¦ comando no encontrado:
 digite ajuda ¦ type help ¦ escriba ayuda
-GitHub · Bruno Macedo ¦ GitHub · Bruno Macedo ¦ GitHub · Bruno Macedo
+GitHub · Bruno H. D. Macedo ¦ GitHub · Bruno H. D. Macedo ¦ GitHub · Bruno H. D. Macedo
 Repositórios no GitHub ¦ Repositories on GitHub ¦ Repositorios en GitHub
 Todos os projetos públicos, dos mais recentes aos mais antigos. ¦ All public projects, from the most recent to the oldest. ¦ Todos los proyectos públicos, de los más recientes a los más antiguos.
 repositórios públicos ¦ public repositories ¦ repositorios públicos
@@ -394,9 +394,17 @@ Ver os repositórios no GitHub ¦ See the repositories on GitHub ¦ Ver los repo
 Repositórios públicos em linha do tempo, dos mais recentes aos mais antigos. ¦ Public repositories as a timeline, newest first. ¦ Repositorios públicos en línea de tiempo, de los más recientes a los más antiguos.
 os repositórios no GitHub ¦ the repositories on GitHub ¦ los repositorios en GitHub
 github ¦ github ¦ github
-Repositórios de Bruno Macedo no GitHub em linha do tempo, dos mais recentes aos mais antigos, com descrição, linguagem, estrelas e datas. ¦ Bruno Macedo's GitHub repositories as a timeline, newest first, with description, language, stars and dates. ¦ Repositorios de Bruno Macedo en GitHub en línea de tiempo, de los más recientes a los más antiguos, con descripción, lenguaje, estrellas y fechas.
+Repositórios de Bruno H. D. Macedo no GitHub em linha do tempo, dos mais recentes aos mais antigos, com descrição, linguagem, estrelas e datas. ¦ Bruno H. D. Macedo's GitHub repositories as a timeline, newest first, with description, language, stars and dates. ¦ Repositorios de Bruno H. D. Macedo en GitHub en línea de tiempo, de los más recientes a los más antiguos, con descripción, lenguaje, estrellas y fechas.
 Grupos de pesquisa ¦ Research groups ¦ Grupos de investigación
 Atualmente ¦ Currently ¦ Actualmente
 Já fiz parte ¦ Former ¦ Formé parte
 grupos de pesquisa de que faço parte ¦ research groups I belong to ¦ grupos de investigación de los que formo parte
 grupos ¦ groups ¦ grupos
+O pacote de onda bateu na barreira e voltou: este endereço não leva a nenhuma página. Ele pode ter mudado de lugar. O BrUMaRe agora fica em /brumare/ e as seções da página antiga viraram páginas próprias. ¦ The wave packet hit the barrier and bounced back: this address leads to no page. It may have moved. BrUMaRe now lives at /brumare/ and the sections of the old page became pages of their own. ¦ El paquete de ondas chocó con la barrera y volvió: esta dirección no lleva a ninguna página. Puede haber cambiado de lugar. BrUMaRe ahora está en /brumare/ y las secciones de la página antigua se convirtieron en páginas propias.
+Você quis dizer ¦ Did you mean ¦ ¿Quiso decir
+Ver os repositórios ¦ See the repositories ¦ Ver los repositorios
+Todas as páginas ¦ All pages ¦ Todas las páginas
+Tutorial do BrUMaRe ¦ BrUMaRe tutorial ¦ Tutorial de BrUMaRe
+Agradecimento a Benedet, R. O. — sem ela, isso nunca teria acontecido. ¦ Thanks to Benedet, R. O. — without her, this would never have happened. ¦ Agradecimiento a Benedet, R. O. — sin ella, esto nunca habría sucedido.
+Retrato de Bruno H. D. Macedo ¦ Portrait of Bruno H. D. Macedo ¦ Retrato de Bruno H. D. Macedo
+Universidade Federal da Integração Latino-Americana - UNILA ¦ Federal University for Latin American Integration - UNILA ¦ Universidad Federal de la Integración Latinoamericana - UNILA
