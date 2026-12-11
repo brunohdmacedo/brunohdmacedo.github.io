@@ -43,7 +43,7 @@ Mestrado em Física Aplicada ¦ MSc in Applied Physics ¦ Maestría en Física A
 PPGFISA/UNILA, com bolsa do CNPq. Orientação de J. R. C. Salgado e coorientação de R. S. da Lapa. ¦ PPGFISA/UNILA, with a CNPq scholarship. Advised by J. R. C. Salgado and co-advised by R. S. da Lapa. ¦ PPGFISA/UNILA, con beca del CNPq. Dirigido por J. R. C. Salgado y codirigido por R. S. da Lapa.
 Defeitos substitucionais no MgH₂ ¦ Substitutional defects in MgH₂ ¦ Defectos sustitucionales en el MgH₂
 Cálculos DFT com o CASTEP para entender como dopantes mudam a estabilidade e a liberação de hidrogênio. ¦ DFT calculations with CASTEP to understand how dopants change stability and hydrogen release. ¦ Cálculos DFT con CASTEP para entender cómo los dopantes cambian la estabilidad y la liberación de hidrógeno.
-BrUMaRe 3.0.5 ¦ BrUMaRe 3.0.5 ¦ BrUMaRe 3.0.5
+BrUMaRe 3.0.6 ¦ BrUMaRe 3.0.6 ¦ BrUMaRe 3.0.6
 Software livre que transforma a saída de cálculos DFT em bandas, DOS, mapas de densidade e análise de defeitos. ¦ Free software that turns DFT output into band structures, DOS, density maps and defect analysis. ¦ Software libre que convierte la salida de cálculos DFT en bandas, DOS, mapas de densidad y análisis de defectos.
 Por onde começar ¦ Where to start ¦ Por dónde empezar
 Dopantes no hidreto de magnésio, aprendizado de máquina para novos materiais e exoplanetas. ¦ Dopants in magnesium hydride, machine learning for new materials, and exoplanets. ¦ Dopantes en el hidruro de magnesio, aprendizaje automático para nuevos materiales y exoplanetas.
@@ -315,7 +315,7 @@ Artigo ¦ Paper ¦ Artículo
 Congresso ¦ Conference ¦ Congreso
 Sobre o programa ¦ About the program ¦ Sobre el programa
 Ler o artigo ¦ Read the paper ¦ Leer el artículo
-Macedo, B. H. D. Software livre (navegador, Python e Windows), versão 3.0.5. ¦ Macedo, B. H. D. Free software (browser, Python and Windows), version 3.0.5. ¦ Macedo, B. H. D. Software libre (navegador, Python y Windows), versión 3.0.5.
+Macedo, B. H. D. Software livre (navegador, Python e Windows), versão 3.0.6. ¦ Macedo, B. H. D. Free software (browser, Python and Windows), version 3.0.6. ¦ Macedo, B. H. D. Software libre (navegador, Python y Windows), versión 3.0.6.
 Macedo, B. H. D. Trabalho de Conclusão de Curso, Engenharia Física, UNILA. Orientação de R. S. da Lapa. ¦ Macedo, B. H. D. Undergraduate thesis, Engineering Physics, UNILA. Advisor: R. S. da Lapa. ¦ Macedo, B. H. D. Tesis de grado, Ingeniería Física, UNILA. Director: R. S. da Lapa.
 Dourado Macedo, B. H.; Zalewski, W. Mendeley Data, v3. Curvas de luz do Kepler (Lightkurve, fluxo PDCSAP) prontas para aprendizado de máquina. ¦ Dourado Macedo, B. H.; Zalewski, W. Mendeley Data, v3. Kepler light curves (Lightkurve, PDCSAP flux) ready for machine learning. ¦ Dourado Macedo, B. H.; Zalewski, W. Mendeley Data, v3. Curvas de luz del Kepler (Lightkurve, flujo PDCSAP) listas para aprendizaje automático.
 # --- contato ---
@@ -364,7 +364,7 @@ Junto física, computação e dados: cálculos ab initio, aprendizado de máquin
 Defeitos substitucionais no MgH₂ por DFT (CASTEP): como dopantes mudam a estabilidade e a liberação de hidrogênio. ¦ Substitutional defects in MgH₂ with DFT (CASTEP): how dopants change stability and hydrogen release. ¦ Defectos sustitucionales en el MgH₂ por DFT (CASTEP): cómo los dopantes cambian la estabilidad y la liberación de hidrógeno.
 Aprendizado de máquina para prever propriedades de materiais 2D (bases C2DB e CMR). ¦ Machine learning to predict properties of 2D materials (C2DB and CMR databases). ¦ Aprendizaje automático para predecir propiedades de materiales 2D (bases C2DB y CMR).
 Exoplanetas em curvas de luz do Kepler: 16 algoritmos comparados; o LightGBM chegou a 82,92 % de acurácia. ¦ Exoplanets in Kepler light curves: 16 algorithms compared; LightGBM reached 82.92 % accuracy. ¦ Exoplanetas en curvas de luz del Kepler: 16 algoritmos comparados; LightGBM llegó al 82,92 % de exactitud.
-BrUMaRe 3.0.5: bandas, DOS, PDOS, densidade de carga, diferença de densidade e defeitos a partir de CASTEP, VASP, SIESTA, Quantum ESPRESSO e ORCA. ¦ BrUMaRe 3.0.5: bands, DOS, PDOS, charge density, density difference and defects from CASTEP, VASP, SIESTA, Quantum ESPRESSO and ORCA. ¦ BrUMaRe 3.0.5: bandas, DOS, PDOS, densidad de carga, diferencia de densidad y defectos a partir de CASTEP, VASP, SIESTA, Quantum ESPRESSO y ORCA.
+BrUMaRe 3.0.6: bandas, DOS, PDOS, densidade de carga, diferença de densidade e defeitos a partir de CASTEP, VASP, SIESTA, Quantum ESPRESSO e ORCA. ¦ BrUMaRe 3.0.6: bands, DOS, PDOS, charge density, density difference and defects from CASTEP, VASP, SIESTA, Quantum ESPRESSO and ORCA. ¦ BrUMaRe 3.0.6: bandas, DOS, PDOS, densidad de carga, diferencia de densidad y defectos a partir de CASTEP, VASP, SIESTA, Quantum ESPRESSO y ORCA.
 comando não encontrado: ¦ command not found: ¦ comando no encontrado:
 digite ajuda ¦ type help ¦ escriba ayuda
 GitHub · Bruno H. D. Macedo ¦ GitHub · Bruno H. D. Macedo ¦ GitHub · Bruno H. D. Macedo
@@ -408,3 +408,39 @@ Tutorial do BrUMaRe ¦ BrUMaRe tutorial ¦ Tutorial de BrUMaRe
 Agradecimento a Benedet, R. O. — sem ela, isso nunca teria acontecido. ¦ Thanks to Benedet, R. O. — without her, this would never have happened. ¦ Agradecimiento a Benedet, R. O. — sin ella, esto nunca habría sucedido.
 Retrato de Bruno H. D. Macedo ¦ Portrait of Bruno H. D. Macedo ¦ Retrato de Bruno H. D. Macedo
 Universidade Federal da Integração Latino-Americana - UNILA ¦ Federal University for Latin American Integration - UNILA ¦ Universidad Federal de la Integración Latinoamericana - UNILA
+
+Lista de publicações ¦ List of publications ¦ Lista de publicaciones
+bruno.macedo, página inicial ¦ bruno.macedo, home page ¦ bruno.macedo, página de inicio
+Histórico de melhorias do site ¦ Site changelog ¦ Historial de mejoras del sitio
+Repositórios ¦ Repositories ¦ Repositorios
+novo ¦ new ¦ nuevo
+trabalhos ¦ works ¦ trabajos
+downloads do BrUMaRe ¦ BrUMaRe downloads ¦ descargas de BrUMaRe
+Atualizado sozinho todo dia. Última atualização: ¦ Updated automatically every day. Last update: ¦ Actualizado automáticamente todos los días. Última actualización:
+Abrir ¦ Open ¦ Abrir
+Dados ¦ Data ¦ Datos
+Atualizado sozinho todo dia. ¦ Updated automatically every day. ¦ Actualizado automáticamente todos los días.
+folhas ¦ sheets ¦ hojas
+mudanças ¦ changes ¦ cambios
+anos de site ¦ years online ¦ años en línea
+Buscar no histórico ¦ Search the changelog ¦ Buscar en el historial
+Buscar: fonte, citações, celular… ¦ Search: font, citations, mobile… ¦ Buscar: fuente, citas, móvil…
+Tipo de mudança ¦ Type of change ¦ Tipo de cambio
+Ano ¦ Year ¦ Año
+Nenhuma mudança com esse filtro. ¦ No change matches this filter. ¦ Ningún cambio con este filtro.
+Carregando o histórico… ¦ Loading the changelog… ¦ Cargando el historial…
+Não foi possível carregar o histórico. ¦ Could not load the changelog. ¦ No se pudo cargar el historial.
+Todos os anos ¦ All years ¦ Todos los años
+Data ¦ Date ¦ Fecha
+Folha ¦ Sheet ¦ Hoja
+Rev. ¦ Rev. ¦ Rev.
+Escala ¦ Scale ¦ Escala
+Desempenho ¦ Performance ¦ Rendimiento
+Acessibilidade ¦ Accessibility ¦ Accesibilidad
+Design ¦ Design ¦ Diseño
+Conteúdo ¦ Content ¦ Contenido
+Dados automáticos ¦ Automatic data ¦ Datos automáticos
+Infraestrutura ¦ Infrastructure ¦ Infraestructura
+Histórico do site ¦ Site changelog ¦ Historial del sitio
+Cada mudança desde o primeiro commit, em 2023, desenhada como uma folha de projeto. ¦ Every change since the first commit, in 2023, drawn as a project sheet. ¦ Cada cambio desde el primer commit, en 2023, dibujado como una hoja de proyecto.
+registro automático ¦ automatic record ¦ registro automático

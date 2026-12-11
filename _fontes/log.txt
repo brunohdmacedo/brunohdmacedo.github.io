@@ -1,0 +1,138 @@
+brunohdmacedo.tech — histórico de melhorias do site
+=====================================================
+
+Site pessoal de Bruno H. D. Macedo, publicado pelo GitHub Pages a partir de
+github.com/brunohdmacedo/brunohdmacedo.github.io (437 commits até 10/12/2026).
+O BrUMaRe tem histórico próprio: https://brunohdmacedo.tech/brumare/ (aba Sobre)
+e o CHANGELOG.md do repositório do programa.
+
+As entradas até novembro de 2026 foram reconstruídas do histórico de commits.
+Quando a mensagem do commit era genérica ("Add files via upload"), a entrada
+descreve os arquivos que entraram no site naquele mês.
+
+
+2026-12-10 — Página de histórico e Produção que se atualiza sozinha
+-------------------------------------------------------------------
+- [design] O histórico do site virou uma página (log.html), com link no rodapé: cada
+  mudança é uma folha de projeto, com moldura, carimbo e papel milimetrado,
+  sobre um fundo de folhas com desenhos de física e engenharia; filtros por
+  tipo de mudança e por ano, busca e contagem animada. O texto vem deste log.
+- [infra] Registro automático: a cada publicação, os commits novos entram sozinhos na
+  página (o que mudou e em que parte do site), depois das entradas escritas à
+  mão; as atualizações automáticas de dados aparecem agrupadas por mês.
+- [dados] Produção atualiza sozinha todo dia: publicações do ORCID, do OpenAlex e do
+  Google Acadêmico entram na lista (marcadas "novo"), cada trabalho mostra as
+  citações e o topo mostra citações, índice h, número de trabalhos e downloads
+  do BrUMaRe. Os totais do Google Acadêmico agora são os do perfil inteiro.
+- [dados] Versão e downloads do BrUMaRe lidos da última versão publicada no GitHub.
+- [infra] Correção: os commits automáticos (citações e GitHub) não republicavam o
+  site, porque pushes do próprio GitHub Actions não disparam a publicação.
+  Agora a publicação roda ao fim de cada atualização.
+- [dados] data/producao-ignorar.txt para esconder trabalhos duplicados.
+
+2026-12-10 — Auditoria de desempenho, acessibilidade e compatibilidade
+----------------------------------------------------------------------
+Medido com o Lighthouse 12 (perfil de celular) e o Chrome, antes e depois.
+- [acessibilidade] Acessibilidade 95–96 → 100 em todas as páginas medidas (início, sobre,
+  produção, GitHub):
+  · contraste do texto fraco (rodapé, citações, datas) dentro do WCAG AA nos
+    temas claro (#6E7495 → #5B6283) e escuro (#727A9F → #7E86AB);
+  · o nome acessível do logo agora contém o texto visível ("bruno.macedo");
+  · ordem dos títulos corrigida em Produção e GitHub (títulos ocultos para
+    leitores de tela antes das listas).
+- [desempenho] Fontes servidas pelo próprio site (assets/fonts, WOFF2) em vez do Google
+  Fonts: nenhuma folha de estilo de terceiros bloqueando a primeira pintura
+  (o Lighthouse estimava 1,3–1,5 s de bloqueio), menos uma conexão a outro
+  domínio e nenhum pedido ao Google ao abrir o site. As duas fontes do texto
+  principal são pré-carregadas.
+- [desempenho] Scripts com "defer": o HTML é lido e mostrado sem esperar o JavaScript.
+- [desempenho] Fundo animado da página inicial (densidade eletrônica do MgH₂): a cor é
+  calculada só numa célula da rede e repetida pela placa de vídeo, o Δρ em
+  volta do dopante é amostrado a cada 2,2 px e a animação vai até ~24 quadros
+  por segundo; começa depois do texto (requestIdleCallback). Tempo de script
+  em 10 s na página inicial: 4,6–5,1 s → 0,7–0,9 s (≈6× menos CPU e bateria).
+- [desempenho] Imagens: og (prévia em redes sociais) 758 KB → 97 KB (JPEG progressivo);
+  foto do SIEPE 2024 197 KB → 99 KB (WebP); foto do TCC 157 KB → 80 KB (WebP,
+  1280 px); "decoding=async" nas fotos.
+- [desempenho] Navegação mais rápida: a página do link é pré-carregada ao passar o mouse,
+  focar ou tocar (desligado no modo de economia de dados e em 2G); a página
+  GitHub também abre sem recarregar.
+- [infra] Visitas seguintes e leitura sem internet: service worker (sw.js) guarda as
+  páginas e os arquivos do site; páginas e dados vêm sempre da rede quando há
+  conexão. A versão da cópia muda sozinha a cada publicação
+  (tools/montar_site.py). Manifesto (site.webmanifest) para instalar como app.
+- [design] Celular: títulos longos sem espaço (ex.: Dataset_Machine_Learning_Exoplanets_2024
+  em Produção) e o perfil do GitHub quebram a linha em vez de empurrar a
+  página para o lado em telas de 360 px; alvos de toque com 44 px em telas de
+  toque. Conferido em 360, 768 e 1366 px nas 13 páginas, sem erros de script.
+- [design] Espaço reservado para o perfil e os números do GitHub antes de chegarem
+  (menos pulos na página).
+- [design] Impressão: menu, animações e terminal ficam fora do papel.
+- [brumare] /brumare/: as fontes e a cópia local do Plotly/JSZip vão junto, o que
+  acaba com os erros 404 em /brumare/vendor/; BrUMaRe 3.0.6.
+- [conteudo] Este arquivo (log.txt), com link no rodapé de todas as páginas.
+
+2026-12-10 — Publicação do menu comum e da foto
+-----------------------------------------------
+- [design] Menu igual ao do BrUMaRe: cada página com cor e ícone próprios, BrUMaRe nas
+  cores do logo, entrada para o Tutorial.
+- [conteudo] Foto do autor (a mesma do GitHub) no rodapé e em Sobre.
+- [conteudo] Nome "Bruno H. D. Macedo" e nome completo da UNILA nos textos de origem
+  (_fontes), para não se perderem a cada montagem.
+- [infra] Página 404 nova; redirecionamentos de /bruma/ e /castep/ para /brumare/;
+  página /capivatech/; BrUMaRe 3.0.5.
+
+2026-12-05 — Site refeito com gerador próprio
+---------------------------------------------
+- [infra] Páginas montadas por tools/montar_site.py a partir de _fontes/: Início,
+  Sobre, Pesquisa, Laboratório, Software, Trajetória, Produção, GitHub e
+  Contato, em português, inglês e espanhol (assets/js/i18n.js).
+- [design] Início com terminal interativo (terminal.js) e fundo com a densidade
+  eletrônica do MgH₂ com dopantes Fe, Co, Ni e Cu (campo.js, ilustrativo).
+- [design] Navegação sem recarregar a página, com View Transitions; tema claro e
+  escuro; página GitHub com os repositórios em linha do tempo.
+
+2026-11 — Domínio, citações e BrUMaRe
+-------------------------------------
+- [infra] 11/11: robots.txt e sitemap.xml; dados de citações (data/citacoes.json);
+  primeira versão do programa (bruma/) e do instalador para Windows.
+- [dados] 13/11: atualização semanal automática das citações (GitHub Actions) e
+  animação "snake" do perfil.
+- [conteudo] 11/11 e 20/11: foto do autor atualizada.
+- [design] 20/11: nova folha de estilo (assets/site.css), página 404 e o BrUMaRe em
+  /brumare/; CNAME reafirmado em brunohdmacedo.tech.
+- [design] Logos em SVG (claro, escuro e marca) e favicon.
+
+2026-09 — Nova página inicial
+-----------------------------
+- [design] index.html, style.css e script.js novos; 21/09: botão de idioma com
+  bandeiras; versões anteriores guardadas (v1.2, v2, v3 em novembro).
+
+2026-05 a 2026-08 — Páginas avulsas
+-----------------------------------
+- [conteudo] Página de sorteios (sorteios.html), verificação do Google Search Console e
+  servidor Node (package.json, server.js); arquivos de teste em cs/.
+- [infra] 24/08/2026: domínio passa a ser brunohdmacedo.tech (CNAME).
+
+2025 — Portfólio renovado
+-------------------------
+- [design] Agosto: nova página inicial (a anterior guardada como v1.html) e pasta
+  assets/.
+- [design] Outubro: logos do site e da UNILA.
+- [design] Novembro: carrossel de imagens na página inicial, depois retirado (20/11).
+
+2024 — Projetos e publicações
+-----------------------------
+- [conteudo] Páginas de projetos: project-ic.html (outubro) e project-1.html
+  (novembro); novas imagens e tabelas (dezembro).
+- [infra] ads.txt (julho), domínio brunohdmacedo.engineer reconfigurado (agosto) e
+  workflow do GitHub (setembro).
+
+2023 — Primeiro site
+--------------------
+- [infra] 02/09: primeiro commit; 03/09: domínio próprio brunohdmacedo.engineer.
+- [design] Setembro: página inicial, folhas de estilo, imagens, ícone e página de erro
+  personalizada.
+- [conteudo] Outubro: formulário de contato (forms.html, processar.php, confirmacao.html).
+- [conteudo] Novembro: portfólio com contato, projetos e página em inglês (contact.html,
+  portfolio.html, project.html, cl-en.htm), fontes e scripts próprios.
