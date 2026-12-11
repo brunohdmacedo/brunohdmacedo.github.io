@@ -18,7 +18,7 @@
     var cx = cv.getContext('2d'), base = document.createElement('canvas'), bx = base.getContext('2d');
     var patch = document.createElement('canvas'), px = patch.getContext('2d');
     var reduzir = matchMedia('(prefers-reduced-motion: reduce)').matches;
-    var W, H, s, g, n, dpr = 1, gp = 1.25, sitios = [], hidros = [], C, dop = 'Fe', alvo = null, atual = null, troca = 1, t0 = performance.now(), visivel = true, raf = 0, ultimoMov = 0, auto = 0;
+    var W, H, s, g, n, dpr = 1, gp = 2.2, ultQuadro = 0, padrao = null, sitios = [], hidros = [], C, dop = 'Fe', alvo = null, atual = null, troca = 1, t0 = performance.now(), visivel = true, raf = 0, ultimoMov = 0, auto = 0;
 
     function cores() { C = window.CORES(); }
     function hex(h) { h = h.replace('#', ''); var v = parseInt(h, 16); return [v >> 16 & 255, v >> 8 & 255, v & 255]; }
@@ -50,8 +50,6 @@
 
     /* densidade do cristal perfeito: uma célula unitária na grade, repetida */
     function fundo() {
-      var gw = Math.ceil(W / g) + 1, gh = Math.ceil(H / g) + 1;
-      base.width = gw; base.height = gh;
       var tile = new Float32Array(n * n), atomos = [];
       for (var a = -1; a <= 1; a++) for (var b = -1; b <= 1; b++) {
         atomos.push([a, b, 1.0, 0.30], [a + 0.5, b + 0.5, 1.0, 0.30]);
@@ -66,19 +64,19 @@
         }
         tile[i * n + j] = v; if (v > mx) mx = v;
       }
-      var img = bx.createImageData(gw, gh), d = img.data, f = hex(C.fundo), vi = hex(C.violeta), ci = hex(C.ciano);
-      var off = ((ox / g) % n + n) % n, offy = ((oy / g) % n + n) % n;
-      for (var y = 0; y < gh; y++) for (var x = 0; x < gw; x++) {
-        var ii = Math.floor(((x - off) % n + n) % n), jj = Math.floor(((y - offy) % n + n) % n), t = Math.pow(tile[ii * n + jj] / mx, 0.75);
-        var p = (y * gw + x) * 4, a1 = Math.min(1, t * 1.6), a2 = Math.max(0, t - 0.45) / 0.55;
-        var amp = C.claro ? 0.42 : 0.62;
+      // a cor é calculada só numa célula (n×n) e repetida pela placa de vídeo (padrão), não pixel a pixel na tela inteira
+      base.width = n; base.height = n;
+      var img = bx.createImageData(n, n), d = img.data, f = hex(C.fundo), vi = hex(C.violeta), ci = hex(C.ciano), amp = C.claro ? 0.42 : 0.62;
+      for (var jj = 0; jj < n; jj++) for (var ii = 0; ii < n; ii++) {
+        var t = Math.pow(tile[ii * n + jj] / mx, 0.75), p = (jj * n + ii) * 4, a1 = Math.min(1, t * 1.6), a2 = Math.max(0, t - 0.45) / 0.55;
         for (var c = 0; c < 3; c++) d[p + c] = f[c] + ((vi[c] - f[c]) * a1 * (1 - a2) + (ci[c] - f[c]) * a2) * amp;
         d[p + 3] = 255;
       }
       bx.putImageData(img, 0, 0);
+      padrao = cx.createPattern(base, 'repeat');
     }
 
-    /* Δρ em volta do dopante, numa janela de ±R Å (1 amostra a cada 1,25 px, interpolada) */
+    /* Δρ em volta do dopante, numa janela de ±R Å (1 amostra a cada 2,2 px, interpolada: ~3× menos contas por quadro) */
     var R = 5.2;
     function delta(t, intens) {
       var P = DOP[dop], np = Math.ceil(2 * R * s / gp); patch.width = np; patch.height = np;
@@ -99,7 +97,8 @@
       var t = (agora - t0) / 1000;
       cx.imageSmoothingEnabled = true; cx.imageSmoothingQuality = 'high';
       cx.clearRect(0, 0, W, H);
-      cx.drawImage(base, 0, 0, base.width * g, base.height * g);
+      var aPx = n * g, x0 = ((ox % aPx) + aPx) % aPx, y0 = ((oy % aPx) + aPx) % aPx;
+      cx.save(); cx.translate(x0, y0); cx.scale(g, g); cx.fillStyle = padrao; cx.fillRect(-x0 / g - 1, -y0 / g - 1, W / g + 2, H / g + 2); cx.restore();
       if (alvo !== atual) { troca -= 0.08; if (troca <= 0) { atual = alvo; troca = 0; } } else if (troca < 1) troca = Math.min(1, troca + 0.06);
       if (atual) {
         delta(t, troca);
@@ -120,6 +119,8 @@
     }
     function laco(agora) {
       raf = 0; if (!visivel) return;
+      if (agora - ultQuadro < 41 && troca >= 1 && alvo === atual) { raf = requestAnimationFrame(laco); return; }   // até ~24 quadros/s quando nada muda
+      ultQuadro = agora;
       if (!reduzir && agora - ultimoMov > 5000 && agora - auto > 3800 && atual) {   // sem cursor: o dopante passeia entre sítios vizinhos
         auto = agora; var viz = sitios.filter(function (p) { var e = Math.hypot(p.x - atual.x, p.y - atual.y); return e > 1 && e < A_ANG * s * 0.75 && p.x > W * 0.45 && p.x < W - 40 && p.y > 60 && p.y < H * 0.75 && !sobLegenda(p); });
         if (viz.length) alvo = viz[Math.floor(Math.random() * viz.length)];
@@ -127,7 +128,7 @@
       desenhar(agora);
       if (!reduzir || alvo !== atual || troca < 1) raf = requestAnimationFrame(laco);
     }
-    function pedir() { if (!raf && visivel) raf = requestAnimationFrame(laco); }
+    function pedir() { if (!raf && visivel && padrao) raf = requestAnimationFrame(laco); }
     function sobLegenda(p) {
       var lg = main.querySelector('.legenda-campo'); if (!lg) return false;
       var a = lg.getBoundingClientRect(), r = cv.getBoundingClientRect();
@@ -154,7 +155,8 @@
     var aoTema = function () { cores(); fundo(); pedir(); };
     var tr; var aoRes = function () { clearTimeout(tr); tr = setTimeout(medir, 100); };
     addEventListener('tema', aoTema); addEventListener('resize', aoRes);
-    medir(); pedir();
+    var comecar = function () { medir(); pedir(); };
+    if (window.requestIdleCallback) requestIdleCallback(comecar, {timeout: 700}); else setTimeout(comecar, 60);   // depois do texto da página
     return function () {
       if (fimTerm) fimTerm();
       cancelAnimationFrame(raf); raf = 0; visivel = false; io.disconnect();
