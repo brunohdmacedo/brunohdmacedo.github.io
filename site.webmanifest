@@ -1,0 +1,12 @@
+{
+  "name": "Bruno H. D. Macedo",
+  "short_name": "bruno.macedo",
+  "description": "Física de materiais com DFT e aprendizado de máquina; BrUMaRe.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0A0E1F",
+  "theme_color": "#0A0E1F",
+  "lang": "pt-BR",
+  "icons": [{"src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any"}]
+}
