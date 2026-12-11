@@ -10,7 +10,7 @@ D="$SITE/brumare"
 mkdir -p "$D/assets" "$D/img"
 cp "$RAIZ"/{index.html,tutorial.html,brumare-tutorial.pdf,brumare-tutorial.tex,brumare.bib,CITATION.cff,LICENCA.md,CONTRIBUTING.md} "$D/"
 cp "$RAIZ"/tutorial.*.html "$RAIZ"/brumare-tutorial.*.pdf "$D/" 2>/dev/null || true      # tutorial em outros idiomas
-mkdir -p "$D/vendor" && cp "$RAIZ/vendor/brumare-jxl.js" "$RAIZ/vendor/brumare-moyo.js" "$D/vendor/"   # codificador JPEG XL (exportação .jxl)
+mkdir -p "$D/vendor/fonts" && cp "$RAIZ/vendor/brumare-jxl.js" "$RAIZ/vendor/brumare-moyo.js" "$RAIZ/vendor/plotly.min.js" "$RAIZ/vendor/jszip.min.js" "$RAIZ/vendor/reserva.js" "$D/vendor/" && cp "$RAIZ"/vendor/fonts/*.woff2 "$D/vendor/fonts/"   # fontes locais e cópia de reserva do Plotly/JSZip quando o CDN falhar   # codificador JPEG XL (exportação .jxl)
 cp "$RAIZ"/img/*.jxl "$D/img/" 2>/dev/null || true
 cp "$RAIZ/LICENSE" "$D/LICENSE.txt"
 cp "$RAIZ"/img/* "$D/img/"

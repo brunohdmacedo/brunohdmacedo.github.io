@@ -18,16 +18,16 @@ import sys
 RAIZ = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 WEB = os.path.join(RAIZ, "brumare_app", "web")
 FONTES = """<style>
-@font-face{font-family:'Space Grotesk';src:url('vendor/fonts/SpaceGrotesk.ttf') format('truetype');font-weight:300 700;font-display:swap}
-@font-face{font-family:'JetBrains Mono';src:url('vendor/fonts/JetBrainsMono.ttf') format('truetype');font-weight:100 800;font-display:swap}
+@font-face{font-family:'Space Grotesk';src:url('vendor/fonts/SpaceGrotesk.woff2') format('woff2');font-weight:300 700;font-display:swap}
+@font-face{font-family:'JetBrains Mono';src:url('vendor/fonts/JetBrainsMono.woff2') format('woff2');font-weight:100 800;font-display:swap}
 </style>"""
 
 
 def offline(html):
     """Troca CDNs por arquivos locais; o resto do site fica igual."""
     n0 = len(html)
-    html = re.sub(r'<script src="https://cdnjs\.cloudflare\.com/ajax/libs/plotly\.js/[^"]+"></script>', '<script src="vendor/plotly.min.js"></script>', html)
-    html = re.sub(r'<script src="https://cdnjs\.cloudflare\.com/ajax/libs/jszip/[^"]+"></script>', '<script src="vendor/jszip.min.js"></script>', html)
+    html = re.sub(r'<script (defer )?src="https://cdnjs\.cloudflare\.com/ajax/libs/plotly\.js/[^"]+"></script>', r'<script \1src="vendor/plotly.min.js"></script>', html)
+    html = re.sub(r'<script (defer )?src="https://cdnjs\.cloudflare\.com/ajax/libs/jszip/[^"]+"></script>', r'<script \1src="vendor/jszip.min.js"></script>', html)
     html = re.sub(r'<script async src="https://cdnjs\.cloudflare\.com/ajax/libs/mathjax/[^"]+"></script>', '<script async src="vendor/mathjax/tex-chtml.js"></script>', html)
     html = re.sub(r"<script>if\(!window\.Plotly\).*?</script>\n?", "", html, flags=re.S)       # reserva de CDN: desnecessária offline
     html = re.sub(r'<link rel="preconnect" href="https://fonts\.(googleapis|gstatic)\.com"[^>]*>\n?', "", html)
