@@ -1,5 +1,11 @@
 # Histórico de versões
 
+## 3.0.6 — dezembro de 2026
+- A página aparece antes das bibliotecas de gráficos (3,5 MB): Plotly e JSZip carregam com "defer" e, se o CDN falhar, vendor/reserva.js usa o segundo CDN ou as cópias de vendor/ (também abrindo o index.html direto do disco). Com o CDN fora do ar, no teste de celular do Lighthouse, a primeira pintura caiu de 17,0 s para 6,6 s.
+- Fontes JetBrains Mono e Space Grotesk em WOFF2 só com os caracteres usados: 187 KB → 59 KB e 137 KB → 40 KB.
+- Acessibilidade: contraste do tema claro dentro do WCAG AA (ciano, âmbar, botão ⚙ Controles, rodapé); links no meio do texto sublinhados; a área de arrastar arquivos tem o nome acessível igual ao texto que aparece.
+- Site: a cópia do BrUMaRe leva as fontes e a reserva local do Plotly/JSZip (fim dos erros 404 em /brumare/vendor/).
+
 ## 3.0.5 — dezembro de 2026
 - Foto do autor igual à do GitHub na aba Sobre (página, programa local e executável) e no painel 👤, com nome e vínculo; sem internet, ficam as iniciais.
 
