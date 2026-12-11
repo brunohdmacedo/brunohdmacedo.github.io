@@ -1,5 +1,16 @@
 #!/usr/bin/env python3
-"""Atualiza métricas bibliométricas via OpenAlex e, opcionalmente, Google Scholar/SerpApi."""
+"""Atualiza a página Produção: publicações, citações e software.
+
+Fontes (cada uma é opcional; se uma falhar, ficam os dados da última execução):
+  - ORCID (API pública): lista de trabalhos, tipo, ano, revista/evento, DOI;
+  - OpenAlex: citações por trabalho;
+  - Google Acadêmico via SerpApi (SERPAPI_KEY e SERPAPI_AUTHOR_ID): totais do perfil
+    (citações, índice h, i10) e citações por trabalho;
+  - GitHub: versão, data e downloads da última versão do BrUMaRe.
+
+Grava data/citacoes.json. Rodado todo dia por .github/workflows/citacoes.yml.
+Trabalhos que não devem aparecer no site: um título ou DOI por linha em data/producao-ignorar.txt.
+"""
 
 from __future__ import annotations
 
@@ -22,6 +33,9 @@ ORCID = os.getenv("ORCID", "0000-0002-8152-0950")
 SERPAPI_KEY = os.getenv("SERPAPI_KEY", "").strip()
 SERPAPI_AUTHOR_ID = os.getenv("SERPAPI_AUTHOR_ID", "").strip()
 OPENALEX_MAILTO = os.getenv("OPENALEX_MAILTO", "").strip()
+GITHUB_TOKEN = os.getenv("GITHUB_TOKEN", "").strip()
+SOFTWARE_REPOS = {"brumare": "brunohdmacedo/brumare"}
+IGNORE_FILE = ROOT / "data" / "producao-ignorar.txt"
 
 SESSION = requests.Session()
 SESSION.headers.update({
@@ -61,7 +75,7 @@ def load_previous() -> dict[str, Any]:
         except (json.JSONDecodeError, OSError):
             pass
     return {
-        "schema_version": 1,
+        "schema_version": 2,
         "orcid": ORCID,
         "updated_at": None,
         "sources": {},
@@ -146,12 +160,165 @@ def fetch_scholar() -> tuple[list[dict[str, Any]], dict[str, Any]]:
         publications.append({
             "title": article.get("title") or "",
             "year": article.get("year"),
+            "venue": article.get("publication") or "",
+            "authors": article.get("authors") or "",
+            "url": article.get("link"),
             "cited_by_count": int(cited.get("value") or 0),
             "scholar_url": cited.get("link"),
         })
     if not publications:
         raise RuntimeError("SerpApi não retornou artigos para o perfil informado.")
-    return publications, {"status": "ok", "works_found": len(publications)}
+    perfil: dict[str, Any] = {}
+    for linha in (payload.get("cited_by") or {}).get("table") or []:
+        for chave, valor in linha.items():          # {"citations": {"all": 12, "since_2021": 10}}, {"h_index": {...}}, ...
+            if isinstance(valor, dict) and "all" in valor:
+                perfil[chave] = int(valor.get("all") or 0)
+    return publications, {"status": "ok", "works_found": len(publications), "profile": perfil}
+
+
+ORCID_TIPOS = {
+    "journal-article": "art", "magazine-article": "art", "newspaper-article": "art", "review": "art", "preprint": "art",
+    "book": "art", "book-chapter": "art",
+    "conference-paper": "cong", "conference-abstract": "cong", "conference-poster": "cong", "conference-presentation": "cong",
+    "lecture-speech": "cong",
+    "dissertation-thesis": "tcc", "supervised-student-publication": "tcc",
+    "data-set": "dados", "software": "soft",
+}
+
+
+def tipo_por_texto(venue: str, title: str) -> str:
+    """Tipo do trabalho quando a fonte não informa (Google Acadêmico)."""
+    t = normalize_title(venue + " " + title)
+    if re.search(r"\b(dataset|mendeley data|zenodo|data set)\b", t):
+        return "dados"
+    if re.search(r"\b(trabalho de conclusao|tcc|monografia|dissertacao|tese|thesis)\b", t):
+        return "tcc"
+    if re.search(r"\b(anais|semana|siepe|eicti|encontro|congresso|conference|proceedings|simposio|symposium|escola|workshop|jornada|seminario)\b", t):
+        return "cong"
+    if re.search(r"\b(software|github)\b", t):
+        return "soft"
+    return "art"
+
+
+def fetch_orcid() -> tuple[list[dict[str, Any]], dict[str, Any]]:
+    """Trabalhos do registro público do ORCID (o que o autor cadastrou lá)."""
+    response = SESSION.get(f"https://pub.orcid.org/v3.0/{ORCID}/works",
+                           headers={"Accept": "application/json"}, timeout=45)
+    response.raise_for_status()
+    payload = response.json()
+    works = []
+    for group in payload.get("group") or []:
+        summaries = group.get("work-summary") or []
+        if not summaries:
+            continue
+        w = summaries[0]                                  # a versão preferida pelo autor vem primeiro
+        title = (((w.get("title") or {}).get("title") or {}).get("value") or "").strip()
+        if not title:
+            continue
+        doi = ""
+        for ext in ((w.get("external-ids") or {}).get("external-id") or []):
+            if (ext.get("external-id-type") or "").lower() == "doi":
+                doi = normalize_doi(ext.get("external-id-value"))
+                break
+        year = (((w.get("publication-date") or {}).get("year") or {}) or {}).get("value")
+        works.append({
+            "title": title,
+            "year": int(year) if year and str(year).isdigit() else None,
+            "type": ORCID_TIPOS.get(w.get("type") or "", "art"),
+            "venue": ((w.get("journal-title") or {}) or {}).get("value") or "",
+            "doi": doi or None,
+            "url": ("https://doi.org/" + doi) if doi else ((w.get("url") or {}) or {}).get("value"),
+        })
+    return works, {"status": "ok", "works_found": len(works)}
+
+
+def fetch_software() -> dict[str, Any]:
+    """Última versão publicada e downloads de cada software (API do GitHub)."""
+    headers = {"Accept": "application/vnd.github+json"}
+    if GITHUB_TOKEN:
+        headers["Authorization"] = "Bearer " + GITHUB_TOKEN
+    out: dict[str, Any] = {}
+    for nome, repo in SOFTWARE_REPOS.items():
+        info = get_json_h(f"https://api.github.com/repos/{repo}", headers)
+        releases = get_json_h(f"https://api.github.com/repos/{repo}/releases?per_page=100", headers)
+        ultima = next((x for x in releases if not x.get("draft") and not x.get("prerelease")), None) if isinstance(releases, list) else None
+        downloads = sum(a.get("download_count") or 0 for x in (releases if isinstance(releases, list) else [])
+                        for a in x.get("assets") or [])
+        out[nome] = {
+            "repo": repo,
+            "version": (ultima or {}).get("tag_name", "").lstrip("v") or None,
+            "released_at": (ultima or {}).get("published_at"),
+            "downloads": downloads,
+            "stars": info.get("stargazers_count"),
+            "url": info.get("html_url"),
+        }
+    return out
+
+
+def get_json_h(url: str, headers: dict[str, str]) -> Any:
+    response = SESSION.get(url, headers=headers, timeout=45)
+    response.raise_for_status()
+    return response.json()
+
+
+def parecido(a: str, b: str) -> bool:
+    """Mesmo trabalho com pequenas diferenças de título (acentos, pontuação, subtítulo)."""
+    a, b = normalize_title(a), normalize_title(b)
+    if not a or not b:
+        return False
+    if a == b or a.startswith(b[:60]) or b.startswith(a[:60]):
+        return True
+    ta, tb = set(a.split()), set(b.split())
+    return len(ta & tb) / max(1, len(ta | tb)) >= 0.8
+
+
+def ignorados() -> list[str]:
+    if not IGNORE_FILE.exists():
+        return []
+    return [l.strip() for l in IGNORE_FILE.read_text(encoding="utf-8").splitlines()
+            if l.strip() and not l.lstrip().startswith("#")]
+
+
+def juntar(orcid: list[dict[str, Any]], openalex: list[dict[str, Any]],
+           scholar: list[dict[str, Any]]) -> list[dict[str, Any]]:
+    """Uma lista só, sem repetir trabalhos que aparecem em mais de uma fonte."""
+    works: list[dict[str, Any]] = []
+
+    def achar(item: dict[str, Any]) -> dict[str, Any] | None:
+        doi = normalize_doi(item.get("doi"))
+        for w in works:
+            if doi and w.get("doi") and normalize_doi(w["doi"]) == doi:
+                return w
+            if parecido(w["title"], item.get("title") or ""):
+                return w
+        return None
+
+    for fonte, lista in (("orcid", orcid), ("openalex", openalex), ("google_scholar", scholar)):
+        for item in lista:
+            w = achar(item)
+            if w is None:
+                w = {"title": item.get("title"), "year": item.get("year"), "type": item.get("type"),
+                     "venue": item.get("venue") or "", "authors": item.get("authors") or "",
+                     "doi": item.get("doi"), "url": item.get("url"), "sources": [], "citations": {}}
+                works.append(w)
+            for k in ("year", "venue", "authors", "doi", "url"):
+                if not w.get(k) and item.get(k):
+                    w[k] = item[k]
+            if fonte != "orcid":
+                w["citations"][fonte] = int(item.get("cited_by_count") or 0)
+            if fonte not in w["sources"]:
+                w["sources"].append(fonte)
+    for w in works:
+        try:
+            w["year"] = int(str(w.get("year"))[:4]) if w.get("year") else None
+        except ValueError:
+            w["year"] = None
+        if w.get("type") not in ORCID_TIPOS.values():
+            w["type"] = tipo_por_texto(w.get("venue") or "", w.get("title") or "")
+    pular = ignorados()
+    works = [w for w in works if not any(parecido(w["title"], x) or normalize_doi(x) == normalize_doi(w.get("doi")) for x in pular)]
+    works.sort(key=lambda w: (-(w.get("year") or 0), normalize_title(w["title"])))
+    return works
 
 
 def match_scholar(openalex_items: list[dict[str, Any]],
@@ -196,9 +363,12 @@ def main() -> int:
 
     # Scholar: opcional; se indisponível, mantém os valores anteriores.
     scholar_map: dict[str, int] = {}
+    scholar_items: list[dict[str, Any]] = []
+    scholar_profile: dict[str, Any] = (sources.get("google_scholar") or {}).get("profile") or {}
     try:
         if SERPAPI_KEY and SERPAPI_AUTHOR_ID:
             scholar_items, scholar_status = fetch_scholar()
+            scholar_profile = scholar_status.get("profile") or scholar_profile
             scholar_map = match_scholar(publications, scholar_items)
             sources["google_scholar"] = {
                 **scholar_status,
@@ -206,6 +376,7 @@ def main() -> int:
                 "matched_publications": len(scholar_map),
                 "total_citations_matched": sum(scholar_map.values()),
                 "h_index_matched": h_index(list(scholar_map.values())),
+                "profile": scholar_profile,
             }
         elif SERPAPI_KEY or SERPAPI_AUTHOR_ID:
             raise RuntimeError("Configure SERPAPI_KEY e SERPAPI_AUTHOR_ID juntos.")
@@ -215,6 +386,35 @@ def main() -> int:
         warnings.append(f"Google Acadêmico/SerpApi: {exc}")
         sources.setdefault("google_scholar", {"status": "stale"})
         sources["google_scholar"]["status"] = "stale"
+
+    # ORCID: lista de trabalhos cadastrada pelo autor.
+    orcid_items = []
+    try:
+        orcid_items, orcid_status = fetch_orcid()
+        sources["orcid"] = {**orcid_status, "updated_at": now_iso()}
+    except Exception as exc:
+        warnings.append(f"ORCID: {exc}")
+        sources.setdefault("orcid", {})["status"] = "stale"
+
+    # Software (GitHub): versão e downloads; mantém o anterior se falhar.
+    software = previous.get("software", {})
+    try:
+        software = fetch_software()
+        sources["github"] = {"status": "ok", "updated_at": now_iso()}
+    except Exception as exc:
+        warnings.append(f"GitHub: {exc}")
+        sources.setdefault("github", {})["status"] = "stale"
+
+    # Lista única de trabalhos; se nenhuma fonte respondeu, fica a anterior.
+    if orcid_items or scholar_items or publications:
+        works = juntar(orcid_items, publications, scholar_items)
+        if not orcid_items and not scholar_items:      # fonte faltou nesta execução: guarda o que já se sabia
+            antigos = previous.get("works", [])
+            for a in antigos:
+                if not any(parecido(a["title"], w["title"]) for w in works):
+                    works.append(a)
+    else:
+        works = previous.get("works", [])
 
     # Preserva contagens Scholar anteriores por DOI/título se a fonte falhar.
     old_by_key = {}
@@ -251,11 +451,16 @@ def main() -> int:
             },
             "google_scholar": {
                 "matched_publications": len(scholar_values),
-                "total_citations": sum(scholar_values) if scholar_values else None,
-                "h_index": h_index(scholar_values) if scholar_values else None,
+                # totais do perfil do Google Acadêmico (todos os trabalhos), quando a SerpApi responde
+                "total_citations": scholar_profile.get("citations", sum(scholar_values) if scholar_values else None),
+                "h_index": scholar_profile.get("h_index", h_index(scholar_values) if scholar_values else None),
+                "i10_index": scholar_profile.get("i10_index"),
             },
+            "works": len(works),
         },
         "publications": publications,
+        "works": works,
+        "software": software,
         "warnings": warnings,
     }
 

@@ -1,0 +1,4 @@
+# Trabalhos que não devem aparecer na página Produção, mesmo que o ORCID, o OpenAlex ou o Google Acadêmico
+# os listem (duplicados com outro título, resumos repetidos etc.). Um título ou DOI por linha.
+# Linhas começando com # são ignoradas. Exemplo:
+# 10.1234/exemplo.5678

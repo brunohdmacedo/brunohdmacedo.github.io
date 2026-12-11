@@ -4,8 +4,18 @@ Este zip parte do que está no ar hoje no GitHub (seus textos com "Bruno H. D. M
 da UNILA, a frase de citação do rodapé, os workflows e citações atuais) e acrescenta:
   - menu novo, igual ao do BrUMaRe: cada página com cor e ícone, BrUMaRe com as cores do logo e Tutorial;
   - sua foto do GitHub no rodapé e em Sobre (e no BrUMaRe: aba Sobre e painel 👤);
-  - BrUMaRe 3.0.5 em /brumare/, com redirecionamentos de /bruma/ e /castep/;
-  - página 404 nova, página /capivatech/ e atualização semanal de data/github.json.
+  - BrUMaRe 3.0.6 em /brumare/, com redirecionamentos de /bruma/ e /castep/;
+  - página 404 nova, página /capivatech/ e atualização semanal de data/github.json;
+  - auditoria de 10/12/2026 (fontes próprias, scripts com defer, animação 6× mais leve, imagens menores,
+    acessibilidade 100, celular sem rolagem lateral, pré-carregamento de páginas, sw.js e site.webmanifest);
+  - página Histórico do site (log.html), com link no rodapé, feita a partir do seu log (_fontes/log.txt):
+    folhas de projeto, filtros por tipo e ano, busca. Ela se atualiza de dois jeitos:
+      · à mão: escreva a mudança no topo de _fontes/log.txt, no mesmo formato, e rode tools/montar_site.py;
+      · sozinha: a cada publicação, o GitHub Actions lê os commits feitos depois da última mudança no
+        _fontes/log.txt e cria as folhas "registro automático" (data/log-auto.json), com o que mudou e
+        em que parte do site; as atualizações diárias de dados ficam agrupadas por mês.
+  - Produção que se atualiza sozinha todo dia (publicações do ORCID/OpenAlex/Google Acadêmico, citações,
+    versão e downloads do BrUMaRe) e republica o site ao terminar.
 
 1. No clone do repositório (branch main), remova o que sobrou de envios antigos e não pertence ao site:
      git rm -r --quiet tools bader.p assets/brumare-* \
@@ -16,7 +26,16 @@ da UNILA, a frase de citação do rodapé, os workflows e citações atuais) e a
    (tools/ e windows.yml são do repositório do BrUMaRe; os outros workflows são modelos do GitHub que falham a cada push.
     snake.yml, static.yml e citacoes.yml continuam.)
 2. Copie TODO o conteúdo deste zip para a raiz do repositório, inclusive .github/ e _fontes/.
-3. git add -A && git commit -m "Menu comum com o BrUMaRe, foto, BrUMaRe 3.0.5" && git push
+3. git add -A && git commit -m "Histórico do site em página; Produção automática" && git push
 4. Em Settings → Pages a fonte continua "GitHub Actions".
 
 Para mudar textos depois: edite _fontes/ e rode  python tools/montar_site.py --checar
+
+Produção automática (uma vez só):
+  a) Em Settings → Secrets and variables → Actions, confira SERPAPI_KEY e SERPAPI_AUTHOR_ID (já usados);
+     sem eles a página usa só ORCID e OpenAlex.
+  b) Cadastre os trabalhos no ORCID (orcid.org/0000-0002-8152-0950): é de lá que vêm os trabalhos novos com tipo certo.
+  c) Rode a primeira vez em Actions → "Atualizar citações" → Run workflow; depois roda sozinho todo dia às 06:17.
+  d) Se aparecer um trabalho repetido com outro título, ponha o título ou DOI em data/producao-ignorar.txt.
+  e) Se o log.txt antigo estiver na raiz do repositório, apague-o (git rm log.txt): o histórico agora é log.html,
+     e a fonte dele é _fontes/log.txt.
