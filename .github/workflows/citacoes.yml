@@ -4,7 +4,7 @@ name: Atualizar citações
 on:
   workflow_dispatch:
   schedule:
-    - cron: "0 9 * * 1"
+    - cron: "17 9 * * *"   # todo dia, 06:17 em Brasília
 
 permissions:
   contents: write
@@ -31,6 +31,7 @@ jobs:
         env:
           SERPAPI_KEY: ${{ secrets.SERPAPI_KEY }}
           SERPAPI_AUTHOR_ID: ${{ secrets.SERPAPI_AUTHOR_ID }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scripts/atualizar_citacoes.py
 
       - name: Salvar atualização no GitHub
@@ -41,7 +42,7 @@ jobs:
           git add data/citacoes.json
 
           if ! git diff --cached --quiet; then
-            git commit -m "Atualiza citações automaticamente"
+            git commit -m "Atualiza produção: publicações, citações e software"
             git push
           else
             echo "Nenhuma alteração nas citações."
