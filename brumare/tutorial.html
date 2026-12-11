@@ -22,15 +22,15 @@
 @font-face{font-family:'IBM Plex Sans';src:url(vendor/fonts/IBMPlexSans-400i.woff2) format('woff2');font-weight:400;font-style:italic;font-display:swap}
 @font-face{font-family:'IBM Plex Sans';src:url(vendor/fonts/IBMPlexSans-500.woff2) format('woff2');font-weight:500;font-display:swap}
 @font-face{font-family:'IBM Plex Sans';src:url(vendor/fonts/IBMPlexSans-600.woff2) format('woff2');font-weight:600 700;font-display:swap}
-@font-face{font-family:'JetBrains Mono';src:url(vendor/fonts/JetBrainsMono.ttf) format('truetype');font-weight:100 800;font-display:swap}.cur{font-style:normal;color:var(--am);animation:piscaCur 1.05s steps(1) infinite}@keyframes piscaCur{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.cur,.logo-m .orb{animation:none}}
+@font-face{font-family:'JetBrains Mono';src:url(vendor/fonts/JetBrainsMono.woff2) format('woff2');font-weight:100 800;font-display:swap}.cur{font-style:normal;color:var(--am);animation:piscaCur 1.05s steps(1) infinite}@keyframes piscaCur{50%{opacity:0}}@media (prefers-reduced-motion:reduce){.cur,.logo-m .orb{animation:none}}
 </style>
 <style>
 /* Tokens do brunohdmacedo.tech (tema escuro padrão + tema claro) */
 :root{--bg:#0A0E1F;--bg2:#0E1430;--card:#131A33;--line:#263055;--tx:#E6E9F5;--mut:#9AA1C2;--cy:#5CE1E6;--am:#F2C14E;--vi:#9A8CF0;
   --hd:rgba(10,14,31,.78);--onp:#17120a;--up:#5B95FF;--down:#FF7A6B;--field:#0E1430;color-scheme:dark;
   box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
-:root[data-theme="light"]{color-scheme:light;--bg:#F4F6FB;--bg2:#E9EDF7;--card:#FFFFFF;--line:#D5DBEC;--tx:#111733;--mut:#4E5778;--cy:#0F8C99;--am:#A8730B;--vi:#5B4BD1;--hd:rgba(244,246,251,.82);--onp:#fff;--up:#2A5BD7;--down:#C9402F;--field:#F8F9FD}
-@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){color-scheme:light;--bg:#F4F6FB;--bg2:#E9EDF7;--card:#FFFFFF;--line:#D5DBEC;--tx:#111733;--mut:#4E5778;--cy:#0F8C99;--am:#A8730B;--vi:#5B4BD1;--hd:rgba(244,246,251,.82);--onp:#fff;--up:#2A5BD7;--down:#C9402F;--field:#F8F9FD}}
+:root[data-theme="light"]{color-scheme:light;--bg:#F4F6FB;--bg2:#E9EDF7;--card:#FFFFFF;--line:#D5DBEC;--tx:#111733;--mut:#4E5778;--cy:#0A7380;--am:#8A5E08;--vi:#5B4BD1;--hd:rgba(244,246,251,.82);--onp:#fff;--up:#2A5BD7;--down:#C9402F;--field:#F8F9FD}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){color-scheme:light;--bg:#F4F6FB;--bg2:#E9EDF7;--card:#FFFFFF;--line:#D5DBEC;--tx:#111733;--mut:#4E5778;--cy:#0A7380;--am:#8A5E08;--vi:#5B4BD1;--hd:rgba(244,246,251,.82);--onp:#fff;--up:#2A5BD7;--down:#C9402F;--field:#F8F9FD}}
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
 [hidden]{display:none!important}
 html{scroll-behavior:smooth;scroll-padding-top:84px}
@@ -663,7 +663,7 @@ python3 brumare.py mgh2_Fe --vesta --subtract mgh2_puro.den_fmt --diff-sign puro
 <h2 id="citar">20. Como citar</h2>
 <p>Se o BrUMaRe ajudou no seu trabalho, cite o software e, quando fizer sentido, o TCC e a dissertação do autor. Cite também o CASTEP <a href="#r-clark">[1]</a> e o VESTA <a href="#r-vesta">[15]</a>, se usá-lo. Downloads: <a href="brumare.bib" download>brumare.bib</a> · <a href="CITATION.cff" download>CITATION.cff</a> · <a href="brumare-tutorial.pdf" download>tutorial em PDF</a> · <a href="brumare-tutorial.tex" download>fonte LaTeX</a>.</p>
 <h3>ABNT (NBR 6023)</h3>
-<div class="cite">MACEDO, B. H. D. <b>BrUMaRe</b>: Brillouin-zone Utilities for Materials Research — análise de estrutura de bandas, DOS, PDOS, densidade de carga, defeitos e termodinâmica a partir de cálculos CASTEP, VASP e SIESTA. Versão 3.0.5. Foz do Iguaçu, 2026. Software. Disponível em: https://brunohdmacedo.tech/brumare/. Acesso em: [dia mês ano].</div>
+<div class="cite">MACEDO, B. H. D. <b>BrUMaRe</b>: Brillouin-zone Utilities for Materials Research — análise de estrutura de bandas, DOS, PDOS, densidade de carga, defeitos e termodinâmica a partir de cálculos CASTEP, VASP e SIESTA. Versão 3.0.6. Foz do Iguaçu, 2026. Software. Disponível em: https://brunohdmacedo.tech/brumare/. Acesso em: [dia mês ano].</div>
 <div class="cite">MACEDO, B. H. D. <b>Influência de defeitos substitucionais nas propriedades estruturais, eletrônicas, termodinâmicas e de armazenamento do hidreto MgH₂</b>: uma abordagem <i>ab initio</i>. 2025. Trabalho de Conclusão de Curso (Bacharelado em Engenharia Física) – Universidade Federal da Integração Latino-Americana, Foz do Iguaçu, 2025. Disponível em: https://dspace.unila.edu.br/items/8db3836e-925d-422f-9cd2-6ff3f9f02080.</div>
 <div class="cite">MACEDO, B. H. D.; ZALEWSKI, W. <b>Dataset_Machine_Learning_Exoplanets_2024</b>. Mendeley Data, v. 3, 2024. DOI: 10.17632/wctcv34962.3.</div>
 <div class="cite">MACEDO, B. H. D.; ZALEWSKI, W. Processamento automático de curvas de luz para a identificação de exoplanetas por meio de algoritmos de aprendizado de máquina. <b>Revista Brasileira de Iniciação Científica</b>, v. 11, e024021, 2024.</div>
@@ -673,7 +673,7 @@ python3 brumare.py mgh2_Fe --vesta --subtract mgh2_puro.den_fmt --diff-sign puro
   author       = {Macedo, Bruno Henrique Dourado},
   title        = {{BrUMaRe}: {Brillouin-zone Utilities for Materials Research} --- análise de estrutura de bandas, {DOS}, {PDOS}, densidade de carga, defeitos e termodinâmica a partir de cálculos {CASTEP}, {VASP} e {SIESTA}},
   year         = {2026},
-  version      = {3.0.5},
+  version      = {3.0.6},
   howpublished = {\url{https://brunohdmacedo.tech/brumare/}},
   note         = {Código-fonte: \url{https://github.com/brunohdmacedo/brumare}}
 }</pre></div>

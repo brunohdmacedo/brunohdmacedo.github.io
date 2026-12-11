@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 ##############################################################################
-#  BrUMaRe 3.0.5  -  Brillouin-zone Utilities for Materials Research          #
+#  BrUMaRe 3.0.6  -  Brillouin-zone Utilities for Materials Research          #
 #  Bandas, DOS, PDOS, densidade de carga, defeitos e termodinamica a partir  #
 #  de calculos CASTEP, VASP e SIESTA.                                        #
 #                                                                            #
@@ -36,9 +36,19 @@ from matplotlib.lines import Line2D
 # --------------------------------------------------------------------------- #
 NOME = "BrUMaRe"
 SUBTITULO = "Brillouin-zone Utilities for Materials Research"
-VERSAO = "3.0.5"
+VERSAO = "3.0.6"
 # <historico> gerado por tools/log_build.py a partir do CHANGELOG.md: não edite à mão
 HISTORICO = [
+ {
+  "versao": "3.0.6",
+  "data": "dezembro de 2026",
+  "itens": [
+   "A página aparece antes das bibliotecas de gráficos (3,5 MB): Plotly e JSZip carregam com \"defer\" e, se o CDN falhar, vendor/reserva.js usa o segundo CDN ou as cópias de…",
+   "Fontes JetBrains Mono e Space Grotesk em WOFF2 só com os caracteres usados: 187 KB → 59 KB e 137 KB → 40 KB",
+   "Acessibilidade: contraste do tema claro dentro do WCAG AA (ciano, âmbar, botão ⚙ Controles, rodapé)",
+   "Site: a cópia do BrUMaRe leva as fontes e a reserva local do Plotly/JSZip (fim dos erros 404 em /brumare/vendor/)"
+  ]
+ },
  {
   "versao": "3.0.5",
   "data": "dezembro de 2026",
