@@ -120,30 +120,77 @@
     if (main.querySelector('#pubs')) citacoes(main);
   }
 
-  /* ---------- citações: data/citacoes.json (atualizado toda semana pelo GitHub Actions) ---------- */
+  /* ---------- produção: data/citacoes.json (atualizado todo dia pelo GitHub Actions) ----------
+     Junta à lista da página o que o ORCID, o OpenAlex e o Google Acadêmico sabem: citações de cada trabalho,
+     trabalhos novos (marcados "novo") e a versão/downloads do BrUMaRe. A lista escrita à mão continua valendo. */
   function norm(s) { return (s || '').normalize('NFKD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/[^a-z0-9]+/g, ' ').trim(); }
+  function parecido(a, b) {
+    a = norm(a); b = norm(b); if (!a || !b) return false;
+    if (a === b || a.indexOf(b.slice(0, 60)) === 0 || b.indexOf(a.slice(0, 60)) === 0) return true;
+    var A = a.split(' '), B = b.split(' '), u = {}, n = 0;
+    A.concat(B).forEach(function (w) { u[w] = 1; });
+    A.forEach(function (w) { if (B.indexOf(w) >= 0) n++; });
+    return n / Object.keys(u).length >= 0.8;
+  }
+  var NOME_TIPO = {art: 'Artigo', cong: 'Congresso', tcc: 'TCC', dados: 'Dados', soft: 'Software'};
+  function esc(t) { return String(t == null ? '' : t).replace(/[&<>"]/g, function (c) { return {'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]; }); }
   function citacoes(main) {
     fetch('data/citacoes.json', {cache: 'no-cache'}).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
-      if (!d) return;
-      var m = d.metrics || {}, gs = m.google_scholar || {}, oa = m.openalex || {}, box = main.querySelector('#metricas');
-      if (box) {
-        box.innerHTML = '<div><b>' + (gs.total_citations != null ? gs.total_citations : '—') + '</b><span>' + I18N.t('citações (Google Acadêmico)') + '</span></div>' +
-          '<div><b>' + (gs.h_index != null ? gs.h_index : '—') + '</b><span>' + I18N.t('índice h') + '</span></div>' +
-          '<div><b>' + (oa.total_citations != null ? oa.total_citations : '—') + '</b><span>' + I18N.t('citações (OpenAlex)') + '</span></div>';
-        var nota = main.querySelector('#metricas-nota');
-        if (nota && d.updated_at) nota.textContent = I18N.t('Atualizado em') + ' ' + new Date(d.updated_at).toLocaleDateString(I18N.idioma === 'pt' ? 'pt-BR' : I18N.idioma);
-      }
-      var pubs = d.publications || [];
-      main.querySelectorAll('.pub[data-titulo]').forEach(function (el) {
-        var t = norm(el.dataset.titulo), doi = (el.dataset.doi || '').toLowerCase();
-        var p = pubs.find(function (x) { return (doi && x.doi && x.doi.toLowerCase() === doi) || norm(x.title).indexOf(t.slice(0, 60)) === 0 || t.indexOf(norm(x.title).slice(0, 60)) === 0; });
-        if (!p) return;
-        var c = Math.max((p.citations || {}).google_scholar || 0, (p.citations || {}).openalex || 0, p.cited_by_count || 0);
-        if (c > 0 && !el.querySelector('.citado')) {
-          var s = document.createElement('span'); s.className = 'citado'; s.textContent = I18N.t('citado') + ' ' + c + '×';
-          el.querySelector('h3').appendChild(s);
-        }
+      if (!d || !main.isConnected) return;
+      var lista = main.querySelector('#pubs'); if (!lista) return;
+      var m = d.metrics || {}, gs = m.google_scholar || {}, oa = m.openalex || {}, sw = (d.software || {}).brumare || {};
+      var works = (d.works && d.works.length ? d.works : (d.publications || []).map(function (p) {
+        return {title: p.title, year: p.year, doi: p.doi, url: p.url, citations: p.citations || {openalex: p.cited_by_count}};
+      }));
+      // 1) citações de cada trabalho já listado
+      var usados = [];
+      lista.querySelectorAll('.pub[data-titulo]').forEach(function (el) {
+        var doi = (el.dataset.doi || '').toLowerCase();
+        var w = works.find(function (x) { return (doi && x.doi && x.doi.toLowerCase() === doi) || parecido(x.title, el.dataset.titulo); });
+        if (!w) return;
+        usados.push(w);
+        var c = Math.max(0, (w.citations || {}).google_scholar || 0, (w.citations || {}).openalex || 0);
+        var h3 = el.querySelector('h3'), s = h3.querySelector('.citado');
+        if (c > 0) { if (!s) { s = document.createElement('span'); s.className = 'citado'; h3.appendChild(s); } s.textContent = I18N.t('citado') + ' ' + c + '×'; }
       });
+      // 2) trabalhos que as bases conhecem e a página ainda não lista
+      works.forEach(function (w) {
+        if (usados.indexOf(w) >= 0 || !w.title || lista.querySelector('.pub[data-auto="' + CSS.escape(norm(w.title).slice(0, 80)) + '"]')) return;
+        var tipo = NOME_TIPO[w.type] ? w.type : 'art', c = Math.max(0, (w.citations || {}).google_scholar || 0, (w.citations || {}).openalex || 0);
+        var li = document.createElement('li');
+        li.className = 'pub pub-nova'; li.dataset.tipo = tipo; li.dataset.titulo = w.title; li.dataset.auto = norm(w.title).slice(0, 80);
+        if (w.doi) li.dataset.doi = w.doi;
+        var link = w.url || (w.doi ? 'https://doi.org/' + w.doi : '');
+        li.innerHTML = '<time>' + esc(w.year || '—') + '</time><div><h3>' + esc(w.title) +
+          (c > 0 ? ' <span class="citado">' + I18N.t('citado') + ' ' + c + '×</span>' : '') + ' <span class="novo">' + I18N.t('novo') + '</span></h3>' +
+          '<p>' + esc([w.authors, w.venue].filter(Boolean).join('. ')) + (w.authors || w.venue ? ' ' : '') + '<span class="tipo">' + I18N.t(NOME_TIPO[tipo]) + '</span></p>' +
+          (link ? '<div class="acoes"><a href="' + esc(link) + '" rel="noopener" target="_blank">' + (w.doi ? 'DOI ' + esc(w.doi) : I18N.t('Abrir')) + '</a></div>' : '') + '</div>';
+        lista.appendChild(li);
+      });
+      // ordem por ano (mais recente primeiro) e filtro atual
+      Array.prototype.slice.call(lista.children).map(function (li, k) { return [parseInt((li.querySelector('time') || {}).textContent, 10) || 0, k, li]; })
+        .sort(function (a, b) { return b[0] - a[0] || a[1] - b[1]; }).forEach(function (x) { lista.appendChild(x[2]); });
+      var ativo = main.querySelector('.filtros[data-lista="pubs"] [aria-pressed="true"]');
+      if (ativo) lista.querySelectorAll('.pub').forEach(function (p) { p.hidden = ativo.dataset.f !== 'todas' && p.dataset.tipo !== ativo.dataset.f; });
+      // 3) versão e downloads do BrUMaRe
+      if (sw.version) lista.querySelectorAll('.pub[data-tipo="soft"] p').forEach(function (p) {
+        p.innerHTML = p.innerHTML.replace(/(versão|version|versión) \d+(\.\d+)+/, '$1 ' + esc(sw.version));
+      });
+      // 4) números do topo
+      var box = main.querySelector('#metricas'), num = function (v) { return v != null ? v : '—'; };
+      if (box) {
+        var cards = [[num(gs.total_citations), 'citações (Google Acadêmico)'], [num(gs.h_index), 'índice h'], [num(oa.total_citations), 'citações (OpenAlex)'],
+          [lista.querySelectorAll('.pub').length, 'trabalhos']];
+        if (sw.downloads != null) cards.push([sw.downloads, 'downloads do BrUMaRe']);
+        box.innerHTML = cards.map(function (c) { return '<div><b>' + esc(c[0]) + '</b><span>' + I18N.t(c[1]) + '</span></div>'; }).join('');
+        var nota = main.querySelector('#metricas-nota');
+        if (nota && d.updated_at) {
+          var f = d.sources || {}, nomes = [['orcid', 'ORCID'], ['openalex', 'OpenAlex'], ['google_scholar', 'Google Acadêmico'], ['github', 'GitHub']]
+            .filter(function (x) { return (f[x[0]] || {}).status === 'ok'; }).map(function (x) { return I18N.t(x[1]); });
+          nota.textContent = I18N.t('Atualizado sozinho todo dia. Última atualização:') + ' ' +
+            new Date(d.updated_at).toLocaleDateString(I18N.idioma === 'pt' ? 'pt-BR' : I18N.idioma) + (nomes.length ? ' · ' + nomes.join(', ') : '');
+        }
+      }
     }).catch(function () {});
   }
 
@@ -163,7 +210,13 @@
   }
 
   /* ---------- navegação sem recarregar (com View Transitions quando houver) ---------- */
-  var PAGS = ['index.html', 'sobre.html', 'pesquisa.html', 'laboratorio.html', 'software.html', 'trajetoria.html', 'producao.html', 'contato.html'];
+  var PAGS = ['index.html', 'sobre.html', 'pesquisa.html', 'laboratorio.html', 'software.html', 'trajetoria.html', 'producao.html', 'github.html', 'contato.html', 'log.html'];
+  var cache = {};                                           // páginas já pedidas (pré-carregadas ao passar o mouse)
+  function buscar(url) {
+    var k = url.split('#')[0];
+    if (!cache[k]) cache[k] = fetch(k).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }).catch(function (e) { delete cache[k]; throw e; });
+    return cache[k];
+  }
   function interna(a) {
     if (!a || a.target || a.hasAttribute('download') || a.origin !== location.origin) return false;
     var arq = a.pathname.split('/').pop() || 'index.html';
@@ -171,7 +224,7 @@
   }
   function carregar(url, empilhar) {
     raiz.classList.add('carregando');
-    return fetch(url).then(function (r) { if (!r.ok) throw new Error(r.status); return r.text(); }).then(function (html) {
+    return buscar(url).then(function (html) {
       var doc = new DOMParser().parseFromString(html, 'text/html'), novo = doc.querySelector('main');
       if (!novo) throw new Error('sem main');
       var trocar = function () {
@@ -204,10 +257,16 @@
       carregar(a.href, true);
     });
     addEventListener('popstate', function () { carregar(location.href, false); });
+    var poupar = navigator.connection && (navigator.connection.saveData || /2g/.test(navigator.connection.effectiveType || ''));
+    if (!poupar) ['pointerover', 'focusin', 'touchstart'].forEach(function (ev) {   // pré-carrega a página ao apontar para o link
+      document.addEventListener(ev, function (e) { var a = e.target.closest && e.target.closest('a'); if (interna(a) && a.pathname !== location.pathname) buscar(a.href).catch(function () {}); }, {passive: true});
+    });
   }
   document.querySelectorAll('.nav a').forEach(function (a) { a.addEventListener('click', fecharMenu); });
 
   var feito = false;
   function primeiro() { if (feito) return; feito = true; iniciar(document.getElementById('conteudo')); }
   if (document.readyState === 'loading') addEventListener('DOMContentLoaded', primeiro); else setTimeout(primeiro, 0);
+  /* cache para visitas seguintes e leitura sem internet (sw.js) */
+  if ('serviceWorker' in navigator && location.protocol === 'https:') addEventListener('load', function () { navigator.serviceWorker.register('sw.js').catch(function () {}); });
 })();
