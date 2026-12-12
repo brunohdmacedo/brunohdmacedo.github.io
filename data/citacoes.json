@@ -1,36 +1,52 @@
 {
   "schema_version": 1,
   "orcid": "0000-0002-8152-0950",
-  "updated_at": "2026-12-05T04:26:34+00:00",
+  "updated_at": "2026-12-12T02:30:23+00:00",
   "sources": {
     "openalex": {
       "works_found": 2,
       "orcid": "0000-0002-8152-0950",
       "status": "ok",
-      "updated_at": "2026-12-05T04:26:34+00:00",
-      "total_citations": 0,
-      "h_index": 0
+      "updated_at": "2026-12-12T02:30:22+00:00",
+      "total_citations": 1,
+      "h_index": 1
     },
     "google_scholar": {
       "status": "ok",
       "works_found": 14,
-      "updated_at": "2026-12-05T04:26:34+00:00",
+      "profile": {
+        "citações": 2,
+        "Índice_h": 1,
+        "Índice_i10": 0
+      },
+      "updated_at": "2026-12-12T02:30:22+00:00",
       "matched_publications": 2,
       "total_citations_matched": 2,
       "h_index_matched": 1
+    },
+    "orcid": {
+      "status": "ok",
+      "works_found": 6,
+      "updated_at": "2026-12-12T02:30:23+00:00"
+    },
+    "github": {
+      "status": "ok",
+      "updated_at": "2026-12-12T02:30:23+00:00"
     }
   },
   "metrics": {
     "publications": 2,
     "openalex": {
-      "total_citations": 0,
-      "h_index": 0
+      "total_citations": 1,
+      "h_index": 1
     },
     "google_scholar": {
       "matched_publications": 2,
       "total_citations": 2,
-      "h_index": 1
-    }
+      "h_index": 1,
+      "i10_index": null
+    },
+    "works": 13
   },
   "publications": [
     {
@@ -40,9 +56,9 @@
       "year": 2024,
       "type": "article",
       "url": "https://openalex.org/W7119301701",
-      "cited_by_count": 0,
+      "cited_by_count": 1,
       "citations": {
-        "openalex": 0,
+        "openalex": 1,
         "google_scholar": 2
       }
     },
@@ -60,5 +76,222 @@
       }
     }
   ],
+  "works": [
+    {
+      "title": "Influência de defeitos substitucionais nas propriedades estruturais, eletrônicas, termodinâmicas e de armazenamento do hidreto MgH2: uma abordagem \"ab initio\"",
+      "year": 2025,
+      "type": "art",
+      "venue": "https://dspace.unila.edu.br/items/aae302c8-1d45-43c3-a9be-7996f23b5b3c 1 (2), 34, 2025",
+      "authors": "BHD Macedo",
+      "doi": null,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=zl-LdTMAAAAJ&citation_for_view=zl-LdTMAAAAJ:_FxGoFyzp5QC",
+      "sources": [
+        "google_scholar"
+      ],
+      "citations": {
+        "google_scholar": 0
+      }
+    },
+    {
+      "title": "Automatic light curve processing for exoplanet identification using machine learning algorithms",
+      "year": 2024,
+      "type": "art",
+      "venue": "Revista Brasileira de Iniciação Científica (RBIC)",
+      "authors": "DMBH Zalewski W.",
+      "doi": null,
+      "url": "https://periodicoscientificos.itp.ifsp.edu.br/index.php/rbic/article/view/1403",
+      "sources": [
+        "orcid",
+        "google_scholar"
+      ],
+      "citations": {
+        "google_scholar": 0
+      }
+    },
+    {
+      "title": "Dataset_Machine_Learning_Exoplanets_2024",
+      "year": 2024,
+      "type": "art",
+      "venue": "Mendeley Data",
+      "authors": "BHD Macedo",
+      "doi": "10.17632/wctcv34962.3",
+      "url": "https://doi.org/10.17632/wctcv34962.3",
+      "sources": [
+        "orcid",
+        "google_scholar"
+      ],
+      "citations": {
+        "google_scholar": 0
+      }
+    },
+    {
+      "title": "ESTUDO DE ALGORITMOS DE MACHINE LEARNING PARA AUXILIAR NA PREDIÇÃO DE NOVOS MATERIAIS",
+      "year": 2024,
+      "type": "cong",
+      "venue": "https://portal.unila.edu.br/eventos/siepe-2024/arquivos/anais-eicti.pdf 6 …, 2024",
+      "authors": "BHD Macedo, W Zalewski",
+      "doi": null,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=zl-LdTMAAAAJ&citation_for_view=zl-LdTMAAAAJ:ufrVoPGSRksC",
+      "sources": [
+        "google_scholar"
+      ],
+      "citations": {
+        "google_scholar": 0
+      }
+    },
+    {
+      "title": "Processamento automático de curvas de luz para a identificação de exoplanetas por meio do uso de algoritmos de aprendizado de máquina",
+      "year": 2024,
+      "type": "art",
+      "venue": "Revista Brasileira de Iniciação Científica",
+      "authors": "BHD Macedo, W Zalewski",
+      "doi": null,
+      "url": "https://periodicoscientificos.itp.ifsp.edu.br/index.php/rbic/article/view/1403",
+      "sources": [
+        "orcid",
+        "openalex",
+        "google_scholar"
+      ],
+      "citations": {
+        "openalex": 1,
+        "google_scholar": 2
+      }
+    },
+    {
+      "title": "Study of Artificial Intelligence to Assist in the Classification of Materials by Raman Spectroscopy",
+      "year": 2024,
+      "type": "art",
+      "venue": "https://dspace.unila.edu.br/server/api/core/bitstreams/c6189a9e-4033-45f9 …, 2024",
+      "authors": "WZ B.H.D. Macedo",
+      "doi": null,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=zl-LdTMAAAAJ&citation_for_view=zl-LdTMAAAAJ:LkGwnXOMwfcC",
+      "sources": [
+        "google_scholar"
+      ],
+      "citations": {
+        "google_scholar": 0
+      }
+    },
+    {
+      "title": "A ELETROQUÍMICA AO ALCANCE DA SOCIEDADE",
+      "year": 2023,
+      "type": "art",
+      "venue": "https://revistatecie.crea-pr.org.br/index.php/revista/article/view/1009/691 …, 2023",
+      "authors": "DMBH Salgado J. R. C., Benedet R. O.",
+      "doi": null,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=zl-LdTMAAAAJ&citation_for_view=zl-LdTMAAAAJ:W7OEmFMy1HYC",
+      "sources": [
+        "google_scholar"
+      ],
+      "citations": {
+        "google_scholar": 0
+      }
+    },
+    {
+      "title": "ELECTROCHEMISTRY ACCESSIBLE TO SOCIETY",
+      "year": 2023,
+      "type": "art",
+      "venue": "Revista Técnico-Científica do CREA-PR",
+      "authors": "BHD Macedo, OB Benedet, JRC Salgado",
+      "doi": "10.13140/rg.2.2.22770.27847",
+      "url": "https://doi.org/10.13140/rg.2.2.22770.27847",
+      "sources": [
+        "orcid",
+        "google_scholar"
+      ],
+      "citations": {
+        "google_scholar": 0
+      }
+    },
+    {
+      "title": "Experimental Evaluation Of Machine Learning Algorithms For The Automatic Detection Of Exoplanets Using Light Curves",
+      "year": 2023,
+      "type": "art",
+      "venue": "SSRN - Elsevier Inc, 2023",
+      "authors": "BHD Macedo, PO Montanger, W Zalewski",
+      "doi": "10.2139/ssrn.4607638",
+      "url": "https://doi.org/10.2139/ssrn.4607638",
+      "sources": [
+        "orcid",
+        "openalex",
+        "google_scholar"
+      ],
+      "citations": {
+        "openalex": 0,
+        "google_scholar": 0
+      }
+    },
+    {
+      "title": "IDENTIFICAÇÃO DE EXOPLANETAS UTILIZANDO TÉCNICAS DE APRENDIZADO DE MÁQUINA",
+      "year": 2023,
+      "type": "cong",
+      "venue": "https://portal.unila.edu.br/eventos/siepe-2023/ANAISEICTI2023.pdf, 58, 2023",
+      "authors": "BHD Macedo, W Zalewski",
+      "doi": null,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=zl-LdTMAAAAJ&citation_for_view=zl-LdTMAAAAJ:IjCSPb-OGe4C",
+      "sources": [
+        "google_scholar"
+      ],
+      "citations": {
+        "google_scholar": 0
+      }
+    },
+    {
+      "title": "A ELETROQUÍMICA ESTÁ EM SUAS MÃOS",
+      "year": 2022,
+      "type": "cong",
+      "venue": "https://portal.unila.edu.br/eventos/siepe-2022/arquivos/2022_ANAIS_SIEPE_c …, 2022",
+      "authors": "BHD Macedo, OB Benedet, JRC Salgado",
+      "doi": null,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=zl-LdTMAAAAJ&citation_for_view=zl-LdTMAAAAJ:2osOgNQ5qMEC",
+      "sources": [
+        "google_scholar"
+      ],
+      "citations": {
+        "google_scholar": 0
+      }
+    },
+    {
+      "title": "A ELETROQUÍMICA NAS ESCOLAS",
+      "year": 2022,
+      "type": "cong",
+      "venue": "https://portal.unila.edu.br/eventos/siepe-2022/arquivos/2022_ANAIS_SIEPE_c …, 2022",
+      "authors": "OB Benedet, BHD Macedo, JRC Salgado",
+      "doi": null,
+      "url": "https://scholar.google.com/citations?view_op=view_citation&hl=pt-BR&user=zl-LdTMAAAAJ&citation_for_view=zl-LdTMAAAAJ:qjMakFHDy7sC",
+      "sources": [
+        "google_scholar"
+      ],
+      "citations": {
+        "google_scholar": 0
+      }
+    },
+    {
+      "title": "Detecção Automática de Exoplanetas utilizando Algoritmos de Aprendizado de Máquina",
+      "year": 2022,
+      "type": "art",
+      "venue": "https://portal.unila.edu.br/eventos/siepe-2022/arquivos/2022_ANAIS_SIEPE_c …, 2022",
+      "authors": "BHD Macedo, W Zalewski",
+      "doi": null,
+      "url": "https://portal.unila.edu.br/eventos/siepe-2022/arquivos/2022_ANAIS_SIEPE_c.pdf",
+      "sources": [
+        "orcid",
+        "google_scholar"
+      ],
+      "citations": {
+        "google_scholar": 0
+      }
+    }
+  ],
+  "software": {
+    "brumare": {
+      "repo": "brunohdmacedo/brumare",
+      "version": "3.0.6",
+      "released_at": "2026-12-11T03:16:31Z",
+      "downloads": 16,
+      "stars": 1,
+      "url": "https://github.com/brunohdmacedo/BRuMaRe"
+    }
+  },
   "warnings": []
 }
