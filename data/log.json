@@ -14,6 +14,42 @@
  },
  "entradas": [
   {
+   "data": "2026-12-15",
+   "rotulo": "2026-12-15",
+   "titulo": "Logos dos laboratórios",
+   "intro": "",
+   "itens": [
+    {
+     "cat": "design",
+     "texto": "Logos do LIMCCA, do GANEL e do LACA ao lado de cada um na lista de grupos onde sou membro, e a do COEN em \"Já fiz parte\", em PNG sem fundo, com uma versão para o tema claro e outra para o escuro.",
+     "sub": []
+    },
+    {
+     "cat": "conteudo",
+     "texto": "README do site e do perfil do GitHub com as mesmas logos e o BrUMaRe 3.0.7.",
+     "sub": []
+    }
+   ]
+  },
+  {
+   "data": "2026-12-15",
+   "rotulo": "2026-12-15",
+   "titulo": "BrUMaRe para macOS",
+   "intro": "",
+   "itens": [
+    {
+     "cat": "brumare",
+     "texto": "BrUMaRe 3.0.7: aplicativo próprio para Mac (Apple Silicon), BrUMaRe.app num .dmg, publicado nas versões do GitHub junto com o Windows e o Python.",
+     "sub": []
+    },
+    {
+     "cat": "conteudo",
+     "texto": "Página Software: \"Baixar para Windows e macOS\" e onde o programa roda.",
+     "sub": []
+    }
+   ]
+  },
+  {
    "data": "2026-12-10",
    "rotulo": "2026-12-10",
    "titulo": "Página de histórico e Produção que se atualiza sozinha",

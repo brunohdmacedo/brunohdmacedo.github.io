@@ -11,6 +11,18 @@ Quando a mensagem do commit era genérica ("Add files via upload"), a entrada
 descreve os arquivos que entraram no site naquele mês.
 
 
+2026-12-15 — Logos dos laboratórios
+-----------------------------------
+- [design] Logos do LIMCCA, do GANEL e do LACA ao lado de cada um na lista de grupos onde sou membro, e a
+  do COEN em "Já fiz parte", em PNG sem fundo, com uma versão para o tema claro e outra para o escuro.
+- [conteudo] README do site e do perfil do GitHub com as mesmas logos e o BrUMaRe 3.0.7.
+
+2026-12-15 — BrUMaRe para macOS
+-------------------------------
+- [brumare] BrUMaRe 3.0.7: aplicativo próprio para Mac (Apple Silicon), BrUMaRe.app num .dmg,
+  publicado nas versões do GitHub junto com o Windows e o Python.
+- [conteudo] Página Software: "Baixar para Windows e macOS" e onde o programa roda.
+
 2026-12-10 — Página de histórico e Produção que se atualiza sozinha
 -------------------------------------------------------------------
 - [design] O histórico do site virou uma página (log.html), com link no rodapé: cada

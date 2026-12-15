@@ -2,7 +2,7 @@
    Páginas e dados: rede primeiro (sempre a versão nova), cópia guardada se não houver rede.
    CSS, JS, fontes e imagens: cópia guardada na hora e atualizada em segundo plano.
    O BrUMaRe (/brumare/) e outros sites não passam por aqui. */
-var VERSAO = 'site-f408b88162';
+var VERSAO = 'site-e55a6187b2';
 var BASE = ['./', 'index.html', 'sobre.html', 'pesquisa.html', 'laboratorio.html', 'software.html', 'trajetoria.html',
   'producao.html', 'github.html', 'contato.html', 'log.html', '404.html', 'assets/site.css', 'assets/favicon.svg',
   'assets/js/i18n.js', 'assets/js/site.js', 'assets/js/terminal.js', 'assets/js/campo.js', 'assets/js/cristal.js',
