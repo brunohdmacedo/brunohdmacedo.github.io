@@ -43,7 +43,7 @@ Mestrado em Física Aplicada ¦ MSc in Applied Physics ¦ Maestría en Física A
 PPGFISA/UNILA, com bolsa do CNPq. Orientação de J. R. C. Salgado e coorientação de R. S. da Lapa. ¦ PPGFISA/UNILA, with a CNPq scholarship. Advised by J. R. C. Salgado and co-advised by R. S. da Lapa. ¦ PPGFISA/UNILA, con beca del CNPq. Dirigido por J. R. C. Salgado y codirigido por R. S. da Lapa.
 Defeitos substitucionais no MgH₂ ¦ Substitutional defects in MgH₂ ¦ Defectos sustitucionales en el MgH₂
 Cálculos DFT com o CASTEP para entender como dopantes mudam a estabilidade e a liberação de hidrogênio. ¦ DFT calculations with CASTEP to understand how dopants change stability and hydrogen release. ¦ Cálculos DFT con CASTEP para entender cómo los dopantes cambian la estabilidad y la liberación de hidrógeno.
-BrUMaRe 3.0.6 ¦ BrUMaRe 3.0.6 ¦ BrUMaRe 3.0.6
+BrUMaRe 3.0.7 ¦ BrUMaRe 3.0.7 ¦ BrUMaRe 3.0.7
 Software livre que transforma a saída de cálculos DFT em bandas, DOS, mapas de densidade e análise de defeitos. ¦ Free software that turns DFT output into band structures, DOS, density maps and defect analysis. ¦ Software libre que convierte la salida de cálculos DFT en bandas, DOS, mapas de densidad y análisis de defectos.
 Por onde começar ¦ Where to start ¦ Por dónde empezar
 Dopantes no hidreto de magnésio, aprendizado de máquina para novos materiais e exoplanetas. ¦ Dopants in magnesium hydride, machine learning for new materials, and exoplanets. ¦ Dopantes en el hidruro de magnesio, aprendizaje automático para nuevos materiales y exoplanetas.
@@ -205,7 +205,7 @@ BrUMaRe · Bruno H. D. Macedo ¦ BrUMaRe · Bruno H. D. Macedo ¦ BrUMaRe · Bru
 O BrUMaRe nasceu para analisar os meus cálculos de MgH₂ e virou uma ferramenta geral. Você arrasta os arquivos de saída e ele gera as figuras e as análises, sem instalar nada no navegador, ou em lote pela linha de comando num cluster. ¦ BrUMaRe started as a way to analyse my MgH₂ calculations and became a general tool. Drag in the output files and it produces the figures and analyses, with nothing to install in the browser, or in batch from the command line on a cluster. ¦ BrUMaRe nació para analizar mis cálculos de MgH₂ y se convirtió en una herramienta general. Usted arrastra los archivos de salida y genera las figuras y los análisis, sin instalar nada en el navegador, o en lote desde la línea de comandos en un clúster.
 A energia de Fermi nunca é recalculada: o programa usa a que o código DFT escreveu. Cada número que aparece na tela pode ser conferido nos arquivos exportados. ¦ The Fermi energy is never recomputed: the program uses the value the DFT code wrote. Every number on screen can be checked in the exported files. ¦ La energía de Fermi nunca se recalcula: el programa usa la que escribió el código DFT. Cada número en pantalla se puede verificar en los archivos exportados.
 Abrir o BrUMaRe no navegador ¦ Open BrUMaRe in the browser ¦ Abrir BrUMaRe en el navegador
-Baixar para Windows ¦ Download for Windows ¦ Descargar para Windows
+Baixar para Windows e macOS ¦ Download for Windows and macOS ¦ Descargar para Windows y macOS
 Bandas, DOS e PDOS ¦ Bands, DOS and PDOS ¦ Bandas, DOS y PDOS
 Spin up e down, bandas projetadas e correção de gap. ¦ Spin up and down, projected bands and gap correction. ¦ Espín arriba y abajo, bandas proyectadas y corrección del gap.
 Densidade de carga ¦ Charge density ¦ Densidad de carga
@@ -223,7 +223,7 @@ Versão ¦ Version ¦ Versión
 Licença ¦ Licence ¦ Licencia
 Programas ¦ Codes ¦ Programas
 Onde roda ¦ Runs on ¦ Dónde funciona
-Navegador, Python (Linux e cluster), Windows ¦ Browser, Python (Linux and clusters), Windows ¦ Navegador, Python (Linux y clúster), Windows
+Navegador, Python (Linux e cluster), Windows e macOS ¦ Browser, Python (Linux and clusters), Windows and macOS ¦ Navegador, Python (Linux y clúster), Windows y macOS
 Testes ¦ Tests ¦ Pruebas
 83 testes automáticos e comparação com pymatgen, sumo, sisl, cclib e pybader ¦ 83 automated tests and comparison with pymatgen, sumo, sisl, cclib and pybader ¦ 83 pruebas automáticas y comparación con pymatgen, sumo, sisl, cclib y pybader
 Um exemplo real ¦ A real example ¦ Un ejemplo real
@@ -315,7 +315,7 @@ Artigo ¦ Paper ¦ Artículo
 Congresso ¦ Conference ¦ Congreso
 Sobre o programa ¦ About the program ¦ Sobre el programa
 Ler o artigo ¦ Read the paper ¦ Leer el artículo
-Macedo, B. H. D. Software livre (navegador, Python e Windows), versão 3.0.6. ¦ Macedo, B. H. D. Free software (browser, Python and Windows), version 3.0.6. ¦ Macedo, B. H. D. Software libre (navegador, Python y Windows), versión 3.0.6.
+Macedo, B. H. D. Software livre (navegador, Python, Windows e macOS), versão 3.0.7. ¦ Macedo, B. H. D. Free software (browser, Python, Windows and macOS), version 3.0.7. ¦ Macedo, B. H. D. Software libre (navegador, Python, Windows y macOS), versión 3.0.7.
 Macedo, B. H. D. Trabalho de Conclusão de Curso, Engenharia Física, UNILA. Orientação de R. S. da Lapa. ¦ Macedo, B. H. D. Undergraduate thesis, Engineering Physics, UNILA. Advisor: R. S. da Lapa. ¦ Macedo, B. H. D. Tesis de grado, Ingeniería Física, UNILA. Director: R. S. da Lapa.
 Dourado Macedo, B. H.; Zalewski, W. Mendeley Data, v3. Curvas de luz do Kepler (Lightkurve, fluxo PDCSAP) prontas para aprendizado de máquina. ¦ Dourado Macedo, B. H.; Zalewski, W. Mendeley Data, v3. Kepler light curves (Lightkurve, PDCSAP flux) ready for machine learning. ¦ Dourado Macedo, B. H.; Zalewski, W. Mendeley Data, v3. Curvas de luz del Kepler (Lightkurve, flujo PDCSAP) listas para aprendizaje automático.
 # --- contato ---
@@ -364,7 +364,7 @@ Junto física, computação e dados: cálculos ab initio, aprendizado de máquin
 Defeitos substitucionais no MgH₂ por DFT (CASTEP): como dopantes mudam a estabilidade e a liberação de hidrogênio. ¦ Substitutional defects in MgH₂ with DFT (CASTEP): how dopants change stability and hydrogen release. ¦ Defectos sustitucionales en el MgH₂ por DFT (CASTEP): cómo los dopantes cambian la estabilidad y la liberación de hidrógeno.
 Aprendizado de máquina para prever propriedades de materiais 2D (bases C2DB e CMR). ¦ Machine learning to predict properties of 2D materials (C2DB and CMR databases). ¦ Aprendizaje automático para predecir propiedades de materiales 2D (bases C2DB y CMR).
 Exoplanetas em curvas de luz do Kepler: 16 algoritmos comparados; o LightGBM chegou a 82,92 % de acurácia. ¦ Exoplanets in Kepler light curves: 16 algorithms compared; LightGBM reached 82.92 % accuracy. ¦ Exoplanetas en curvas de luz del Kepler: 16 algoritmos comparados; LightGBM llegó al 82,92 % de exactitud.
-BrUMaRe 3.0.6: bandas, DOS, PDOS, densidade de carga, diferença de densidade e defeitos a partir de CASTEP, VASP, SIESTA, Quantum ESPRESSO e ORCA. ¦ BrUMaRe 3.0.6: bands, DOS, PDOS, charge density, density difference and defects from CASTEP, VASP, SIESTA, Quantum ESPRESSO and ORCA. ¦ BrUMaRe 3.0.6: bandas, DOS, PDOS, densidad de carga, diferencia de densidad y defectos a partir de CASTEP, VASP, SIESTA, Quantum ESPRESSO y ORCA.
+BrUMaRe 3.0.7: bandas, DOS, PDOS, densidade de carga, diferença de densidade e defeitos a partir de CASTEP, VASP, SIESTA, Quantum ESPRESSO e ORCA. ¦ BrUMaRe 3.0.7: bands, DOS, PDOS, charge density, density difference and defects from CASTEP, VASP, SIESTA, Quantum ESPRESSO and ORCA. ¦ BrUMaRe 3.0.7: bandas, DOS, PDOS, densidad de carga, diferencia de densidad y defectos a partir de CASTEP, VASP, SIESTA, Quantum ESPRESSO y ORCA.
 comando não encontrado: ¦ command not found: ¦ comando no encontrado:
 digite ajuda ¦ type help ¦ escriba ayuda
 GitHub · Bruno H. D. Macedo ¦ GitHub · Bruno H. D. Macedo ¦ GitHub · Bruno H. D. Macedo
@@ -444,3 +444,4 @@ Infraestrutura ¦ Infrastructure ¦ Infraestructura
 Histórico do site ¦ Site changelog ¦ Historial del sitio
 Cada mudança desde o primeiro commit, em 2023, desenhada como uma folha de projeto. ¦ Every change since the first commit, in 2023, drawn as a project sheet. ¦ Cada cambio desde el primer commit, en 2023, dibujado como una hoja de proyecto.
 registro automático ¦ automatic record ¦ registro automático
+Laboratórios e grupos ¦ Labs and groups ¦ Laboratorios y grupos
