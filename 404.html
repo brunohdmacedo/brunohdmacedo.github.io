@@ -264,6 +264,15 @@
             ['Ver os repositórios', 'Browse repositories', 'https://github.com/brunohdmacedo'],
           ],
         },
+        engfisica: {
+          icon: '/engfisica/icons/icon-192.png',
+          colors: { bg: '#080d1a', a: '#38bdf8', b: '#5eead4', c: '#818cf8' },
+          links: [
+            ['Voltar ao EngFísica Brasil', 'Back to EngFísica Brasil', '/engfisica/'],
+            ['Ir para o início', 'Go home', '/'],
+            ['Ver no GitHub', 'View on GitHub', 'https://github.com/brunohdmacedo/engfisica'],
+          ],
+        },
         capivatex: {
           icon: '/capivatex/logo.svg',
           colors: { bg: '#070b14', a: '#fbbf24', b: '#5eead4', c: '#818cf8' },
@@ -313,7 +322,9 @@
             ? 'capivatex'
             : path.startsWith('/brumare')
               ? 'brumare'
-              : 'main';
+              : path.startsWith('/engfisica')
+                ? 'engfisica'
+                : 'main';
       const site = SITES[siteKey];
       const lang =
         qs.get('lang') === 'en' || (!qs.get('lang') && !/^pt/i.test(navigator.language))
