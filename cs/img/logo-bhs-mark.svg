@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="BHS CS2">
+  <defs>
+    <linearGradient id="armor" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#22304A"/>
+      <stop offset="50%" stop-color="#0D1422"/>
+      <stop offset="100%" stop-color="#070A10"/>
+    </linearGradient>
+    <linearGradient id="rim" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#00A6FF"/>
+      <stop offset="50%" stop-color="#00FF85"/>
+      <stop offset="100%" stop-color="#FF5E00"/>
+    </linearGradient>
+    <linearGradient id="steel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="52%" stop-color="#C8D6EB"/>
+      <stop offset="100%" stop-color="#6F82A6"/>
+    </linearGradient>
+  </defs>
+  <!-- Outer hexagonal Doomsday shield -->
+  <polygon points="64,6 116,32 116,96 64,122 12,96 12,32" fill="url(#armor)" stroke="#000" stroke-width="6" stroke-linejoin="miter"/>
+  <polygon points="64,11 111,35 111,93 64,117 17,93 17,35" fill="none" stroke="url(#rim)" stroke-width="3.5"/>
+  <!-- X-Men '97 gold slash -->
+  <polygon points="82,16 94,16 46,112 34,112" fill="#FFD60A" opacity="0.22"/>
+  <!-- Emerald core glow -->
+  <circle cx="64" cy="64" r="30" fill="#00FF85" opacity="0.14"/>
+  <!-- Subtle CS2 crosshair ticks -->
+  <g stroke="#00FF85" stroke-width="3" stroke-linecap="square">
+    <line x1="64" y1="18" x2="64" y2="30"/>
+    <line x1="64" y1="98" x2="64" y2="110"/>
+    <line x1="22" y1="64" x2="32" y2="64"/>
+    <line x1="96" y1="64" x2="106" y2="64"/>
+  </g>
+  <!-- Bold BHS monogram -->
+  <text x="64" y="77" text-anchor="middle" font-family="Impact, 'Arial Black', sans-serif" font-weight="900" font-size="40" letter-spacing="1.5" fill="url(#steel)" stroke="#000" stroke-width="4" paint-order="stroke">BHS</text>
+</svg>
