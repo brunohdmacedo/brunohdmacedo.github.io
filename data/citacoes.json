@@ -291,6 +291,14 @@
       "downloads": 43,
       "stars": 1,
       "url": "https://github.com/brunohdmacedo/BRuMaRe"
+    },
+    "capivatex": {
+      "repo": "brunohdmacedo/capivatex",
+      "version": "1.7.0",
+      "released_at": "2026-12-18T19:49:27Z",
+      "downloads": 57,
+      "stars": 1,
+      "url": "https://github.com/brunohdmacedo/capivatex"
     }
   },
   "warnings": []
