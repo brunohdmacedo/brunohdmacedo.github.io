@@ -14,6 +14,34 @@
  },
  "entradas": [
   {
+   "data": "2026-12-19",
+   "rotulo": "2026-12-19",
+   "titulo": "Projetos e downloads na página Software",
+   "intro": "",
+   "itens": [
+    {
+     "cat": "conteudo",
+     "texto": "A página Software agora mostra \"Meus projetos\": BrUMaRe, CapivaTeX e EngFísica Brasil, cada um com a versão, o link do site, o do GitHub e o de download.",
+     "sub": []
+    },
+    {
+     "cat": "conteudo",
+     "texto": "Bloco \"Baixar o BrUMaRe\" com Windows (portátil e instalador), macOS, Linux e Python (PyPI), antes de qualquer histórico; os endereços acompanham a última versão publicada no GitHub.",
+     "sub": []
+    },
+    {
+     "cat": "dados",
+     "texto": "A atualização diária passou a ler também a versão do CapivaTeX e do EngFísica Brasil; se um deles não tiver versão publicada, a página mostra um traço e o link para o GitHub.",
+     "sub": []
+    },
+    {
+     "cat": "brumare",
+     "texto": "Ficha do BrUMaRe atualizada: 21 programas, versão 3.4.6, Linux entre as plataformas e sem o número fixo de testes.",
+     "sub": []
+    }
+   ]
+  },
+  {
    "data": "2026-12-15",
    "rotulo": "2026-12-15",
    "titulo": "Logos dos laboratórios",
