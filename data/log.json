@@ -16,6 +16,29 @@
   {
    "data": "2026-12-19",
    "rotulo": "2026-12-19",
+   "titulo": "Novas versões: BrUMaRe 3.5.0 e CapivaTeX 1.9.0",
+   "intro": "",
+   "itens": [
+    {
+     "cat": "brumare",
+     "texto": "Páginas Software e inicial com o BrUMaRe 3.5.0 e os links de download (Windows, macOS, Linux e Python) da nova versão.",
+     "sub": []
+    },
+    {
+     "cat": "conteudo",
+     "texto": "CapivaTeX 1.9.0 na lista \"Meus projetos\"; novidade: a integração com o BrUMaRe, em que \\brumare{fig-dos} no texto recebe a figura enviada pelo BrUMaRe.",
+     "sub": []
+    },
+    {
+     "cat": "dados",
+     "texto": "data/citacoes.json com as versões e as datas dos dois Releases.",
+     "sub": []
+    }
+   ]
+  },
+  {
+   "data": "2026-12-19",
+   "rotulo": "2026-12-19",
    "titulo": "Projetos e downloads na página Software e na página inicial",
    "intro": "",
    "itens": [
