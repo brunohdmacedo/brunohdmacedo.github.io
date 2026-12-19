@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "orcid": "0000-0002-8152-0950",
-  "updated_at": "2026-12-18T15:46:48+00:00",
+  "updated_at": "2026-12-19T14:59:56+00:00",
   "sources": {
     "openalex": {
       "works_found": 2,
       "orcid": "0000-0002-8152-0950",
       "status": "ok",
-      "updated_at": "2026-12-18T15:46:46+00:00",
+      "updated_at": "2026-12-19T14:59:50+00:00",
       "total_citations": 1,
       "h_index": 1
     },
@@ -19,7 +19,7 @@
         "Índice_h": 1,
         "Índice_i10": 0
       },
-      "updated_at": "2026-12-18T15:46:47+00:00",
+      "updated_at": "2026-12-19T14:59:54+00:00",
       "matched_publications": 2,
       "total_citations_matched": 2,
       "h_index_matched": 1
@@ -27,11 +27,11 @@
     "orcid": {
       "status": "ok",
       "works_found": 6,
-      "updated_at": "2026-12-18T15:46:47+00:00"
+      "updated_at": "2026-12-19T14:59:54+00:00"
     },
     "github": {
       "status": "ok",
-      "updated_at": "2026-12-18T15:46:48+00:00"
+      "updated_at": "2026-12-19T14:59:56+00:00"
     }
   },
   "metrics": {
@@ -286,19 +286,27 @@
   "software": {
     "brumare": {
       "repo": "brunohdmacedo/brumare",
-      "version": "3.4.6",
-      "released_at": "2026-12-19T01:47:20Z",
-      "downloads": 43,
+      "version": "3.4.7",
+      "released_at": "2026-12-19T05:45:04Z",
+      "downloads": 50,
       "stars": 1,
-      "url": "https://github.com/brunohdmacedo/BRuMaRe"
+      "url": "https://github.com/brunohdmacedo/brumare"
     },
     "capivatex": {
       "repo": "brunohdmacedo/capivatex",
-      "version": "1.7.0",
-      "released_at": "2026-12-18T19:49:27Z",
-      "downloads": 57,
+      "version": "1.8.0",
+      "released_at": "2026-12-19T05:36:46Z",
+      "downloads": 67,
       "stars": 1,
       "url": "https://github.com/brunohdmacedo/capivatex"
+    },
+    "engfisica": {
+      "repo": "brunohdmacedo/engfisica",
+      "version": "1.14",
+      "released_at": "2026-12-18T18:25:34Z",
+      "downloads": 22,
+      "stars": 1,
+      "url": "https://github.com/brunohdmacedo/engfisica"
     }
   },
   "warnings": []
