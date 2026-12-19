@@ -11,6 +11,12 @@ Quando a mensagem do commit era genérica ("Add files via upload"), a entrada
 descreve os arquivos que entraram no site naquele mês.
 
 
+2026-12-19 — Novas versões: BrUMaRe 3.5.0 e CapivaTeX 1.9.0
+-----------------------------------------------------------
+- [brumare] Páginas Software e inicial com o BrUMaRe 3.5.0 e os links de download (Windows, macOS, Linux e Python) da nova versão.
+- [conteudo] CapivaTeX 1.9.0 na lista "Meus projetos"; novidade: a integração com o BrUMaRe, em que \brumare{fig-dos} no texto recebe a figura enviada pelo BrUMaRe.
+- [dados] data/citacoes.json com as versões e as datas dos dois Releases.
+
 2026-12-19 — Projetos e downloads na página Software e na página inicial
 ------------------------------------------------------------------------
 - [conteudo] A página Software agora mostra "Meus projetos": BrUMaRe, CapivaTeX e EngFísica Brasil, cada um com a
