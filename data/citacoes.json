@@ -286,9 +286,9 @@
   "software": {
     "brumare": {
       "repo": "brunohdmacedo/brumare",
-      "version": "3.0.71",
-      "released_at": "2026-12-15T22:42:04Z",
-      "downloads": 22,
+      "version": "3.4.6",
+      "released_at": "2026-12-19T01:47:20Z",
+      "downloads": 43,
       "stars": 1,
       "url": "https://github.com/brunohdmacedo/BRuMaRe"
     }

@@ -118,6 +118,7 @@
     });
     // citações (página de produção)
     if (main.querySelector('#pubs')) citacoes(main);
+    if (main.querySelector('[data-proj]')) projetos(main);
   }
 
   /* ---------- produção: data/citacoes.json (atualizado todo dia pelo GitHub Actions) ----------
@@ -191,6 +192,23 @@
             new Date(d.updated_at).toLocaleDateString(I18N.idioma === 'pt' ? 'pt-BR' : I18N.idioma) + (nomes.length ? ' · ' + nomes.join(', ') : '');
         }
       }
+    }).catch(function () {});
+  }
+
+  /* ---------- software: versão e links de download vindos de data/citacoes.json ----------
+     O que está escrito no HTML vale como reserva; quando o GitHub informa uma versão nova, ela substitui o número
+     e os endereços dos arquivos do BrUMaRe (os nomes seguem o padrão BrUMaRe-<versão>-...). */
+  function projetos(main) {
+    fetch('data/citacoes.json', {cache: 'no-cache'}).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+      if (!d || !main.isConnected) return;
+      var sw = d.software || {};
+      main.querySelectorAll('[data-proj]').forEach(function (el) {
+        var s = sw[el.dataset.proj];
+        if (!s || !s.version) return;
+        el.querySelectorAll('.proj-v').forEach(function (n) { n.textContent = s.version; });
+        el.querySelectorAll('a[data-tpl]').forEach(function (a) { a.href = a.dataset.tpl.replace(/\{v\}/g, s.version); });
+        if (el.dataset.proj === 'brumare') main.querySelectorAll('[data-proj-dd]').forEach(function (n) { n.textContent = s.version; });
+      });
     }).catch(function () {});
   }
 
