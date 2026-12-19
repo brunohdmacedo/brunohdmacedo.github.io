@@ -1,93 +1,1259 @@
 <!doctype html>
-<html lang="pt-BR" data-page="erro">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<base href="/">
-<title>Página não encontrada · Bruno H. D. Macedo</title>
-<meta name="description" content="Esta página não existe.">
-<link rel="canonical" href="https://brunohdmacedo.tech/404.html">
-<meta name="theme-color" content="#0A0E1F" media="(prefers-color-scheme: dark)">
-<meta name="theme-color" content="#F4F5FA" media="(prefers-color-scheme: light)">
-<meta property="og:type" content="website">
-<meta property="og:title" content="Página não encontrada · Bruno H. D. Macedo">
-<meta property="og:description" content="Esta página não existe.">
-<meta property="og:url" content="https://brunohdmacedo.tech/404.html">
-<meta property="og:image" content="https://brunohdmacedo.tech/assets/img/og.jpg">
-<meta name="twitter:card" content="summary_large_image">
-<link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
-<link rel="preload" href="assets/fonts/IBMPlexSans-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="preload" href="assets/fonts/BricolageGrotesque-wght.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="assets/site.css">
-<link rel="manifest" href="site.webmanifest">
-<script>try{var t=localStorage.getItem('tema');if(t)document.documentElement.dataset.tema=t;var l=localStorage.getItem('idioma');if(l)document.documentElement.dataset.idioma=l}catch(e){}</script>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <link rel="icon" id="ico" href="data:," />
+    <title>404 · Página não encontrada</title>
+    <!--
+      Página 404 única para os três sites (brunohdmacedo.tech, /brumare e /capivatex).
+      É um arquivo só, sem dependências: copie-o como 404.html na raiz de cada site e ele
+      escolhe sozinho as cores e os botões pelo endereço. Para testar: 404.html?site=capivatex
+      (ou brumare / main). Todos os desenhos são pixel art original, feitos em código.
+    -->
+    <style>
+      :root {
+        --bg: #0a0d1c;
+        --fg: #e8ecfb;
+        --muted: #9aa5c6;
+        --a: #f5c542;
+        --b: #5eead4;
+        --c: #818cf8;
+        --err: #f87171;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      html,
+      body {
+        height: 100%;
+        margin: 0;
+      }
+      body {
+        background: var(--bg);
+        color: var(--fg);
+        font-family: system-ui, 'Segoe UI', Roboto, sans-serif;
+        overflow: hidden;
+      }
+      canvas {
+        position: fixed;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        image-rendering: pixelated;
+        cursor: crosshair;
+      }
+      main {
+        position: relative;
+        z-index: 1;
+        height: 100%;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        padding: clamp(20px, 5vw, 64px);
+        max-width: min(46rem, 100%);
+        pointer-events: none;
+      }
+      main::before {
+        display: none;
+        content: '';
+        position: absolute;
+        inset: 0 auto 0 0;
+        width: min(100%, 52rem);
+        z-index: -1;
+        background: linear-gradient(
+          90deg,
+          color-mix(in srgb, var(--bg) 92%, transparent) 0%,
+          color-mix(in srgb, var(--bg) 78%, transparent) 55%,
+          transparent 100%
+        );
+        pointer-events: none;
+      }
+      main > * {
+        pointer-events: auto;
+      }
+      .mono {
+        font-family: ui-monospace, 'JetBrains Mono', Consolas, monospace;
+      }
+      .term {
+        margin: 0;
+        font-size: 0.95rem;
+      }
+      .term b {
+        color: var(--b);
+        font-weight: 600;
+      }
+      .err {
+        display: inline-block;
+        margin: 6px 0 14px;
+        padding: 4px 10px;
+        border-left: 3px solid var(--err);
+        border-radius: 0 6px 6px 0;
+        background: color-mix(in srgb, var(--err) 14%, var(--bg));
+        font-size: 0.85rem;
+        font-weight: 600;
+        color: #ffb4b4;
+        word-break: break-all;
+      }
+      .code {
+        margin: 0;
+        font-size: clamp(3.2rem, 11vw, 7rem);
+        font-weight: 800;
+        line-height: 1;
+        color: var(--a);
+        letter-spacing: 0.06em;
+        text-shadow:
+          0 0 22px color-mix(in srgb, var(--a) 70%, transparent),
+          0 0 3px var(--bg),
+          3px 3px 0 color-mix(in srgb, var(--c) 70%, var(--bg));
+        animation: glitch 5s infinite steps(1);
+      }
+      @keyframes glitch {
+        0%,
+        93%,
+        100% {
+          transform: none;
+        }
+        94% {
+          transform: translate(-3px, 1px);
+        }
+        96% {
+          transform: translate(3px, -1px);
+        }
+        98% {
+          transform: translate(-1px, 0);
+        }
+      }
+      h1 {
+        margin: 0.1em 0 0.3em;
+        font-size: clamp(2.2rem, 7vw, 4.6rem);
+        line-height: 1.02;
+        letter-spacing: -0.03em;
+        color: #ffffff;
+        text-shadow:
+          0 2px 4px var(--bg),
+          0 0 28px var(--bg);
+      }
+      .lead {
+        margin: 0 0 24px;
+        min-height: 5.4em;
+        max-width: 34rem;
+        color: color-mix(in srgb, var(--fg) 88%, var(--muted));
+        font-size: clamp(1.02rem, 1.7vw, 1.2rem);
+        line-height: 1.6;
+        text-shadow:
+          0 1px 12px var(--bg),
+          0 0 4px var(--bg);
+        transition: opacity 0.35s;
+        cursor: pointer;
+      }
+      .lead.out {
+        opacity: 0;
+      }
+      .btns {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+      }
+      .btns a {
+        display: inline-flex;
+        align-items: center;
+        min-height: 44px;
+        padding: 0 18px;
+        border-radius: 10px;
+        border: 1px solid color-mix(in srgb, var(--c) 55%, transparent);
+        background: color-mix(in srgb, var(--bg) 70%, transparent);
+        color: var(--fg);
+        font-weight: 600;
+        text-decoration: none;
+        transition:
+          transform 0.15s,
+          border-color 0.15s;
+      }
+      .btns a:first-child {
+        background: var(--a);
+        border-color: var(--a);
+        color: #14110a;
+      }
+      .btns a:hover,
+      .btns a:focus-visible {
+        transform: translateY(-2px);
+        border-color: var(--b);
+        outline: none;
+      }
+      .eq {
+        margin: 16px 0 0;
+        max-width: 34rem;
+        font-size: 0.8rem;
+        line-height: 1.5;
+        color: var(--b);
+        text-shadow:
+          0 1px 10px var(--bg),
+          0 0 3px var(--bg);
+      }
+      .hint {
+        margin: 22px 0 0;
+        font-size: 0.78rem;
+        color: var(--muted);
+        opacity: 0.9;
+        text-shadow:
+          0 1px 10px var(--bg),
+          0 0 3px var(--bg);
+      }
+      @media (min-aspect-ratio: 11/10) {
+        main::before {
+          display: block;
+        }
+      }
+      @media (max-aspect-ratio: 11/10) {
+        main {
+          justify-content: flex-end;
+          background: linear-gradient(
+            to top,
+            color-mix(in srgb, var(--bg) 94%, transparent) 50%,
+            transparent
+          );
+        }
+        .lead {
+          min-height: 7.2em;
+        }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .lead,
+        .btns a {
+          transition: none;
+        }
+        .code {
+          animation: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <canvas id="scene" aria-hidden="true"></canvas>
+    <main>
+      <p class="term mono"><b>$</b> <span id="cmd"></span></p>
+      <p class="err mono" id="err"></p>
+      <p class="code mono">404</p>
+      <h1 id="title"></h1>
+      <p class="lead" id="lead" aria-live="polite"></p>
+      <nav class="btns" id="btns" aria-label="Para onde ir"></nav>
+      <p class="eq mono" id="eq"></p>
+      <p class="hint mono" id="hint"></p>
+    </main>
+    <script>
+      'use strict';
+      /* ---------- configuração por site ---------- */
+      const SITES = {
+        main: {
+          icon: '/assets/favicon.svg',
+          colors: { bg: '#0a0d1c', a: '#f5c542', b: '#5eead4', c: '#818cf8' },
+          links: [
+            ['Ir para o início', 'Go home', '/'],
+            ['Abrir o BrUMaRe', 'Open BrUMaRe', '/brumare/'],
+            ['Ver os repositórios', 'Browse repositories', 'https://github.com/brunohdmacedo'],
+          ],
+        },
+        brumare: {
+          icon: '/brumare/assets/brumare-mark-pequeno.svg',
+          colors: { bg: '#0b0a1f', a: '#c084fc', b: '#5eead4', c: '#fbbf24' },
+          links: [
+            ['Voltar ao BrUMaRe', 'Back to BrUMaRe', '/brumare/'],
+            ['Ir para o início', 'Go home', '/'],
+            ['Ver os repositórios', 'Browse repositories', 'https://github.com/brunohdmacedo'],
+          ],
+        },
+        engfisica: {
+          icon: '/engfisica/icons/icon-192.png',
+          colors: { bg: '#080d1a', a: '#38bdf8', b: '#5eead4', c: '#818cf8' },
+          links: [
+            ['Voltar ao EngFísica Brasil', 'Back to EngFísica Brasil', '/engfisica/'],
+            ['Ir para o início', 'Go home', '/'],
+            ['Ver no GitHub', 'View on GitHub', 'https://github.com/brunohdmacedo/engfisica'],
+          ],
+        },
+        capivatex: {
+          icon: '/capivatex/logo.svg',
+          colors: { bg: '#070b14', a: '#fbbf24', b: '#5eead4', c: '#818cf8' },
+          links: [
+            ['Ir para o CapivaTeX', 'Go to CapivaTeX', '/capivatex/'],
+            ['Baixar o app', 'Download the app', '/capivatex/#baixar'],
+            ['Ver no GitHub', 'View on GitHub', 'https://github.com/brunohdmacedo/capivatex'],
+          ],
+        },
+      };
+      const TEXT = {
+        pt: {
+          title: ['Esta página', 'não existe'],
+          leads: [
+            'O pacote de onda bateu na barreira e voltou: este endereço não leva a nenhuma página.',
+            'Esta página estava em superposição: existia e não existia até você tentar abri-la. Ao observar, ela colapsou em 404.',
+            'Viajei no tempo para buscá-la e só encontrei um buraco negro. Ela pode ter mudado de lugar.',
+            'Um fóton passou pela fenda dupla e escolheu página nenhuma. A interferência fez o resto.',
+            'Passou do horizonte de eventos: daqui, nem a luz (nem o link) consegue voltar.',
+          ],
+          eq: 'Navier–Stokes: ρ(∂u/∂t + u·∇u) = −∇p + μ∇²u. O gás em volta do buraco negro é simulado ao vivo; mexa o mouse para agitá-lo.',
+          hint: 'Clique no cenário para abrir um portal · mexa o mouse para curvar o espaço · clique na caixa para observar o gato',
+          alive: 'VIVO',
+          dead: 'MORTO',
+        },
+        en: {
+          title: ['This page', 'does not exist'],
+          leads: [
+            'The wave packet hit the barrier and bounced back: this address leads to no page.',
+            'This page was in superposition: it existed and did not exist until you tried to open it. Observed, it collapsed into 404.',
+            'I travelled through time to fetch it and found only a black hole. It may have moved.',
+            'A photon went through the double slit and chose no page at all. Interference did the rest.',
+            'Past the event horizon: from here not even light (or a link) can come back.',
+          ],
+          eq: 'Navier–Stokes: ρ(∂u/∂t + u·∇u) = −∇p + μ∇²u. The gas around the black hole is simulated live; move the mouse to stir it.',
+          hint: 'Click the scene to open a portal · move the mouse to bend space · click the box to observe the cat',
+          alive: 'ALIVE',
+          dead: 'DEAD',
+        },
+      };
+      const qs = new URLSearchParams(location.search);
+      const path = location.pathname.toLowerCase();
+      const siteKey =
+        qs.get('site') in SITES
+          ? qs.get('site')
+          : path.startsWith('/capivatex')
+            ? 'capivatex'
+            : path.startsWith('/brumare')
+              ? 'brumare'
+              : path.startsWith('/engfisica')
+                ? 'engfisica'
+                : 'main';
+      const site = SITES[siteKey];
+      const lang =
+        qs.get('lang') === 'en' || (!qs.get('lang') && !/^pt/i.test(navigator.language))
+          ? 'en'
+          : 'pt';
+      const T = TEXT[lang];
+      document.documentElement.lang = lang === 'en' ? 'en' : 'pt-BR';
+      document.title = lang === 'en' ? '404 · Page not found' : '404 · Página não encontrada';
+      const root = document.documentElement.style;
+      for (const [k, v] of Object.entries(site.colors)) root.setProperty('--' + k, v);
 
-</head>
-<body>
-<a class="pular" href="#conteudo">Pular para o conteúdo</a>
-<header class="topo" id="topo">
-  <div class="topo-in">
-    <a class="marca" href="index.html" aria-label="bruno.macedo, página inicial" translate="no">
-      <svg class="logo-m" viewBox="0 0 100 100" width="34" height="34" aria-hidden="true"><defs><linearGradient id="gl" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4FE3C1"/><stop offset="1" stop-color="#8B7CF6"/></linearGradient></defs><polygon points="50,5 89,27.5 89,72.5 50,95 11,72.5 11,27.5" fill="#0D1514" stroke="url(#gl)" stroke-width="4" stroke-linejoin="round"/><ellipse class="orb" cx="50" cy="50" rx="36" ry="12" fill="none" stroke="#4FE3C1" stroke-opacity=".35" stroke-width="1.6"/><polyline points="30,69 30,34 50,57 70,34 70,69" fill="none" stroke="url(#gl)" stroke-width="7.5" stroke-linecap="round" stroke-linejoin="round"><animate attributeName="points" dur="2.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" values="30,69 30,34 50,57 70,34 70,69;30,69 30,29 50,62 70,38 70,69;30,69 30,34 50,57 70,34 70,69;30,69 30,38 50,62 70,29 70,69;30,69 30,34 50,57 70,34 70,69"/></polyline><circle cx="50" cy="57" r="4.6" fill="#F5B544"><animate attributeName="cy" dur="2.8s" repeatCount="indefinite" calcMode="spline" keyTimes="0;.25;.5;.75;1" keySplines=".45 0 .55 1;.45 0 .55 1;.45 0 .55 1;.45 0 .55 1" values="57;62;57;62;57"/></circle></svg>
-      <span>bruno<b>.macedo</b><i class="cur">_</i></span>
-    </a>
-    <nav class="nav" id="nav" aria-label="Navegação principal">
-      <a class="mi" href="index.html" style="--mc:#2dd4bf"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/></svg>Início</a>
-      <a class="mi" href="sobre.html" style="--mc:#60a5fa"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/></svg>Sobre</a>
-      <a class="mi" href="pesquisa.html" style="--mc:#a78bfa"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.4"/></svg>Pesquisa</a>
-      <a class="mi" href="laboratorio.html" style="--mc:#34d399"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3h6M10 3v6L4.6 18.8A1.5 1.5 0 0 0 5.9 21h12.2a1.5 1.5 0 0 0 1.3-2.2L14 9V3"/><path d="M7.2 15h9.6"/></svg>Laboratório</a>
-      <a class="mi" href="/brumare/" style="--mc:#9A6BFF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 8c3 4 6 4 9 0s6-4 9 0"/><path d="M3 17c3-4 6-4 9 0s6 4 9 0"/></svg><span class="mb" translate="no"><span class="mb-br">Br</span><span class="mb-um">UM</span><span class="mb-a">a</span><span class="mb-re">Re</span></span></a>
-      <a class="mi" href="/brumare/tutorial.html" style="--mc:#fbbf24"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></svg>Tutorial</a>
-      <a class="mi" href="trajetoria.html" style="--mc:#f472b6"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"/></svg>Trajetória</a>
-      <a class="mi" href="producao.html" style="--mc:#fb923c"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/></svg>Produção</a>
-      <a class="mi" href="github.html" style="--mc:#94a3b8"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub</a>
-      <a class="mi" href="contato.html" style="--mc:#f87171"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Contato</a>
-    </nav>
-    <div class="ferramentas">
-      <label class="idioma"><span class="vh">Idioma</span><select id="idioma" aria-label="Idioma"><option value="pt">PT</option><option value="en">EN</option><option value="es">ES</option></select></label>
-      <button class="icone" id="tema" type="button" aria-label="Alternar tema claro e escuro"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="currentColor"/><g stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6"/></g></svg></button>
-      <button class="icone menu" id="menu" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav"><span></span><span></span></button>
-    </div>
-  </div>
-</header>
-<main id="conteudo" tabindex="-1" data-pagina="erro">
-<section class="p404" aria-labelledby="t404">
-  <canvas id="onda404" aria-hidden="true"></canvas>
-  <div class="envelope p404-in">
-    <div class="term p404-term">
-      <p class="lin"><span class="ps" aria-hidden="true">$</span><span class="cmd" translate="no">cd <span id="caminho404">/</span></span></p>
-      <p class="p404-erro" translate="no">bash: cd: <span id="caminho404b">/</span>: No such file or directory</p>
-    </div>
-    <h1 id="t404"><span class="p404-num" translate="no">404</span>Esta página não existe</h1>
-    <p class="p404-lead">O pacote de onda bateu na barreira e voltou: este endereço não leva a nenhuma página. Ele pode ter mudado de lugar. O BrUMaRe agora fica em /brumare/ e as seções da página antiga viraram páginas próprias.</p>
-    <p class="p404-sug" id="sugestao404" hidden>Você quis dizer <a id="sugLink404" href="/"></a>?</p>
-    <div class="botoes"><a class="botao" href="/">Ir para o início</a><a class="botao vazado" href="/brumare/">Abrir o BrUMaRe</a><a class="botao vazado" href="/github.html">Ver os repositórios</a></div>
-    <nav class="p404-mapa" aria-label="Todas as páginas">
-      <a href="/">Início</a><a href="/sobre.html">Sobre</a><a href="/pesquisa.html">Pesquisa</a><a href="/laboratorio.html">Laboratório</a><a href="/software.html">Software</a><a href="/trajetoria.html">Trajetória</a><a href="/producao.html">Produção</a><a href="/github.html">GitHub</a><a href="/contato.html">Contato</a><a href="/brumare/tutorial.html">Tutorial do BrUMaRe</a>
-    </nav>
-  </div>
-</section>
+      const $ = (id) => document.getElementById(id);
+      $('ico').href = site.icon;
+      const shownPath = location.pathname + location.search;
+      $('cmd').textContent = 'cd ' + shownPath;
+      $('err').textContent = 'bash: cd: ' + shownPath + ': No such file or directory';
+      $('title').innerHTML = '';
+      $('title').append(T.title[0], document.createElement('br'), T.title[1]);
+      $('hint').textContent = T.hint;
+      $('eq').textContent = T.eq;
+      for (const [pt, en, href] of site.links) {
+        const a = document.createElement('a');
+        a.href = href;
+        a.textContent = lang === 'en' ? en : pt;
+        $('btns').append(a);
+      }
+      const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+      let leadIx = 0;
+      const lead = $('lead');
+      lead.textContent = T.leads[0];
+      const nextLead = () => {
+        lead.classList.add('out');
+        setTimeout(() => {
+          leadIx = (leadIx + 1) % T.leads.length;
+          lead.textContent = T.leads[leadIx];
+          lead.classList.remove('out');
+        }, 350);
+      };
+      lead.addEventListener('click', nextLead);
+      if (!reduce) setInterval(nextLead, 7000);
 
-</main>
-<footer class="rodape">
-  <div class="rodape-in">
-    <div class="rodape-col">
-      <p class="rodape-nome"><img class="avatar-rodape" src="https://avatars.githubusercontent.com/u/16247638?v=4&s=96" alt="" width="40" height="40" loading="lazy" referrerpolicy="no-referrer" onerror="this.remove()">Bruno H. D. Macedo</p>
-      <p>Engenharia Física e mestrado em Física Aplicada · PPGFISA · Universidade Federal da Integração Latino-Americana - UNILA · Foz do Iguaçu, Brasil</p>
-      <p class="rodape-links"><a href="mailto:brunohdmacedo@gmail.com">brunohdmacedo@gmail.com</a><a href="http://lattes.cnpq.br/7842985016416991" rel="noopener" target="_blank">Lattes</a><a href="https://orcid.org/0000-0002-8152-0950" rel="noopener" target="_blank">ORCID</a><a href="https://scholar.google.com/citations?user=zl-LdTMAAAAJ&amp;hl=pt-BR" rel="noopener" target="_blank">Google Scholar</a><a href="https://bit.ly/47dlUt0" rel="noopener" target="_blank">GitHub</a></p>
-    </div>
-    <blockquote class="latim" lang="la">«Scientia, bonum commune generis humani, ab hominibus nata est ut universam naturam describeret: quod ab omnibus creatur, omnibus reddendum est. Docere est liberare; discere ius est, non privilegium. Ab unoquoque secundum facultates suas, unicuique secundum necessitates suas — sic et scientia.» <cite>— Bruno H. D. Macedo</cite></blockquote>
-    <p class="rodape-pe">BrUMaRe é um software livre e seu uso deve ser citado: desenvolvimento por Macedo, B. H. D., dissertação de mestrado em Física Aplicada (PPGFISA/UNILA). Agradecimento a Benedet, R. O. — sem ela, isso nunca teria acontecido. <span class="ano">© <span id="ano">2026</span> Bruno H. D. Macedo</span> <a class="rodape-log" href="log.html">Histórico de melhorias do site</a></p>
-  </div>
-</footer>
-<script defer src="assets/js/i18n.js"></script>
-<script defer src="assets/js/site.js"></script>
-<script defer src="assets/js/terminal.js"></script>
-<script defer src="assets/js/campo.js"></script>
-<script defer src="assets/js/cristal.js"></script>
-<script defer src="assets/js/lab.js"></script>
-<script defer src="assets/js/github.js"></script>
-<script defer src="assets/js/log.js"></script>
-<script defer src="assets/js/erro.js"></script>
-</body>
+      /* ---------- cena em pixel art ---------- */
+      const cv = $('scene');
+      const g = cv.getContext('2d');
+      const hex = (h) => h;
+      let W = 0,
+        H = 0,
+        P = 4;
+      const mouse = { x: -999, y: -999 };
+      const stars = [];
+      const sparks = [];
+      const bins = new Array(56).fill(0);
+      const portal = { x: 0, y: 0, open: 1 };
+      const hole = { x: 0, y: 0, R: 12 };
+      const cat = { x: 0, y: 0, state: 'sup', until: 0 };
+      let wide = true;
+      let t = 0;
+
+      // fonte 3x5
+      const GL = {};
+      const def = (ch, rows) => (GL[ch] = rows.split('/'));
+      def('0', '111/101/101/101/111');
+      def('1', '010/110/010/010/111');
+      def('2', '111/001/111/100/111');
+      def('3', '111/001/111/001/111');
+      def('4', '101/101/111/001/001');
+      def('5', '111/100/111/001/111');
+      def('6', '111/100/111/101/111');
+      def('7', '111/001/010/010/010');
+      def('8', '111/101/111/101/111');
+      def('9', '111/101/111/001/111');
+      def('A', '010/101/111/101/101');
+      def('C', '111/100/100/100/111');
+      def('D', '110/101/101/101/110');
+      def('E', '111/100/110/100/111');
+      def('F', '111/100/110/100/100');
+      def('H', '101/101/111/101/101');
+      def('I', '111/010/010/010/111');
+      def('L', '100/100/100/100/111');
+      def('M', '101/111/111/101/101');
+      def('O', '111/101/101/101/111');
+      def('P', '111/101/111/100/100');
+      def('R', '110/101/110/101/101');
+      def('S', '111/100/111/001/111');
+      def('T', '111/010/010/010/010');
+      def('V', '101/101/101/101/010');
+      def('X', '101/101/010/101/101');
+      def('=', '000/111/000/111/000');
+      def('<', '001/010/100/010/001');
+      def('>', '100/010/001/010/100');
+      def('-', '000/000/111/000/000');
+      def('+', '000/010/111/010/000');
+      def('.', '000/000/000/000/010');
+      def('?', '111/001/011/000/010');
+      def('|', '010/010/010/010/010');
+      def('/', '001/001/010/100/100');
+      def(' ', '000/000/000/000/000');
+
+      const px = (x, y, c, w = 1, h = 1) => {
+        g.fillStyle = c;
+        g.fillRect(Math.round(x), Math.round(y), w, h);
+      };
+      const text = (s, x, y, c) => {
+        let cx = Math.round(x);
+        for (const ch of s) {
+          const gl = GL[ch] || GL['?'];
+          for (let j = 0; j < 5; j++)
+            for (let i = 0; i < 3; i++) if (gl[j][i] === '1') px(cx + i, y + j, c);
+          cx += 4;
+        }
+      };
+      const textW = (s) => s.length * 4 - 1;
+
+      // sprites (originais): '.' = transparente
+      const SPR = {
+        capy: {
+          pal: {
+            r: '#e23d4f',
+            b: '#a8743f',
+            d: '#6b4423',
+            l: '#d9b27c',
+            k: '#10131f',
+            n: '#2a1c10',
+          },
+          rows: [
+            '................',
+            '...........dd...',
+            'rr.....bbbbbbb..',
+            'rrrr.bbbbbbkbbl.',
+            'rrrrrbbbbbbbbll.',
+            '.rrrrbbbbbbbblln',
+            '.rrrbbbbbbbbbbl.',
+            '..rr.bbbbbbbbb..',
+            '.....bbbbbbbb...',
+            '.....dd..dd.....',
+            '.....dd..dd.....',
+          ],
+        },
+        armor: {
+          pal: { r: '#d6313f', y: '#f5c542', w: '#e8f7ff', c: '#7df9ff' },
+          rows: [
+            '....rrrr....',
+            '...rrrrrr...',
+            '...ryyyyr...',
+            '...rwyywr...',
+            '...ryyyyr...',
+            '....rrrr....',
+            '..rrrccrrr..',
+            '.yrrrccrrry.',
+            '.yrrrrrrrry.',
+            '.y.yrrrry.y.',
+            '...rr..rr...',
+            '...rr..rr...',
+            '..yyy..yyy..',
+            '..yyy..yyy..',
+          ],
+        },
+        astro: {
+          pal: { w: '#e8eef8', b: '#1b2a4a', c: '#5eead4', r: '#f87171', g: '#8a94a8' },
+          rows: [
+            '...wwww...',
+            '..wwwwww..',
+            '..wbbbbw..',
+            '..wbccbw..',
+            '..wwwwww..',
+            '.wwwwwwww.',
+            'ww.wrrw.ww',
+            'ww.wwww.ww',
+            '.w.wwww.w.',
+            '...ww.ww..',
+            '...ww.ww..',
+            '..gg..gg..',
+          ],
+        },
+        box: {
+          pal: { w: '#8a5a2b', d: '#5e3b1b', l: '#b07a40' },
+          rows: [
+            'llllllllllllllll',
+            'wwwwwwwwwwwwwwww',
+            'wddddddddddddddw',
+            'wddddddddddddddw',
+            'wddddddddddddddw',
+            'wwwwwwwwwwwwwwww',
+          ],
+        },
+        catA: {
+          pal: { o: '#f59e0b', k: '#10131f', p: '#fda4af' },
+          rows: ['o.o..o.o', 'oooooooo', 'okoooako'.replace('a', 'o'), 'ooopppoo', '.oooooo.'],
+        },
+        catD: {
+          pal: { o: '#9ca3af', k: '#10131f', p: '#fda4af' },
+          rows: [
+            'o.o..o.o',
+            'oooooooo',
+            'kokookok'.replace('kokookok', 'xoxooxox').replace(/x/g, 'k'),
+            'ooopppoo',
+            '.oooooo.',
+          ],
+        },
+      };
+      const spr = (s, x, y, o = {}) => {
+        const { sx = 1, sy = 1, flip = false, a = 1 } = o;
+        const rows = s.rows;
+        const w = rows[0].length;
+        g.globalAlpha = a;
+        for (let j = 0; j < rows.length; j++)
+          for (let i = 0; i < w; i++) {
+            const ch = rows[j][flip ? w - 1 - i : i];
+            if (ch === '.') continue;
+            const c = s.pal[ch];
+            if (!c) continue;
+            g.fillStyle = c;
+            g.fillRect(
+              Math.round(x + i * sx),
+              Math.round(y + j * sy),
+              Math.ceil(sx),
+              Math.ceil(sy),
+            );
+          }
+        g.globalAlpha = 1;
+      };
+
+      const burst = (x, y, n, cols) => {
+        for (let i = 0; i < n; i++) {
+          const an = Math.random() * 6.283;
+          const sp = 8 + Math.random() * 30;
+          sparks.push({
+            x,
+            y,
+            vx: Math.cos(an) * sp,
+            vy: Math.sin(an) * sp,
+            life: 0.6 + Math.random() * 0.8,
+            col: cols[i % cols.length],
+          });
+        }
+      };
+
+      /* ---------- fluido: Navier–Stokes incompressível (fluidos estáveis, Stam) ---------- */
+      const BAY = [0, 8, 2, 10, 12, 4, 14, 6, 3, 11, 1, 9, 15, 7, 13, 5].map((v) => (v + 0.5) / 16);
+      const rgb = (h) => [
+        parseInt(h.slice(1, 3), 16),
+        parseInt(h.slice(3, 5), 16),
+        parseInt(h.slice(5, 7), 16),
+      ];
+      const mixc = (a, b, k) => a.map((v, i) => Math.round(v + (b[i] - v) * k));
+      const F = { cell: 3, nx: 0, ny: 0, t: 0, pal: [] };
+      F.init = () => {
+        const c = F.cell;
+        F.nx = Math.max(24, Math.ceil(W / c));
+        F.ny = Math.max(16, Math.ceil(H / c));
+        const n = F.nx * F.ny;
+        for (const k of ['u', 'v', 'u0', 'v0', 'd', 'd0', 'pr', 'dv']) F[k] = new Float32Array(n);
+        F.solid = new Uint8Array(n);
+        const hx = hole.x / c,
+          hy = hole.y / c;
+        F.hx = hx;
+        F.hy = hy;
+        F.hr = (hole.R * 0.95) / c;
+        for (let j = 0; j < F.ny; j++)
+          for (let i = 0; i < F.nx; i++)
+            F.solid[j * F.nx + i] = Math.hypot(i + 0.5 - hx, j + 0.5 - hy) < F.hr ? 1 : 0;
+        F.img = g.createImageData(W, H);
+        const bg = rgb(site.colors.bg);
+        F.pal = [
+          bg,
+          mixc(bg, rgb(site.colors.c), 0.34),
+          mixc(bg, rgb(site.colors.c), 0.55),
+          mixc(bg, rgb(site.colors.b), 0.6),
+          mixc(bg, [255, 255, 255], 0.62),
+        ];
+      };
+      F.advect = (dst, src, uu, vv, dt) => {
+        const { nx, ny, solid } = F;
+        for (let j = 0; j < ny; j++)
+          for (let i = 0; i < nx; i++) {
+            const k = j * nx + i;
+            if (solid[k]) {
+              dst[k] = 0;
+              continue;
+            }
+            const x = Math.min(nx - 1.001, Math.max(0, i - dt * uu[k]));
+            const y = Math.min(ny - 1.001, Math.max(0, j - dt * vv[k]));
+            const i0 = x | 0,
+              j0 = y | 0,
+              sx = x - i0,
+              sy = y - j0,
+              b = j0 * nx + i0;
+            dst[k] =
+              (src[b] * (1 - sx) + src[b + 1] * sx) * (1 - sy) +
+              (src[b + nx] * (1 - sx) + src[b + nx + 1] * sx) * sy;
+          }
+      };
+      F.project = () => {
+        const { nx, ny, u, v, pr, dv, solid } = F;
+        for (let j = 0; j < ny; j++)
+          for (let i = 0; i < nx; i++) {
+            const k = j * nx + i;
+            if (solid[k]) {
+              dv[k] = 0;
+              continue;
+            }
+            const ul = i > 0 ? u[k - 1] : u[k],
+              ur = i < nx - 1 ? u[k + 1] : u[k];
+            const vd = j > 0 ? v[k - nx] : v[k],
+              vu = j < ny - 1 ? v[k + nx] : v[k];
+            dv[k] = -0.5 * (ur - ul + vu - vd);
+          }
+        pr.fill(0);
+        const P = (k, i, j, di, dj) => {
+          const ii = i + di,
+            jj = j + dj;
+          if (ii < 0 || jj < 0 || jj >= ny) return pr[k];
+          if (ii >= nx) return 0; // saída livre à direita
+          const q = jj * nx + ii;
+          return solid[q] ? pr[k] : pr[q];
+        };
+        for (let it = 0; it < 14; it++)
+          for (let j = 0; j < ny; j++)
+            for (let i = 0; i < nx; i++) {
+              const k = j * nx + i;
+              if (solid[k]) continue;
+              pr[k] =
+                (dv[k] +
+                  P(k, i, j, -1, 0) +
+                  P(k, i, j, 1, 0) +
+                  P(k, i, j, 0, -1) +
+                  P(k, i, j, 0, 1)) /
+                4;
+            }
+        for (let j = 0; j < ny; j++)
+          for (let i = 0; i < nx; i++) {
+            const k = j * nx + i;
+            if (solid[k]) {
+              u[k] = v[k] = 0;
+              continue;
+            }
+            u[k] -= 0.5 * (P(k, i, j, 1, 0) - P(k, i, j, -1, 0));
+            v[k] -= 0.5 * (P(k, i, j, 0, 1) - P(k, i, j, 0, -1));
+          }
+      };
+      F.step = (dt) => {
+        dt = Math.min(dt, 0.033);
+        F.t += dt;
+        const { nx, ny, u, v, d, solid } = F;
+        // entrada de gás pela esquerda, em faixas
+        for (let j = 0; j < ny; j++)
+          for (let i = 0; i < 3; i++) {
+            const k = j * nx + i;
+            u[k] = 20;
+            v[k] = 2.4 * Math.sin(F.t * 1.7 + j * 0.15);
+            d[k] = Math.max(
+              0,
+              0.4 + 0.45 * Math.sin(j * 0.42 + F.t * 0.9) + 0.2 * Math.sin(j * 1.1 - F.t * 1.6),
+            );
+          }
+        // gravidade do buraco negro com arrasto de rotação (efeito Lense–Thirring, de brincadeira)
+        for (let j = 1; j < ny - 1; j++)
+          for (let i = 1; i < nx - 1; i++) {
+            const k = j * nx + i;
+            if (solid[k]) continue;
+            const dx = F.hx - i,
+              dy = F.hy - j,
+              r = Math.hypot(dx, dy) + 0.5;
+            if (r > F.hr * 7) continue;
+            const a = (16 * F.hr) / r;
+            u[k] += dt * a * (dx / r + 0.8 * (-dy / r));
+            v[k] += dt * a * (dy / r + 0.8 * (dx / r));
+          }
+        // confinamento de vorticidade: mantém os redemoinhos vivos
+        const w = F.dv;
+        for (let j = 1; j < ny - 1; j++)
+          for (let i = 1; i < nx - 1; i++) {
+            const k = j * nx + i;
+            w[k] = 0.5 * (v[k + 1] - v[k - 1] - (u[k + nx] - u[k - nx]));
+          }
+        for (let j = 2; j < ny - 2; j++)
+          for (let i = 2; i < nx - 2; i++) {
+            const k = j * nx + i;
+            if (solid[k]) continue;
+            const gx = 0.5 * (Math.abs(w[k + 1]) - Math.abs(w[k - 1]));
+            const gy = 0.5 * (Math.abs(w[k + nx]) - Math.abs(w[k - nx]));
+            const m = Math.hypot(gx, gy) + 1e-5;
+            u[k] += dt * 0.9 * (gy / m) * w[k];
+            v[k] -= dt * 0.9 * (gx / m) * w[k];
+          }
+        for (let k = 0; k < u.length; k++) {
+          const sp = Math.hypot(u[k], v[k]);
+          if (sp > 45) {
+            u[k] *= 45 / sp;
+            v[k] *= 45 / sp;
+          }
+          u[k] *= 0.9992;
+          v[k] *= 0.9992;
+        }
+        F.u0.set(u);
+        F.v0.set(v);
+        F.advect(u, F.u0, F.u0, F.v0, dt);
+        F.advect(v, F.v0, F.u0, F.v0, dt);
+        F.project();
+        F.d0.set(d);
+        F.advect(d, F.d0, u, v, dt);
+        for (let k = 0; k < d.length; k++) d[k] = Math.min(1.4, d[k] * 0.9988);
+      };
+      F.splat = (x, y, dx, dy, puff) => {
+        const { nx, ny, u, v, d, cell: c } = F;
+        const ci = x / c,
+          cj = y / c;
+        for (let j = Math.max(0, (cj - 5) | 0); j < Math.min(ny, cj + 6); j++)
+          for (let i = Math.max(0, (ci - 5) | 0); i < Math.min(nx, ci + 6); i++) {
+            const k = j * nx + i;
+            if (F.solid[k]) continue;
+            const wgt = Math.exp(-((i - ci) ** 2 + (j - cj) ** 2) / 5);
+            u[k] += (dx / c) * 4 * wgt;
+            v[k] += (dy / c) * 4 * wgt;
+            d[k] = Math.min(1.4, d[k] + (puff ? 1 : 0.35) * wgt);
+          }
+      };
+      F.render = () => {
+        const data = F.img.data,
+          { nx, ny, d, cell: c, pal } = F;
+        for (let y = 0; y < H; y++) {
+          const fy = Math.min(ny - 1.001, Math.max(0, (y + 0.5) / c - 0.5));
+          const j0 = fy | 0,
+            ty = fy - j0;
+          for (let x = 0; x < W; x++) {
+            const fx = Math.min(nx - 1.001, Math.max(0, (x + 0.5) / c - 0.5));
+            const i0 = fx | 0,
+              tx = fx - i0,
+              b = j0 * nx + i0;
+            const val =
+              (d[b] * (1 - tx) + d[b + 1] * tx) * (1 - ty) +
+              (d[b + nx] * (1 - tx) + d[b + nx + 1] * tx) * ty;
+            const s = val * (0.22 + 0.78 * (x / W)) * 3.8;
+            const idx = s < 0.05 ? 0 : Math.min(4, (s + BAY[(y & 3) * 4 + (x & 3)] - 0.001) | 0);
+            const col = pal[idx],
+              o = (y * W + x) * 4;
+            data[o] = col[0];
+            data[o + 1] = col[1];
+            data[o + 2] = col[2];
+            data[o + 3] = 255;
+          }
+        }
+      };
+
+      /* ---------- naves ---------- */
+      const rect = (x, y, w, h, c) => px(x, y, c, w, h);
+      function iss(x, y) {
+        rect(x + 2, y + 7, 30, 1, '#8b94a8');
+        for (const [cx, cy] of [
+          [0, 0],
+          [5, 0],
+          [25, 0],
+          [30, 0],
+          [0, 9],
+          [5, 9],
+          [25, 9],
+          [30, 9],
+        ]) {
+          rect(x + cx, y + cy, 4, 6, '#2563eb');
+          rect(x + cx + 1, y + cy, 1, 6, '#60a5fa');
+          rect(x + cx + 3, y + cy, 1, 6, '#60a5fa');
+          rect(x + cx, y + cy + 2, 4, 1, '#1e3a8a');
+          rect(x + cx, y + cy + 4, 4, 1, '#1e3a8a');
+          rect(x + cx, y + (cy === 0 ? 0 : 5), 4, 1, '#f5c542');
+        }
+        rect(x + 12, y + 5, 10, 5, '#e8eef8');
+        rect(x + 12, y + 9, 10, 1, '#aab4c8');
+        rect(x + 10, y + 6, 3, 3, '#cfd6e4');
+        rect(x + 22, y + 6, 3, 3, '#cfd6e4');
+        rect(x + 16, y + 3, 3, 2, '#f5c542');
+        rect(x + 19, y + 1, 3, 4, '#fb923c');
+        rect(x + 14, y + 10, 2, 2, '#7df9ff');
+        if (Math.floor(t * 2) % 2) px(x + 17, y + 6, '#ff5252');
+      }
+      SPR.rocket = {
+        pal: { r: '#f87171', w: '#e5e7eb', g: '#6b7280', c: '#7df9ff', k: '#f5c542' },
+        rows: [
+          '..rr.wwwwwwwwwwww...',
+          '.rrrwwwwwwwwwwwwww..',
+          'rrrrwcwwwwggwwwwwww.',
+          'rrrrwwwwwwwwwwwwwwwk',
+          'rrrrwwwwwwwwwwwwwww.',
+          '.rrrwwwwwwwwwwwwww..',
+          '..rr.wwwwwwwwwwww...',
+        ],
+      };
+      SPR.sat = {
+        pal: { b: '#2563eb', B: '#60a5fa', y: '#f5c542', w: '#e8eef8', g: '#6b7280', c: '#7df9ff' },
+        rows: [
+          'bBbB..yy..BbBb',
+          'bBbB.wwww.BbBb',
+          'bBbBgwwwwgBbBb',
+          'bBbB.wwww.BbBb',
+          'bBbB..cc..BbBb',
+        ],
+      };
+      function traffic() {
+        const issX = ((t * 9 + W * 0.3) % (W + 80)) - 40;
+        const issY = H * (wide ? 0.12 : 0.33) + Math.sin(t * 0.25) * 3;
+        iss(issX, issY);
+        if (Math.floor(t * 1.5) % 2) text('ISS', issX + 13, issY - 7, '#9aa5c6');
+        const satX = ((t * 4 + W * 0.7) % (W + 40)) - 20;
+        spr(SPR.sat, satX, H * (wide ? 0.05 : 0.27) + Math.sin(t * 0.7) * 1.5);
+        const rx = ((t * 24 + W * 0.1) % (W + 90)) - 40;
+        const ry = H * (wide ? 0.3 : 0.5) + Math.sin(t * 0.6) * 4;
+        spr(SPR.rocket, rx, ry);
+        const fl = 3 + (Math.floor(t * 24) % 3);
+        rect(rx - fl, ry + 2, fl, 3, '#fb923c');
+        rect(rx - fl + 1, ry + 3, Math.max(1, fl - 2), 1, '#fff6d6');
+        if (!reduce && Math.random() < 0.7)
+          sparks.push({
+            x: rx - fl,
+            y: ry + 3 + Math.random() * 2 - 1,
+            vx: -18 - Math.random() * 10,
+            vy: (Math.random() - 0.5) * 6,
+            life: 0.6,
+            col: Math.random() < 0.5 ? '#ffd166' : '#fb923c',
+          });
+        // cometa
+        const k = (t % 12) / 12;
+        if (k < 0.22) {
+          const q = k / 0.22,
+            cx = W * (1.05 - q * 1.2),
+            cy = H * (0.04 + q * 0.4);
+          for (let i = 0; i < 26; i++) {
+            g.globalAlpha = (1 - i / 26) * 0.9;
+            px(
+              cx + i * 1.7,
+              cy - i * 0.62,
+              i < 2 ? '#ffffff' : i < 10 ? site.colors.b : site.colors.c,
+            );
+          }
+          g.globalAlpha = 1;
+        }
+      }
+
+      function layout() {
+        const iw = innerWidth;
+        const ih = innerHeight;
+        P = Math.max(3, Math.round(Math.min(iw / 300, ih / 170)));
+        W = Math.ceil(iw / P);
+        H = Math.ceil(ih / P);
+        cv.width = W;
+        cv.height = H;
+        cv.style.width = W * P + 'px';
+        cv.style.height = H * P + 'px';
+        wide = iw / ih > 1.1;
+        if (wide) {
+          hole.x = W * 0.72;
+          hole.y = H * 0.4;
+          hole.R = Math.round(Math.min(W, H) * 0.085);
+          portal.x = W * 0.62;
+          portal.y = H * 0.74;
+          cat.x = W * 0.88;
+          cat.y = H * 0.84;
+        } else {
+          hole.x = W * 0.55;
+          hole.y = H * 0.2;
+          hole.R = Math.round(Math.min(W, H) * 0.1);
+          portal.x = W * 0.17;
+          portal.y = H * 0.36;
+          cat.x = W * 0.8;
+          cat.y = H * 0.4;
+        }
+        F.init();
+        for (let k = 0; k < (reduce ? 240 : 90); k++) F.step(1 / 30);
+        stars.length = 0;
+        for (let i = 0; i < Math.round((W * H) / 150); i++) respawn({}, true);
+        draw();
+      }
+      function respawn(s, anywhere) {
+        s.x = anywhere ? Math.random() * W : W + 2;
+        s.y = Math.random() * H;
+        s.z = 0.3 + Math.random() * 0.9;
+        s.p = Math.random() * 6.283;
+        if (!stars.includes(s)) stars.push(s);
+      }
+
+      function grid() {
+        // espaço-tempo curvado pelo buraco negro
+        g.globalAlpha = 0.07;
+        for (let gx = 0; gx < W + 12; gx += 12) {
+          for (let y = 0; y < H; y += 2) {
+            let x = gx;
+            const dx = hole.x - x;
+            const dy = hole.y - y;
+            const d2 = dx * dx + dy * dy + 40;
+            const pull = Math.min(1, (hole.R * hole.R * 26) / d2) * 0.55;
+            x += dx * pull;
+            px(x, y + dy * pull * 0.15, site.colors.c);
+          }
+        }
+        for (let gy = 0; gy < H + 12; gy += 12) {
+          for (let x = 0; x < W; x += 2) {
+            let y = gy;
+            const dx = hole.x - x;
+            const dy = hole.y - y;
+            const d2 = dx * dx + dy * dy + 40;
+            const pull = Math.min(1, (hole.R * hole.R * 26) / d2) * 0.55;
+            y += dy * pull;
+            px(x + dx * pull * 0.15, y, site.colors.c);
+          }
+        }
+        g.globalAlpha = 1;
+      }
+
+      const DISK = ['#5b1d0a', '#b8400f', '#f08a24', '#ffd166', '#fff6d6'];
+      function blackHole(front) {
+        const { x: cx, y: cy, R } = hole;
+        const lim = Math.ceil(R * 3.1);
+        for (let dy = -lim; dy <= lim; dy++)
+          for (let dx = -lim; dx <= lim; dx++) {
+            const r = Math.hypot(dx, dy);
+            const flat = Math.hypot(dx, dy * 3.4);
+            const ang = Math.atan2(dy * 3.4, dx);
+            let col = null;
+            const stripe = Math.sin(ang * 3 + flat * 0.55 - t * 3.2);
+            // disco de acreção (parte da frente passa à frente do buraco, a de trás atrás)
+            if (flat > R * 1.25 && flat < R * 3 && (dy >= 0 === front || r > R * 1.05)) {
+              if (dy >= 0 === front) {
+                let v = 0.5 + 0.5 * stripe - (flat - R * 1.25) / (R * 3.6) + (dx < 0 ? 0.28 : -0.1);
+                v = Math.max(0, Math.min(0.999, v));
+                if (v > 0.12) col = DISK[Math.floor(v * 5)];
+              }
+            }
+            // arco lenteado (luz da parte de trás do disco dobrada por cima e por baixo)
+            if (!front && r >= R && r < R * 1.55) {
+              const v = 0.55 + 0.45 * Math.sin(ang * 2 - t * 2.4) - (r - R) / (R * 0.8);
+              if (v > 0.15) col = DISK[Math.min(4, Math.floor(v * 5))];
+            }
+            if (!front && r < R) col = '#000000';
+            if (front && r >= R && r < R + 1.1) col = '#fff3c4'; // anel de fótons
+            if (col) px(cx + dx, cy + dy, col);
+          }
+      }
+
+      function atom(x, y) {
+        px(x, y, site.colors.a, 2, 2);
+        for (let k = 0; k < 3; k++) {
+          const tilt = (k * Math.PI) / 3;
+          const a = t * (1.6 + k * 0.4) + k * 2;
+          const ex = Math.cos(a) * 11;
+          const ey = Math.sin(a) * 4.2;
+          const rx = ex * Math.cos(tilt) - ey * Math.sin(tilt);
+          const ry = ex * Math.sin(tilt) + ey * Math.cos(tilt);
+          g.globalAlpha = 0.25;
+          for (let s = 0; s < 36; s++) {
+            const b = (s / 36) * 6.283;
+            const ox = Math.cos(b) * 11;
+            const oy = Math.sin(b) * 4.2;
+            px(
+              x + 1 + ox * Math.cos(tilt) - oy * Math.sin(tilt),
+              y + 1 + ox * Math.sin(tilt) + oy * Math.cos(tilt),
+              site.colors.b,
+            );
+          }
+          g.globalAlpha = 1;
+          px(x + rx, y + ry, '#ffffff', 2, 2);
+        }
+      }
+
+      function drawPortal(x, y, open) {
+        const r = 11 * open;
+        if (r < 1) return;
+        g.globalAlpha = 0.9;
+        for (let r2 = 0; r2 < r; r2++) {
+          for (let s = 0; s < 40; s++) {
+            const b = (s / 40) * 6.283;
+            if (r2 < r - 2) continue;
+            px(x + Math.cos(b) * r2, y + Math.sin(b) * r2 * 1.0, '#07080f');
+          }
+        }
+        for (let s = 0; s < 44; s++) {
+          const b = (s / 44) * 6.283 + t * 2.2;
+          const wob = Math.sin(b * 5 + t * 6) * 1.4;
+          const rr = r + wob;
+          const c = s % 3 === 0 ? '#ffd166' : s % 3 === 1 ? '#fb923c' : '#fff6d6';
+          px(x + Math.cos(b) * rr, y + Math.sin(b) * rr, c);
+          if (s % 4 === 0) px(x + Math.cos(b) * (rr + 2), y + Math.sin(b) * (rr + 2), '#f97316');
+        }
+        g.globalAlpha = 1;
+        // relógio que anda para trás
+        if (open > 0.6) {
+          for (let h = 0; h < 12; h++) {
+            const b = (h / 12) * 6.283;
+            px(x + Math.cos(b) * (r - 4), y + Math.sin(b) * (r - 4), '#5b6280');
+          }
+          const hand = (len, ang, c) => {
+            for (let k = 0; k < len; k++) px(x + Math.cos(ang) * k, y + Math.sin(ang) * k, c);
+          };
+          hand(r - 6, -t * 3.2, site.colors.b);
+          hand(r - 9, -t * 0.3, '#ffffff');
+        }
+      }
+
+      function slits() {
+        // experimento da fenda dupla: cada partícula cai em uma barra e a interferência aparece
+        const w = bins.length;
+        const x0 = Math.round(wide ? W * 0.54 : W * 0.1);
+        const y0 = Math.round(H - 5);
+        for (let n = 0; n < 2; n++) {
+          for (let tries = 0; tries < 20; tries++) {
+            const u = Math.random() * 2 - 1;
+            const p = Math.pow(Math.cos(u * 11), 2) * Math.exp(-u * u * 3.2);
+            if (Math.random() < p) {
+              const i = Math.min(w - 1, Math.floor(((u + 1) / 2) * w));
+              bins[i]++;
+              break;
+            }
+          }
+        }
+        const mx = Math.max(...bins, 1);
+        if (mx > 90) for (let i = 0; i < w; i++) bins[i] = Math.floor(bins[i] * 0.6);
+        for (let i = 0; i < w; i++) {
+          const h = Math.round((bins[i] / mx) * 16);
+          px(x0 + i, y0 - h, site.colors.b, 1, h);
+          if (h > 0) px(x0 + i, y0 - h, '#ffffff');
+        }
+        px(x0, y0 + 1, '#5b6280', w, 1);
+        text('PSI', x0, y0 - 22, '#9aa5c6');
+      }
+
+      function floaters() {
+        const items = wide
+          ? [
+              ['E=MC2', 0.56, 0.1, 0],
+              ['F=MA', 0.74, 0.58, 2],
+              ['T<0', 0.6, 0.55, 4],
+              ['H|PSI>', 0.86, 0.1, 1],
+            ]
+          : [
+              ['E=MC2', 0.12, 0.08, 0],
+              ['T<0', 0.45, 0.46, 4],
+            ];
+        for (const [s, fx, fy, ph] of items) {
+          const x = fx * W + Math.sin(t * 0.8 + ph) * 2;
+          const y = fy * H + Math.cos(t * 0.9 + ph) * 2;
+          text(s.replace('H|PSI>', 'H|PSI>'), x, y, ph % 2 ? site.colors.a : site.colors.b);
+        }
+      }
+
+      function drawCat() {
+        const bx = Math.round(cat.x - 8);
+        const by = Math.round(cat.y - 6);
+        let st = cat.state;
+        if (st === 'sup') st = Math.floor(t * 3) % 2 ? 'alive' : 'dead';
+        const ghost = cat.state === 'sup';
+        spr(st === 'alive' ? SPR.catA : SPR.catD, bx + 4, by - 4, { a: ghost ? 0.6 : 1 });
+        if (ghost) spr(st === 'alive' ? SPR.catD : SPR.catA, bx + 4, by - 4, { a: 0.35 });
+        spr(SPR.box, bx, by, {});
+        const label = cat.state === 'sup' ? '?' : st === 'alive' ? T.alive : T.dead;
+        text(
+          label,
+          cat.x - textW(label) / 2,
+          by + 8,
+          cat.state === 'sup' ? '#9aa5c6' : st === 'alive' ? '#86efac' : '#f87171',
+        );
+        if (cat.state !== 'sup' && t > cat.until) cat.state = 'sup';
+      }
+
+      // astronauta: flutua perto do portal, cai no buraco negro (espaguetificação) e volta pelo portal
+      const astro = { phase: 0, t0: 0, x: 0, y: 0, sx: 1, sy: 1 };
+      function updateAstro() {
+        const dt = t - astro.t0;
+        if (astro.phase === 0) {
+          astro.x = portal.x + 16 + Math.sin(t * 0.7) * 5;
+          astro.y = portal.y - 8 + Math.cos(t * 0.9) * 3;
+          astro.sx = astro.sy = 1;
+          if (dt > 6) {
+            astro.phase = 1;
+            astro.t0 = t;
+            astro.fx = astro.x;
+            astro.fy = astro.y;
+          }
+        } else if (astro.phase === 1) {
+          const k = Math.min(1, dt / 5.5);
+          const e = k * k;
+          const ang0 = Math.atan2(astro.fy - hole.y, astro.fx - hole.x);
+          const r0 = Math.hypot(astro.fx - hole.x, astro.fy - hole.y);
+          const ang = ang0 + e * 5;
+          const r = r0 * (1 - e) + hole.R * 0.6 * e;
+          astro.x = hole.x + Math.cos(ang) * r - 5;
+          astro.y = hole.y + Math.sin(ang) * r * 0.8 - 6;
+          astro.sx = Math.max(0.12, 1 - e * 0.9);
+          astro.sy = 1 + e * 3.2;
+          if (k >= 1) {
+            astro.phase = 2;
+            astro.t0 = t;
+            burst(hole.x, hole.y, 26, ['#fff6d6', '#ffd166', site.colors.a]);
+          }
+        } else {
+          astro.x = portal.x + 16;
+          astro.y = portal.y - 8;
+          astro.sx = astro.sy = Math.min(1, dt / 0.8);
+          portal.open = Math.min(1.25, 0.6 + dt * 2) * (dt > 1.4 ? 1 : 1);
+          if (dt > 0.8 && !astro.done) {
+            astro.done = true;
+            burst(portal.x, portal.y, 24, ['#ffd166', '#fb923c', '#ffffff']);
+          }
+          if (dt > 1.6) {
+            astro.phase = 0;
+            astro.t0 = t;
+            astro.done = false;
+            portal.open = 1;
+          }
+        }
+      }
+
+      function draw() {
+        F.render();
+        g.putImageData(F.img, 0, 0);
+        // estrelas
+        for (const s of stars) {
+          const tw = 0.55 + 0.45 * Math.sin(t * 2 + s.p);
+          g.globalAlpha = (0.3 + s.z * 0.5) * tw;
+          px(s.x, s.y, s.z > 1 ? '#ffffff' : s.z > 0.7 ? site.colors.b : '#9aa5c6');
+        }
+        g.globalAlpha = 1;
+        grid();
+        slits();
+        floaters();
+        traffic();
+        atom(wide ? W * 0.9 : W * 0.3, wide ? H * 0.64 : H * 0.15);
+
+        // órbita do capivara-herói (atrás e na frente do buraco negro)
+        const oa = t * 0.55;
+        const hx = hole.x + Math.cos(oa) * hole.R * 3.5 - 8;
+        const hy = hole.y + Math.sin(oa) * hole.R * 1.6 - 6;
+        const behind = Math.sin(oa) < 0;
+        const movingRight = -Math.sin(oa) > 0;
+        if (behind) spr(SPR.capy, hx, hy, { flip: !movingRight });
+        blackHole(false);
+        // armadura patrulhando
+        const ax = ((t * 16) % (W + 60)) - 30;
+        const ay = H * (wide ? 0.2 : 0.62) + Math.sin(t * 1.3) * 3;
+        const fl = Math.floor(t * 20) % 2;
+        px(ax + 3, ay + 14, '#fb923c', 2, 2 + fl);
+        px(ax + 7, ay + 14, '#fb923c', 2, 2 + fl);
+        px(ax + 4, ay + 16 + fl, '#ffd166');
+        px(ax + 8, ay + 16 + fl, '#ffd166');
+        spr(SPR.armor, ax, ay);
+        if (!reduce && Math.random() < 0.4)
+          sparks.push({
+            x: ax + 4 + Math.random() * 4,
+            y: ay + 15,
+            vx: -10 - Math.random() * 6,
+            vy: 4 + Math.random() * 6,
+            life: 0.5,
+            col: '#ffd166',
+          });
+
+        updateAstro();
+        drawPortal(portal.x, portal.y, portal.open);
+        if (astro.phase !== 1 || astro.sx > 0.15)
+          spr(SPR.astro, astro.x, astro.y, { sx: astro.sx, sy: astro.sy });
+        blackHole(true);
+        if (!behind) spr(SPR.capy, hx, hy, { flip: !movingRight });
+        drawCat();
+        for (const p of sparks) {
+          g.globalAlpha = Math.max(0, Math.min(1, p.life * 2));
+          px(p.x, p.y, p.col);
+        }
+        g.globalAlpha = 1;
+      }
+
+      function step(dt) {
+        t += dt;
+        F.step(dt);
+        for (const s of stars) {
+          s.x -= dt * 3 * s.z;
+          const dx = hole.x - s.x;
+          const dy = hole.y - s.y;
+          const d2 = dx * dx + dy * dy + 30;
+          const f = (hole.R * hole.R * 40 * dt) / d2;
+          s.x += dx * f * 0.02 * s.z;
+          s.y += dy * f * 0.02 * s.z;
+          const mx = mouse.x - s.x;
+          const my = mouse.y - s.y;
+          const md2 = mx * mx + my * my + 60;
+          s.x += (mx / md2) * 60 * dt;
+          s.y += (my / md2) * 60 * dt;
+          if (d2 < hole.R * hole.R * 0.8 || s.x < -2) respawn(s, false);
+        }
+        for (let i = sparks.length - 1; i >= 0; i--) {
+          const p = sparks[i];
+          p.life -= dt;
+          p.x += p.vx * dt;
+          p.y += p.vy * dt;
+          if (p.life <= 0) sparks.splice(i, 1);
+        }
+      }
+
+      let last = 0;
+      function loop(ts) {
+        const dt = Math.min(0.05, (ts - last) / 1000 || 0.016);
+        last = ts;
+        step(dt);
+        draw();
+        requestAnimationFrame(loop);
+      }
+      const toPx = (e) => ({ x: (e.clientX / innerWidth) * W, y: (e.clientY / innerHeight) * H });
+      addEventListener('pointermove', (e) => {
+        const p = toPx(e);
+        if (mouse.x > -900) F.splat(p.x, p.y, p.x - mouse.x, p.y - mouse.y, false);
+        Object.assign(mouse, p);
+      });
+      addEventListener('pointerleave', () => Object.assign(mouse, { x: -999, y: -999 }));
+      cv.addEventListener('pointerdown', (e) => {
+        const p = toPx(e);
+        F.splat(p.x, p.y, 0, 0, true);
+        if (Math.abs(p.x - cat.x) < 12 && Math.abs(p.y - cat.y) < 12) {
+          cat.state = Math.random() < 0.5 ? 'alive' : 'dead';
+          cat.until = t + 2.5;
+          burst(cat.x, cat.y, 14, ['#ffffff', site.colors.a, site.colors.b]);
+        } else {
+          portal.x = p.x;
+          portal.y = p.y;
+          astro.phase = 0;
+          astro.t0 = t;
+          burst(p.x, p.y, 28, ['#ffd166', '#fb923c', '#ffffff']);
+        }
+      });
+      let rz;
+      addEventListener('resize', () => {
+        clearTimeout(rz);
+        rz = setTimeout(layout, 120);
+      });
+      layout();
+      if (!reduce) requestAnimationFrame(loop);
+    </script>
+  </body>
 </html>
