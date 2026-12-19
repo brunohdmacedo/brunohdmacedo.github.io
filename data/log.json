@@ -16,7 +16,7 @@
   {
    "data": "2026-12-19",
    "rotulo": "2026-12-19",
-   "titulo": "Projetos e downloads na página Software",
+   "titulo": "Projetos e downloads na página Software e na página inicial",
    "intro": "",
    "itens": [
     {
@@ -32,6 +32,11 @@
     {
      "cat": "dados",
      "texto": "A atualização diária passou a ler também a versão do CapivaTeX e do EngFísica Brasil; se um deles não tiver versão publicada, a página mostra um traço e o link para o GitHub.",
+     "sub": []
+    },
+    {
+     "cat": "conteudo",
+     "texto": "A página inicial ganhou a seção \"Meus projetos\" (BrUMaRe, CapivaTeX e EngFísica Brasil) com versões e links, e o item \"Agora\" deixou de citar uma versão fixa do BrUMaRe.",
      "sub": []
     },
     {
