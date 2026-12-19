@@ -50,10 +50,10 @@ PAGINAS = [
      "Contato de Bruno H. D. Macedo: e-mail, Lattes, ORCID, Google Scholar, GitHub e redes.",
      "Vamos conversar?", "Aberto a colaborações em física computacional, ciência de materiais e aprendizado de máquina."),
 ]
-EXTRA = [("404.html", "erro", None, "Página não encontrada · Bruno H. D. Macedo", "Esta página não existe.", None, None),
-         ("log.html", "log", None, "Histórico do site · Bruno H. D. Macedo",
+EXTRA = [("log.html", "log", None, "Histórico do site · Bruno H. D. Macedo",
           "Todas as melhorias do site brunohdmacedo.tech desde 2023, em folhas de projeto: desempenho, acessibilidade, design, conteúdo e dados automáticos.",
           "Histórico do site", "Cada mudança desde o primeiro commit, em 2023, desenhada como uma folha de projeto.")]
+# 404.html é mantido à parte (página única em pixel art compartilhada por brunohdmacedo.tech, /brumare e /capivatex).
 
 JSONLD = """<script type="application/ld+json">{"@context":"https://schema.org","@type":"Person","name":"Bruno H. D. Macedo","url":"https://brunohdmacedo.tech/","jobTitle":"Engenheiro físico e pesquisador","affiliation":{"@type":"CollegeOrUniversity","name":"Universidade Federal da Integração Latino-Americana (UNILA)"},"sameAs":["http://lattes.cnpq.br/7842985016416991","https://orcid.org/0000-0002-8152-0950","https://scholar.google.com/citations?user=zl-LdTMAAAAJ"],"knowsAbout":["Density Functional Theory","Machine Learning","Materials Science","Hydrogen storage","MgH2"]}</script>"""
 
