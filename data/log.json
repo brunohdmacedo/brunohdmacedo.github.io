@@ -16,6 +16,29 @@
   {
    "data": "2026-12-20",
    "rotulo": "2026-12-20",
+   "titulo": "Novas versões: BrUMaRe 3.5.4 e CapivaTeX 1.10.2",
+   "intro": "",
+   "itens": [
+    {
+     "cat": "brumare",
+     "texto": "Páginas Software e inicial com o BrUMaRe 3.5.4; novidade: uma só logo (a atual) em PDFs, ícones e imagem de compartilhamento.",
+     "sub": []
+    },
+    {
+     "cat": "conteudo",
+     "texto": "CapivaTeX 1.10.2 na lista \"Meus projetos\"; novidade: a capivara atual nos ícones do aplicativo (inclusive Android).",
+     "sub": []
+    },
+    {
+     "cat": "dados",
+     "texto": "data/citacoes.json com as versões e as datas dos Releases.",
+     "sub": []
+    }
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "rotulo": "2026-12-20",
    "titulo": "Novas versões: BrUMaRe 3.5.3 e CapivaTeX 1.10.1",
    "intro": "",
    "itens": [
