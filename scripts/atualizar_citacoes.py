@@ -6,7 +6,7 @@ Fontes (cada uma é opcional; se uma falhar, ficam os dados da última execuçã
   - OpenAlex: citações por trabalho;
   - Google Acadêmico via SerpApi (SERPAPI_KEY e SERPAPI_AUTHOR_ID): totais do perfil
     (citações, índice h, i10) e citações por trabalho;
-  - GitHub: versão, data e downloads da última versão do BrUMaRe, do CapivaTeX e do EngFísica Brasil.
+  - GitHub: versão, data e downloads da última versão do BrUMaRe.
 
 Grava data/citacoes.json. Rodado todo dia por .github/workflows/citacoes.yml.
 Trabalhos que não devem aparecer no site: um título ou DOI por linha em data/producao-ignorar.txt.
@@ -34,7 +34,7 @@ SERPAPI_KEY = os.getenv("SERPAPI_KEY", "").strip()
 SERPAPI_AUTHOR_ID = os.getenv("SERPAPI_AUTHOR_ID", "").strip()
 OPENALEX_MAILTO = os.getenv("OPENALEX_MAILTO", "").strip()
 GITHUB_TOKEN = os.getenv("GITHUB_TOKEN", "").strip()
-SOFTWARE_REPOS = {"brumare": "brunohdmacedo/brumare", "capivatex": "brunohdmacedo/capivatex", "engfisica": "brunohdmacedo/engfisica"}
+SOFTWARE_REPOS = {"brumare": "brunohdmacedo/brumare"}
 IGNORE_FILE = ROOT / "data" / "producao-ignorar.txt"
 
 SESSION = requests.Session()
@@ -239,12 +239,8 @@ def fetch_software() -> dict[str, Any]:
         headers["Authorization"] = "Bearer " + GITHUB_TOKEN
     out: dict[str, Any] = {}
     for nome, repo in SOFTWARE_REPOS.items():
-        try:
-            info = get_json_h(f"https://api.github.com/repos/{repo}", headers)
-            releases = get_json_h(f"https://api.github.com/repos/{repo}/releases?per_page=100", headers)
-        except Exception as exc:                      # um repositório que falha não derruba os outros
-            print(f"aviso: {repo}: {exc}")
-            continue
+        info = get_json_h(f"https://api.github.com/repos/{repo}", headers)
+        releases = get_json_h(f"https://api.github.com/repos/{repo}/releases?per_page=100", headers)
         ultima = next((x for x in releases if not x.get("draft") and not x.get("prerelease")), None) if isinstance(releases, list) else None
         downloads = sum(a.get("download_count") or 0 for x in (releases if isinstance(releases, list) else [])
                         for a in x.get("assets") or [])

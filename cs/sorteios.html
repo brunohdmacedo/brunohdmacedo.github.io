@@ -1,510 +1,696 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#06090F">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="theme-color" content="#ff8c00">
 
-  <title>Sorteios BHS CS2 · @brunohdmacedo | Skins, Metas &amp; Gleam</title>
-  <meta name="description" content="Participe dos sorteios oficiais de skins CS2 do canal youtube.com/@brunohdmacedo (BHS): AWP Fever Dream, AK-47 Disruptor Fantasma, Huntsman Marble Fade e metas de inscritos.">
-  <meta name="author" content="Bruno H. D. Macedo (BHS)">
-  <link rel="canonical" href="https://brunohdmacedo.tech/cs/sorteios.html">
+    <title>BHS CS2 | Dicas, Skins, Lives e Tutoriais de Counter-Strike 2</title>
+    <meta name="description" content="Acompanhe as lives do BHS no YouTube, Twitch e Kick. Pegue dicas de CS2, smokes, melhores configurações de FPS, participe de sorteios e use os cupons BHS e BHSKING.">
+    <meta name="keywords" content="BHS CS2, CS2, Counter-Strike 2, skins CS2, smokes CS2, caixas CS2, sorteio skins, cupom BHS, csgo-skins cupom, key-drop cupom bhsking, gameplay cs2, lives de cs2">
+    <meta name="author" content="BHS">
+    <meta name="robots" content="index, follow">
+    <link rel="canonical" href="https://brunohdmacedo.github.io">
 
-  <meta property="og:type" content="website">
-  <meta property="og:title" content="Sorteios Oficiais BHS CS2 · @brunohdmacedo">
-  <meta property="og:description" content="Concorra a skins de CS2 com o cupom BHS e pelos widgets oficiais do Gleam.">
-  <meta property="og:image" content="https://brunohdmacedo.tech/cs/img/sorteio.webp">
-  <meta property="og:url" content="https://brunohdmacedo.tech/cs/sorteios.html">
-  <meta name="twitter:card" content="summary_large_image">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="BHS CS2 - Dicas, Lives, Vídeos e Skins">
+    <meta property="og:description" content="Melhore sua gameplay com as dicas do BHS! Lives, sorteios, vídeos de smokes e os melhores bônus de skins com os cupons BHS e BHSKING.">
+    <meta property="og:image" content="https://brunohdmacedo.github.io/img/banner-preview.jpg">
+    <meta property="og:url" content="https://brunohdmacedo.github.io">
+    <meta property="og:site_name" content="BHS CS2">
 
-  <link rel="icon" type="image/svg+xml" href="img/logo-bhs-mark.svg">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Chakra+Petch:wght@600;700&family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="style.css">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="BHS CS2 - Dicas e Conteúdo de Counter-Strike 2">
+    <meta name="twitter:description" content="Fique por dentro de todos os novos vídeos, shorts e transmissões ao vivo.">
+    <meta name="twitter:image" content="https://brunohdmacedo.github.io/img/banner-preview.jpg">
+
+    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@600;800&family=Rajdhani:wght@500;600;700&display=swap" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="icon" type="image/png" href="https://png.pngtree.com/png-vector/20230213/ourmid/pngtree-capybara-mascot-png-image_6598924.png">
+    <link rel="stylesheet" href="style.css">
+
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "EntertainmentBusiness",
+      "name": "BHS CS2",
+      "url": "https://brunohdmacedo.github.io",
+      "logo": "https://brunohdmacedo.github.io/img/logo-bhs.webp",
+      "description": "Plataforma de conteúdo focada em Counter-Strike 2, lives, vídeos e mercado de skins.",
+      "founder": "BHS",
+      "sameAs": [
+        "https://www.youtube.com/@CanaldoBHS",
+        "https://www.twitch.tv/bhsga",
+        "https://instagram.com/brunohdmacedo",
+        "https://x.com/brunohdmacedo",
+        "https://discord.gg/TCuVB3q2tR"
+      ]
+    }
+    </script>
+<style>picture{display:contents}</style>
 </head>
 <body>
-  <div id="scroll-progress" aria-hidden="true"></div>
 
-  <header class="masthead">
-    <div class="masthead-strip">
-      <div class="wrap">
-        <span class="strip-tag"><span class="strip-dot"></span> BHS PROTOCOL · CENTRAL DE SORTEIOS CS2</span>
-        <span class="strip-tag">CANAL OFICIAL: <a href="https://www.youtube.com/@brunohdmacedo" target="_blank" rel="noopener" class="strip-link">YOUTUBE.COM/@BRUNOHDMACEDO</a></span>
-      </div>
+    <div id="loading-screen">
+        <div class="loader"></div>
     </div>
 
-    <div class="wrap nav-bar">
-      <a href="index.html" class="corner-box" aria-label="BHS CS2 Início">
-        <img src="img/logo-bhs-mark.svg" alt="Brasão BHS">
-        <span class="corner-meta">
-          <span class="corner-title">BHS <b>CS2</b></span>
-          <span class="corner-issue">@brunohdmacedo</span>
-        </span>
-      </a>
-
-      <button class="menu-btn" id="menu-btn" aria-label="Abrir menu" aria-expanded="false">
-        <i class="fa-solid fa-bars"></i>
-      </button>
-
-      <ul class="nav-links" id="nav-links">
-        <li><a href="index.html">Início</a></li>
-        <li><a href="sorteios.html" class="active"><i class="fa-solid fa-gift"></i> Sorteios</a></li>
-        <li><a href="eclypse.html"><i class="fa-solid fa-shield-halved"></i> Eclypse</a></li>
-        <li><a href="#parceiros">Parceiros</a></li>
-        <li><a href="index.html#danger-room">Tático</a></li>
-        <li><a href="index.html#videos">Vídeos &amp; Lives</a></li>
-      </ul>
-
-      <div class="nav-actions">
-        <button class="btn-calm" id="calm-toggle" type="button" aria-pressed="false" title="Alternar animações">
-          <i class="fa-solid fa-bolt"></i> FX
-        </button>
-        <button class="comic-btn btn-doom btn-sm" type="button" data-copy="BHS" data-burst="CUPOM BHS!">
-          <span data-label>CUPOM BHS</span>
-        </button>
-      </div>
-    </div>
-  </header>
-
-  <section class="hero-splash hero-compact">
-    <canvas id="fx-canvas" aria-hidden="true"></canvas>
-    <div class="hero-slash" aria-hidden="true"></div>
-
-    <div class="hero-center">
-      <div class="comic-kicker pixel-tag">
-        <i class="fa-solid fa-gift"></i>
-        <span>RECOMPENSAS 16-BIT · @BRUNOHDMACEDO</span>
-      </div>
-
-      <div class="hero-emblem-wrap">
-        <img src="img/logo-bhs-doomsday.svg" alt="Logo Oficial BHS CS2">
-      </div>
-
-      <h1 class="hero-title">
-        SORTEIOS <span class="hl-doom">ATIVOS</span> &amp; <span class="hl-gold">METAS</span>
-      </h1>
-
-      <div class="hero-caption-box">
-        Participe dos sorteios automáticos com o cupom <strong>BHS</strong> na CSGO-Skins e dos sorteios manuais do canal pelo <strong>Gleam</strong> abaixo!
-      </div>
-
-      <div class="hero-cta-row">
-        <a href="#gleam" class="comic-btn btn-doom">
-          <span><i class="fa-solid fa-check-double"></i> Inscrever no Gleam</span>
-        </a>
-        <button class="comic-btn btn-gold" type="button" data-copy="BHS" data-burst="CUPOM BHS!">
-          <span><i class="fa-solid fa-copy"></i> <span data-label>Copiar Cupom BHS</span></span>
-        </button>
-        <a href="index.html" class="comic-btn btn-dark">
-          <span>← Voltar ao Hub</span>
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <main>
-
-    <!-- METAS DE INSCRITOS -->
-    <section class="comic-section">
-      <div class="wrap">
-        <div class="section-head" data-reveal>
-          <div>
-            <span class="chapter-badge">Marcos do Canal</span>
-            <h2 class="section-title">Jornada de <span>Metas de Inscritos</span></h2>
-          </div>
-          <a href="https://www.youtube.com/@brunohdmacedo" target="_blank" rel="noopener" class="comic-btn btn-red btn-sm">
-            <span><i class="fa-brands fa-youtube"></i> Ajudar a Bater a Meta</span>
-          </a>
-        </div>
-
-        <div class="milestones-grid" data-reveal>
-          <div class="comic-panel milestone-card unlocked">
-            <div class="milestone-num">1.000 INSCRITOS</div>
-            <div class="milestone-prize">AWP | Fever Dream</div>
-            <span class="milestone-status on">Ativado</span>
-          </div>
-          <div class="comic-panel milestone-card">
-            <div class="milestone-num">2.500 INSCRITOS</div>
-            <div class="milestone-prize">AK-47 | Recompensa</div>
-            <span class="milestone-status lock">Bloqueado</span>
-          </div>
-          <div class="comic-panel milestone-card">
-            <div class="milestone-num">5.000 INSCRITOS</div>
-            <div class="milestone-prize">Luva | Recompensa Premium</div>
-            <span class="milestone-status lock">Bloqueado</span>
-          </div>
-          <div class="comic-panel milestone-card">
-            <div class="milestone-num">10.000 INSCRITOS</div>
-            <div class="milestone-prize">Faca | Recompensa Relíquia</div>
-            <span class="milestone-status boss">Meta Final</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- SORTEIOS ATIVOS (BANNER + 2 CARROSSÉIS) -->
-    <section id="ativos" class="comic-section alt-bg">
-      <div class="wrap">
-        <div class="section-head" data-reveal>
-          <div>
-            <span class="chapter-badge">Em Andamento</span>
-            <h2 class="section-title">Skins em <em>Sorteio Agora</em></h2>
-          </div>
-          <p class="section-narration">
-            Clique em qualquer skin para inspecionar em 3D e use o cupom <strong>BHS</strong> ou o <strong>Gleam</strong> para acumular entradas.
-          </p>
-        </div>
-
-        <div class="comic-panel giveaway-banner-box" style="margin-bottom:26px" data-reveal>
-          <a href="https://csgo-skins.com/?ref=BHS" target="_blank" rel="noopener">
-            <img src="img/sorteio.webp" alt="Sorteios CSGO-SKINS — Use o cupom BHS" loading="lazy">
-          </a>
-          <span class="starburst-sticker">CUPOM BHS</span>
-        </div>
-
-        <div class="carousel-grid">
-          <!-- CARROSSEL 1: ATIVOS AUTOMÁTICOS -->
-          <div class="comic-panel carousel-box" data-carousel data-interval="6000" data-reveal>
-            <h3><i class="fa-solid fa-robot" style="color:var(--tr)"></i> Ativos Automáticos</h3>
-            <p class="carousel-sub">Sorteios rolando direto no sistema da CSGO-Skins com o cupom BHS</p>
-
-            <div class="carousel-viewport">
-              <div class="carousel-track">
-                <div class="carousel-slide">
-                  <span class="slide-tag">CSGO-SKINS</span>
-                  <div class="slide-img-wrap">
-                    <a href="https://3d.cs.money/item/51897365851/" target="_blank" rel="noopener" title="Visualizar em 3D">
-                      <img src="https://community.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_jdk7uW-V7R-OfObAXeR1eZJvOhuRz39kE1w4jiAzNiod3qTOgcgXpAlQ-ML5hjqxtHjZOrrtlHWit9EyCj9iDQJsHhCZP-wUg" alt="AWP | Fever Dream (MW)" loading="lazy">
-                    </a>
-                  </div>
-                  <h4>AWP | Fever Dream (MW)</h4>
-                  <a href="https://3d.cs.money/item/51897365851/" target="_blank" rel="noopener" class="inspect-3d"><i class="fa-solid fa-cube"></i> Visualizar em 3D</a>
-                  <a href="https://csgo-skins.com/?ref=BHS" target="_blank" rel="noopener" class="comic-btn btn-blue btn-sm"><span>Usar Cupom BHS →</span></a>
-                </div>
-
-                <div class="carousel-slide">
-                  <span class="slide-tag">CSGO-SKINS</span>
-                  <div class="slide-img-wrap">
-                    <a href="https://3d.cs.money/item/51890003443/" target="_blank" rel="noopener" title="Visualizar em 3D">
-                      <img src="https://images.steamusercontent.com/ugc/11884377586490425761/32634AF56E311A5E94EA3FFD4272D694394487F7/" alt="AK-47 | Aphrodite (FT)" loading="lazy">
-                    </a>
-                  </div>
-                  <h4>AK-47 | Aphrodite (FT)</h4>
-                  <a href="https://3d.cs.money/item/51890003443/" target="_blank" rel="noopener" class="inspect-3d"><i class="fa-solid fa-cube"></i> Visualizar em 3D</a>
-                  <a href="https://csgo-skins.com/?ref=BHS" target="_blank" rel="noopener" class="comic-btn btn-blue btn-sm"><span>Usar Cupom BHS →</span></a>
-                </div>
-
-                <div class="carousel-slide">
-                  <span class="slide-tag">CSGO-SKINS</span>
-                  <div class="slide-img-wrap">
-                    <a href="https://3d.cs.money/item/51890003443/" target="_blank" rel="noopener" title="Visualizar em 3D">
-                      <img src="https://items.csgo-skins.com/images/5a7d19b524b979d792833d2179d079923f6c3281f1411b0b73ae6be609249699.webp" alt="Broken Fang Gloves | Unhinged (BS)" loading="lazy">
-                    </a>
-                  </div>
-                  <h4>Broken Fang Gloves | Unhinged (BS)</h4>
-                  <a href="https://3d.cs.money/item/51890003443/" target="_blank" rel="noopener" class="inspect-3d"><i class="fa-solid fa-cube"></i> Visualizar em 3D</a>
-                  <a href="https://csgo-skins.com/?ref=BHS" target="_blank" rel="noopener" class="comic-btn btn-blue btn-sm"><span>Usar Cupom BHS →</span></a>
-                </div>
-
-                <div class="carousel-slide">
-                  <span class="slide-tag">CSGO-SKINS</span>
-                  <div class="slide-img-wrap">
-                    <a href="https://3d.cs.money/item/52839848230/" target="_blank" rel="noopener" title="Visualizar em 3D">
-                      <img src="https://items.csgo-skins.com/images/55b2d1b2afe80fe9f4d4fbf51729733c12ddb00cc0e67a16d012ca3684fd1577.webp" alt="Huntsman Knife | Marble Fade (FN)" loading="lazy">
-                    </a>
-                  </div>
-                  <h4>Huntsman Knife | Marble Fade (FN)</h4>
-                  <a href="https://3d.cs.money/item/52839848230/" target="_blank" rel="noopener" class="inspect-3d"><i class="fa-solid fa-cube"></i> Visualizar em 3D</a>
-                  <a href="https://csgo-skins.com/?ref=BHS" target="_blank" rel="noopener" class="comic-btn btn-blue btn-sm"><span>Usar Cupom BHS →</span></a>
-                </div>
-              </div>
-            </div>
-
-            <div class="carousel-controls">
-              <div class="carousel-dots"></div>
-              <div class="carousel-nav">
-                <button class="carousel-arrow" type="button" data-prev aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
-                <button class="carousel-arrow" type="button" data-next aria-label="Próximo"><i class="fa-solid fa-chevron-right"></i></button>
-              </div>
-            </div>
-          </div>
-
-          <!-- CARROSSEL 2: ATIVOS MANUAIS (GLEAM) -->
-          <div class="comic-panel carousel-box" data-carousel data-interval="7500" data-reveal>
-            <h3><i class="fa-solid fa-clipboard-list" style="color:var(--doom)"></i> Ativos Manuais (Gleam)</h3>
-            <p class="carousel-sub">Sorteios gerenciados diretamente pelo canal através do Gleam</p>
-
-            <div class="carousel-viewport">
-              <div class="carousel-track">
-                <div class="carousel-slide">
-                  <span class="slide-tag gleam">PELO GLEAM</span>
-                  <div class="slide-img-wrap">
-                    <a href="https://3d.cs.money/item/51493503250/" target="_blank" rel="noopener" title="Visualizar em 3D">
-                      <img src="https://cs.money/assets/images/dpr:2/rs:fit:0:0:0/q:90/f:webp/t:0:FF00FF:1:1/plain/https://screenshots.cs.money/csmoney2/734cfad47898b620335c58588da5057c_large_preview.png" alt="AK-47 | Disruptor Fantasma" loading="lazy">
-                    </a>
-                  </div>
-                  <h4>AK-47 | Disruptor Fantasma</h4>
-                  <a href="https://3d.cs.money/item/51493503250/" target="_blank" rel="noopener" class="inspect-3d"><i class="fa-solid fa-cube"></i> Visualizar em 3D</a>
-                  <a href="#gleam" class="comic-btn btn-doom btn-sm"><span>Inscrever no Gleam ↓</span></a>
-                </div>
-
-                <div class="carousel-slide">
-                  <span class="slide-tag gleam">PELO GLEAM</span>
-                  <div class="slide-img-wrap">
-                    <a href="https://3d.cs.money/item/51897365851/" target="_blank" rel="noopener" title="Visualizar em 3D">
-                      <img src="https://community.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_jdk7uW-V7R-OfObAXeR1eZJvOhuRz39kE1w4jiAzNiod3qTOgcgXpAlQ-ML5hjqxtHjZOrrtlHWit9EyCj9iDQJsHhCZP-wUg" alt="AWP | Fever Dream (MW)" loading="lazy">
-                    </a>
-                  </div>
-                  <h4>AWP | Fever Dream (MW)</h4>
-                  <a href="https://3d.cs.money/item/51897365851/" target="_blank" rel="noopener" class="inspect-3d"><i class="fa-solid fa-cube"></i> Visualizar em 3D</a>
-                  <a href="#gleam" class="comic-btn btn-doom btn-sm"><span>Inscrever no Gleam ↓</span></a>
-                </div>
-              </div>
-            </div>
-
-            <div class="carousel-controls">
-              <div class="carousel-dots"></div>
-              <div class="carousel-nav">
-                <button class="carousel-arrow" type="button" data-prev aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
-                <button class="carousel-arrow" type="button" data-next aria-label="Próximo"><i class="fa-solid fa-chevron-right"></i></button>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PASSO A PASSO -->
-    <section class="comic-section">
-      <div class="wrap">
-        <div class="section-head" data-reveal>
-          <div>
-            <span class="chapter-badge">Missões</span>
-            <h2 class="section-title">Como <span>Participar</span></h2>
-          </div>
-        </div>
-
-        <div class="steps-grid">
-          <div class="comic-panel step-card" data-reveal>
-            <div class="step-num">01</div>
-            <h3><i class="fa-solid fa-right-to-bracket" style="color:var(--cyan)"></i> Fazer Login</h3>
-            <p>Conecte sua conta (Google, E-mail ou Redes Sociais) nos widgets oficiais do Gleam logo abaixo.</p>
-          </div>
-          <div class="comic-panel step-card" data-reveal>
-            <div class="step-num">02</div>
-            <h3><i class="fa-solid fa-list-check" style="color:var(--gold)"></i> Cumpra as Missões</h3>
-            <p>Siga o canal <strong>@brunohdmacedo</strong> no YouTube, Twitch e X para acumular suas primeiras entradas e liberar bônus.</p>
-          </div>
-          <div class="comic-panel step-card" data-reveal>
-            <div class="step-num">03</div>
-            <h3><i class="fa-solid fa-ticket" style="color:var(--doom)"></i> Use o Cupom BHS</h3>
-            <p>Acesse a CSGO-Skins pela tarefa indicada, aplique o cupom <strong>BHS</strong> e garanta +50 entradas extras de uma vez!</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- WIDGETS DO GLEAM -->
-    <section id="gleam" class="comic-section alt-bg">
-      <div class="wrap">
-        <div class="section-head" data-reveal>
-          <div>
-            <span class="chapter-badge">Inscrição Oficial</span>
-            <h2 class="section-title">Widgets <em>Gleam Ativos</em></h2>
-          </div>
-        </div>
-
-        <div class="gleam-grid">
-          <div class="comic-panel gleam-panel" data-reveal>
-            <h3><i class="fa-solid fa-circle-check"></i> Sorteio 1: AK-47 | Disruptor Fantasma</h3>
-            <div class="gleam-frame-wrap">
-              <iframe src="https://gleam.io/0aarD/ak-47-disruptor-fantasma" title="Sorteio AK-47 Disruptor Fantasma" loading="lazy" allowfullscreen sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-presentation"></iframe>
-            </div>
-          </div>
-
-          <div class="comic-panel gleam-panel" data-reveal>
-            <h3><i class="fa-solid fa-circle-check"></i> Sorteio 2: AWP | Fever Dream</h3>
-            <div class="gleam-frame-wrap">
-              <iframe src="https://gleam.io/UTv6R/embed?amp" title="Sorteio AWP Fever Dream" loading="lazy" allowfullscreen sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-presentation"></iframe>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- PARCEIROS -->
-    <section id="parceiros" class="comic-section">
-      <div class="wrap">
-        <div class="section-head" data-reveal>
-          <div>
-            <span class="chapter-badge">Aliados</span>
-            <h2 class="section-title">Parceiros <span>Oficiais</span></h2>
-          </div>
-        </div>
-
-        <div class="partners-grid">
-          <article class="comic-panel partner-card" data-reveal>
-            <a href="https://csgo-skins.com/?ref=BHS" target="_blank" rel="noopener" class="partner-media">
-              <video autoplay muted loop playsinline poster="img/csgo-skins.jpeg">
-                <source src="img/stream-banner.webm" type="video/webm">
-              </video>
+    <header>
+        <div class="nav-container">
+            <a href="index.html" class="logo-link">
+                <picture><source srcset="img/logo-bhs.jxl" type="image/jxl"><img src="img/logo-bhs.webp" alt="BHS CS2 Logo" class="nav-logo"></picture>
             </a>
-            <div class="partner-top">
-              <h3>CSGO-SKINS</h3>
-              <span class="partner-code">CÓDIGO: BHS</span>
-            </div>
-            <p class="partner-bonus">Ganhe R$3 grátis + 10% de bônus</p>
-            <div class="partner-foot">
-              <button class="comic-btn btn-dark btn-sm" type="button" data-copy="BHS" data-burst="COPIADO!">
-                <span><i class="fa-solid fa-copy"></i> <span data-label>Copiar</span></span>
-              </button>
-              <a href="https://csgo-skins.com/?ref=BHS" target="_blank" rel="noopener" class="comic-btn btn-blue btn-sm"><span>Acessar →</span></a>
-            </div>
-          </article>
 
-          <article class="comic-panel partner-card" data-reveal>
-            <a href="https://pirateswap.com/?ref=bhs" target="_blank" rel="noopener" class="partner-media">
-              <video autoplay muted loop playsinline>
-                <source src="img/baner_on_stream.webm" type="video/webm">
-              </video>
-            </a>
-            <div class="partner-top">
-              <h3>PIRATESWAP</h3>
-              <span class="partner-code">CÓDIGO: BHS</span>
+            <button class="menu-toggle" id="mobile-menu" aria-label="Abrir Menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+            
+            <nav class="main-menu">
+                <ul>
+                    <li><a href="index.html#inicio">INÍCIO</a></li>
+                    <li><a href="index.html#parceiros">PARCEIROS</a></li>
+                    <li><a href="sorteios.html" class="active"><i class="fa-solid fa-gift" style="color: var(--orange-tr); margin-right: 5px;"></i> SORTEIOS</a></li>
+                    <li><a href="index.html#ao-vivo">LIVES</a></li>
+                    <li><a href="index.html#redes-sociais">REDES SOCIAIS</a></li>
+                    <li><a href="index.html#videos">CONTEÚDO</a></li>
+                </ul>
+            </nav>
+            <div class="nav-actions">
+                <a href="https://csgo-skins.com/?ref=BHS" class="btn-nav-cupom">USE O CÓDIGO <span class="highlight">BHS</span></a>
             </div>
-            <p class="partner-bonus">Ganhe 35% extra de bônus</p>
-            <div class="partner-foot">
-              <button class="comic-btn btn-dark btn-sm" type="button" data-copy="BHS" data-burst="BÔNUS +35%!">
-                <span><i class="fa-solid fa-copy"></i> <span data-label>Copiar</span></span>
-              </button>
-              <a href="https://pirateswap.com/?ref=bhs" target="_blank" rel="noopener" class="comic-btn btn-orange btn-sm"><span>Acessar →</span></a>
-            </div>
-          </article>
-
-          <article class="comic-panel partner-card" data-reveal>
-            <div class="partner-media">
-              <div class="partner-keydrop-art">
-                <div><strong>KEY-DROP</strong><span>CUPOM BHSKING</span></div>
-              </div>
-            </div>
-            <div class="partner-top">
-              <h3>KEY-DROP</h3>
-              <span class="partner-code">CÓDIGO: BHSKING</span>
-            </div>
-            <p class="partner-bonus">Bônus exclusivo de abertura</p>
-            <div class="partner-foot">
-              <button class="comic-btn btn-red btn-sm" type="button" data-copy="BHSKING" data-burst="BHSKING!">
-                <span><i class="fa-solid fa-copy"></i> <span data-label>Copiar BHSKING</span></span>
-              </button>
-            </div>
-          </article>
-
-          <article class="comic-panel partner-card" data-reveal>
-            <a href="https://cliente.in/aff.php?aff=571" target="_blank" rel="noopener" class="partner-media">
-              <img src="img/Gif-720x247---TS3Host.gif" alt="TS3Host Parceria BHS" loading="lazy">
-            </a>
-            <div class="partner-top">
-              <h3>TS3HOST</h3>
-              <span class="partner-code">LINK OFICIAL</span>
-            </div>
-            <p class="partner-bonus">3 dias grátis + desconto extra</p>
-            <div class="partner-foot">
-              <a href="https://cliente.in/aff.php?aff=571" target="_blank" rel="noopener" class="comic-btn btn-gold btn-sm"><span>Acessar →</span></a>
-            </div>
-          </article>
         </div>
-      </div>
+    </header>
+
+    <section id="inicio" class="hero">
+        <canvas id="particles-canvas"></canvas>
+        
+        <div class="energy-glow-left"></div>
+        <div class="energy-glow-right"></div>
+
+        <div class="hero-content">
+            <a href="#" class="hero-banner-link">
+                <picture><source srcset="img/logo-bhs.jxl" type="image/jxl"><img src="img/logo-bhs.webp" alt="Sorteio Oficial BHS" class="hero-featured-banner"></picture>
+            </a>
+            
+            <h1>DICAS, GAMEPLAY E TUTORIAIS</h1>
+            <p>TUDO SOBRE <span class="text-blue">COUNTER</span>-<span class="text-orange">STRIKE 2</span></p>
+            
+            <a href="#parceiros" class="btn-hero-action">
+                PARTICIPE DA <span class="orange-text">TROPA!</span>
+            </a>
+        </div>
     </section>
 
-    <!-- ÚLTIMOS GANHADORES -->
-    <section id="ganhadores" class="comic-section alt-bg">
-      <div class="wrap">
-        <div class="section-head" data-reveal>
-          <div>
-            <span class="chapter-badge">Hall da Tropa</span>
-            <h2 class="section-title">Últimos <em>Ganhadores</em></h2>
-          </div>
-        </div>
+    <main class="content-wrapper">
 
-        <div class="carousel-grid">
-          <div class="comic-panel winner-showcase" data-reveal>
-            <h3><i class="fa-solid fa-robot" style="color:var(--tr)"></i> Finalizados Automáticos</h3>
-            <img class="skin-hero" src="https://items.csgo-skins.com/images/48d6627a95e71ef7013c2e2593cd8132d4b53dffe42f360c7ded68b58ac306f7.webp" alt="Galil AR | Chromatic Aberration (MW)" loading="lazy">
-            <div class="winner-card">
-              <img src="https://avatars.akamai.steamstatic.com/20971b50a02d8d21254e7b65ae0b3b5754607a58_full.jpg" alt="MrB1SK3L4" loading="lazy">
-              <div>
-                <h4>★ Galil AR | Chromatic Aberration (MW)</h4>
-                <div class="winner-meta">
-                  <span class="winner-pill">🏆 Ganhador</span>
-                  <span><i class="fa-solid fa-user"></i> MrB1SK3L4</span>
-                  <span><i class="fa-solid fa-globe"></i> csgo-skins.com</span>
+        <section class="block-section">
+            <div class="section-divider"><span>🎯 JORNADA DE MARCOS (METAS DE INSCRITOS)</span></div>
+            
+            <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px; margin-bottom: 20px;">
+                <div class="partner-card card-glow-orange" style="background: rgba(14,14,14,0.6); border: 1px solid rgba(255,140,0,0.3); padding: 25px; border-radius: 12px; text-align: center;">
+                    <div style="font-family: var(--font-cyber); font-size: 1.5rem; font-weight: 800; color: #ff8c00; margin-bottom: 5px;">1.000 INSCRITOS</div>
+                    <div style="font-size: 1.1rem; font-weight: 700; color: #fff; margin-bottom: 15px;">AWP | Fever Dream</div>
+                    <span style="background: rgba(0,255,102,0.15); color: #00ff66; border: 1px solid #00ff66; font-size: 0.8rem; font-family: var(--font-cyber); padding: 4px 12px; border-radius: 4px; font-weight: 800;">ATIVADO</span>
                 </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="comic-panel winner-showcase" data-reveal>
-            <h3><i class="fa-solid fa-clipboard-list" style="color:var(--doom)"></i> Finalizados Manuais (Gleam)</h3>
-            <img class="skin-hero" src="https://ss.bleikstore.com/35288133795%2F2.webp" alt="M4A1-S | Terror Noturno (MW)" loading="lazy">
-            <div class="winner-card">
-              <img src="https://avatars.fastly.steamstatic.com/934c88c0fe24b78e82ebbe7a94705b3bc315945b_full.jpg" alt="nordeste_12" loading="lazy">
-              <div>
-                <h4>★ M4A1-S | Terror Noturno (MW)</h4>
-                <div class="winner-meta">
-                  <span class="winner-pill">🏆 Ganhador</span>
-                  <span><i class="fa-solid fa-user"></i> nordeste_12</span>
-                  <span><i class="fa-solid fa-globe"></i> Site do BHS via Gleam</span>
+                <div class="partner-card" style="background: rgba(14,14,14,0.6); border: 1px solid rgba(255,255,255,0.05); padding: 25px; border-radius: 12px; text-align: center;">
+                    <div style="font-family: var(--font-cyber); font-size: 1.5rem; font-weight: 800; color: #64748b; margin-bottom: 5px;">2.500 INSCRITOS</div>
+                    <div style="font-size: 1.1rem; font-weight: 700; color: #fff; margin-bottom: 15px;">AK-47 | Recompensa</div>
+                    <span style="background: rgba(255,255,255,0.05); color: #64748b; border: 1px solid rgba(255,255,255,0.1); font-size: 0.8rem; font-family: var(--font-cyber); padding: 4px 12px; border-radius: 4px; font-weight: 800;">BLOQUEADO</span>
                 </div>
-              </div>
+                <div class="partner-card" style="background: rgba(14,14,14,0.6); border: 1px solid rgba(255,255,255,0.05); padding: 25px; border-radius: 12px; text-align: center;">
+                    <div style="font-family: var(--font-cyber); font-size: 1.5rem; font-weight: 800; color: #64748b; margin-bottom: 5px;">5.000 INSCRITOS</div>
+                    <div style="font-size: 1.1rem; font-weight: 700; color: #fff; margin-bottom: 15px;">Luva | Recompensa Premium</div>
+                    <span style="background: rgba(255,255,255,0.05); color: #64748b; border: 1px solid rgba(255,255,255,0.1); font-size: 0.8rem; font-family: var(--font-cyber); padding: 4px 12px; border-radius: 4px; font-weight: 800;">BLOQUEADO</span>
+                </div>
+                <div class="partner-card" style="background: rgba(14,14,14,0.6); border: 1px solid rgba(255,255,255,0.05); padding: 25px; border-radius: 12px; text-align: center;">
+                    <div style="font-family: var(--font-cyber); font-size: 1.5rem; font-weight: 800; color: #e11d48; margin-bottom: 5px;">10.000 INSCRITOS</div>
+                    <div style="font-size: 1.1rem; font-weight: 700; color: #fff; margin-bottom: 15px;">Faca | Recompensa Relíquia</div>
+                    <span style="background: rgba(225,29,72,0.1); color: #e11d48; border: 1px solid #e11d48; font-size: 0.8rem; font-family: var(--font-cyber); padding: 4px 12px; border-radius: 4px; font-weight: 800;">META FINAL</span>
+                </div>
             </div>
-          </div>
+        </section>
+
+        <section class="block-section">
+            <div class="section-divider"><span>SORTEIOS ATIVOS (PARTICIPE AGORA)</span></div>
+            <!-- Banner -->
+                <div class="sorteio-banner">
+                    <a href="https://csgo-skins.com/?ref=BHS" target="_blank" rel="noopener noreferrer">
+                        <img
+                            src="https://scontent.fbfh3-3.fna.fbcdn.net/v/t39.30808-6/751437609_1637318815063795_3091725785393307984_n.jpg?stp=dst-jpg_tt6&cstp=mx1983x793&ctp=s1983x793&_nc_cat=101&ccb=1-7&_nc_sid=127cfc&_nc_ohc=aNiOHoLjqLYQ7kNvwG-8puV&_nc_oc=AdrxmkTHfFgh1ejxDgRLkoxmvbFl63vJRqzjUG9gSLjfIvYxMEgPOib-ut59edFLzMYeFfMlEwg_OduGQxd2F7e1&_nc_zt=23&_nc_ht=scontent.fbfh3-3.fna&_nc_gid=fNKZ-Cd8pf7vbvjx4SuAcw&_nc_ss=7b2a8&oh=00_AQA9jU9rsnym_l_wqkxVNMalK5NSmf346i9atkEgOJVkBw&oe=6A646E91"
+                            alt="Sorteios CSGO-SKINS - Deposite R$12 e use o cupom BHS"
+                            loading="lazy">
+                    </a>
+                </div>
+            <div class="sorteios-split-grid">
+                <!-- CARROSSEL 1: ATIVOS AUTOMÁTICOS -->
+                <div class="sorteios-column active-box">
+                    <h3><i class="fa-solid fa-robot" style="color: var(--orange-tr);"></i> ATIVOS AUTOMÁTICOS</h3>
+                    <p class="column-subtitle">Sorteios rolando direto nos sistemas das plataformas</p>
+                    
+                    <div class="past-giveaways-carousel">
+                        <div class="carousel-viewport" style="background: rgba(0,0,0,0.4); border-radius: 12px; border: 1px solid var(--border-rgba);">
+                            <div class="carousel-track" id="carouselTrackAtivosAuto">
+
+                                <div class="carousel-item" style="padding: 20px;">
+                                    <div class="hero-badge" style="background: var(--orange-tr); margin-bottom: 10px;">CSGO-SKINS</div>
+                                    <div style="width: 100%; max-width: 320px; aspect-ratio: 16 / 9; margin: 0 auto 15px auto; display: flex; align-items: center; justify-content: center;">
+                                        <a href="https://3d.cs.money/item/51897365851/" target="_blank" title="Visualizar em 3D" style="display: block; width: 100%; height: 100%;">
+                                            <img src="https://community.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_jdk7uW-V7R-OfObAXeR1eZJvOhuRz39kE1w4jiAzNiod3qTOgcgXpAlQ-ML5hjqxtHjZOrrtlHWit9EyCj9iDQJsHhCZP-wUg" alt="AWP - Fever Dream" style="width: 100%; height: 100%; object-fit: contain;">
+                                        </a>
+                                    </div>
+                                    <h4 style="font-family: var(--font-cyber); font-size: 1.2rem; color: #fff; text-align: center; margin-bottom: 5px;">AWP | Fever Dream (MW)</h4>
+                                    <p style="text-align: center; margin-bottom: 15px;">
+                                        <a href="https://3d.cs.money/item/51742282229/" target="_blank" style="color: #00d1ff; text-decoration: none; font-size: 0.9rem;">
+                                            <i class="fa-solid fa-cube"></i> Visualizar em 3D
+                                        </a>
+                                    </p>
+                                    <p class="partner-sub" style="margin-bottom: 0; text-align: center;">Use o Cupom <a href="https://csgo-skins.com/?ref=BHS" target="_blank" class="platform-btn twitch-btn"><b>BHS</b></a> para pontuar!</p>
+                                </div>
+
+                                <div class="carousel-item" style="padding: 20px;">
+                                    <div class="hero-badge" style="background: var(--orange-tr); margin-bottom: 10px;">CSGO-SKINS</div>
+                                    <div style="width: 100%; max-width: 320px; aspect-ratio: 16 / 9; margin: 0 auto 15px auto; display: flex; align-items: center; justify-content: center;">
+                                        <a href="https://3d.cs.money/item/51890003443/" target="_blank" title="Visualizar em 3D" style="display: block; width: 100%; height: 100%;">
+                                            <img src="https://images.steamusercontent.com/ugc/11884377586490425761/32634AF56E311A5E94EA3FFD4272D694394487F7/" alt="AK-47 | Aphrodite" style="width: 100%; height: 100%; object-fit: contain;">
+                                        </a>
+                                    </div>
+                                    <h4 style="font-family: var(--font-cyber); font-size: 1.2rem; color: #fff; text-align: center; margin-bottom: 5px;">AK-47 | Aphrodite (FT)</h4>
+                                    <p style="text-align: center; margin-bottom: 15px;">
+                                        <a href="https://3d.cs.money/item/51890003443/" target="_blank" style="color: #00d1ff; text-decoration: none; font-size: 0.9rem;">
+                                            <i class="fa-solid fa-cube"></i> Visualizar em 3D
+                                        </a>
+                                    </p>
+                                    <p class="partner-sub" style="margin-bottom: 0; text-align: center;">Use o Cupom <a href="https://csgo-skins.com/?ref=BHS" target="_blank" class="platform-btn twitch-btn"><b>BHS</b></a> para pontuar!</p>
+                                </div>
+
+                                <div class="carousel-item" style="padding: 20px;">
+                                    <div class="hero-badge" style="background: var(--orange-tr); margin-bottom: 10px;">CSGO-SKINS</div>
+                                    <div style="width: 100%; max-width: 320px; aspect-ratio: 16 / 9; margin: 0 auto 15px auto; display: flex; align-items: center; justify-content: center;">
+                                        <a href="https://3d.cs.money/item/51890003443/" target="_blank" title="Visualizar em 3D" style="display: block; width: 100%; height: 100%;">
+                                            <img src="https://items.csgo-skins.com/images/5a7d19b524b979d792833d2179d079923f6c3281f1411b0b73ae6be609249699.webp" alt="AK-47 | Aphrodite" style="width: 100%; height: 100%; object-fit: contain;">
+                                        </a>
+                                    </div>
+                                    <h4 style="font-family: var(--font-cyber); font-size: 1.2rem; color: #fff; text-align: center; margin-bottom: 5px;">Broken Fang Gloves | Unhinged (BS)</h4>
+                                    <p style="text-align: center; margin-bottom: 15px;">
+                                        <a href="https://3d.cs.money/item/51890003443/" target="_blank" style="color: #00d1ff; text-decoration: none; font-size: 0.9rem;">
+                                            <i class="fa-solid fa-cube"></i> Visualizar em 3D
+                                        </a>
+                                    </p>
+                                    <p class="partner-sub" style="margin-bottom: 0; text-align: center;">Use o Cupom <a href="https://csgo-skins.com/?ref=BHS" target="_blank" class="platform-btn twitch-btn"><b>BHS</b></a> para pontuar!</p>
+                                </div>
+
+                                
+                                <div class="carousel-item" style="padding: 20px;">
+                                    <div class="hero-badge" style="background: var(--orange-tr); margin-bottom: 10px;">CSGO-SKINS</div>
+                                    <div style="width: 100%; max-width: 320px; aspect-ratio: 16 / 9; margin: 0 auto 15px auto; display: flex; align-items: center; justify-content: center;">
+                                        <a href="https://3d.cs.money/item/51890003443/" target="_blank" title="Visualizar em 3D" style="display: block; width: 100%; height: 100%;">
+                                            <img src="https://items.csgo-skins.com/images/55b2d1b2afe80fe9f4d4fbf51729733c12ddb00cc0e67a16d012ca3684fd1577.webp" alt="Huntsman Knife | Marble Fade " style="width: 100%; height: 100%; object-fit: contain;">
+                                        </a>
+                                    </div>
+                                    <h4 style="font-family: var(--font-cyber); font-size: 1.2rem; color: #fff; text-align: center; margin-bottom: 5px;">Huntsman Knife | Marble Fade (FN)</h4>
+                                    <p style="text-align: center; margin-bottom: 15px;">
+                                        <a href="https://3d.cs.money/item/52839848230/" target="_blank" style="color: #00d1ff; text-decoration: none; font-size: 0.9rem;">
+                                            <i class="fa-solid fa-cube"></i> Visualizar em 3D
+                                        </a>
+                                    </p>
+                                    <p class="partner-sub" style="margin-bottom: 0; text-align: center;">Use o Cupom <a href="https://csgo-skins.com/?ref=BHS" target="_blank" class="platform-btn twitch-btn"><b>BHS</b></a> para pontuar!</p>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="carousel-controls">
+                            <button class="carousel-btn prev" onclick="moveCarrosselAtivosAuto(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+                            <button class="carousel-btn next" onclick="moveCarrosselAtivosAuto(1)"><i class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- CARROSSEL 2: ATIVOS MANUAIS (CORRIGIDO) -->
+                <div class="sorteios-column finished-box">
+                    <h3><i class="fa-solid fa-clipboard-list" style="color: var(--blue-ct);"></i> ATIVOS MANUAIS (BHS)</h3>
+                    <p class="column-subtitle">Sorteios gerenciados pelo canal através do Gleam</p>
+
+                    <div class="past-giveaways-carousel">
+                        <div class="carousel-viewport" style="background: rgba(0,0,0,0.4); border-radius: 12px; border: 1px solid var(--border-rgba);">
+                            <!-- Corrigido id para carouselTrackAtivosManual -->
+                            <div class="carousel-track" id="carouselTrackAtivosManual">
+
+                                <div class="carousel-item" style="padding: 20px;">
+                                    <div class="hero-badge" style="background: var(--orange-tr); margin-bottom: 10px;">PELO GLEAM</div>
+                                    <div style="width: 100%; max-width: 320px; aspect-ratio: 16 / 9; margin: 0 auto 15px auto; display: flex; align-items: center; justify-content: center;">
+                                        <a href="https://3d.cs.money/item/51493503250/" target="_blank" title="Visualizar em 3D" style="display: block; width: 100%; height: 100%;">
+                                            <img src="https://cs.money/assets/images/dpr:2/rs:fit:0:0:0/q:90/f:webp/t:0:FF00FF:1:1/plain/https://screenshots.cs.money/csmoney2/734cfad47898b620335c58588da5057c_large_preview.png" alt="AK-47 | Disruptor Fantasma" style="width: 100%; height: 100%; object-fit: contain;">
+                                        </a>
+                                    </div>
+                                    <h4 style="font-family: var(--font-cyber); font-size: 1.2rem; color: #fff; text-align: center; margin-bottom: 5px;">AK-47 | Disruptor Fantasma</h4>
+                                    <p style="text-align: center; margin-bottom: 5px;">
+                                        <a href="https://3d.cs.money/item/51742282229/" target="_blank" style="color: #00d1ff; text-decoration: none; font-size: 0.9rem;">
+                                            <i class="fa-solid fa-cube"></i> Visualizar em 3D
+                                        </a>
+                                    </p>
+                                    <p class="partner-sub" style="margin-bottom: 0; text-align: center;">Inscreva-se pelo <a href="sorteios.html#gleam" target="_blank" class="platform-btn kick-btn"><b>GLEAM</b></a> para pontuar!</p>
+                                </div>
+                                
+                                <div class="carousel-item" style="padding: 20px;">
+                                    <div class="hero-badge" style="background: var(--orange-tr); margin-bottom: 10px;">PELO GLEAM</div>
+                                    <div style="width: 100%; max-width: 320px; aspect-ratio: 16 / 9; margin: 0 auto 15px auto; display: flex; align-items: center; justify-content: center;">
+                                        <a href="https://3d.cs.money/item/51897365851/" target="_blank" title="Visualizar em 3D" style="display: block; width: 100%; height: 100%;">
+                                            <img src="https://community.steamstatic.com/economy/image/i0CoZ81Ui0m-9KwlBY1L_18myuGuq1wfhWSaZgMttyVfPaERSR0Wqmu7LAocGIGz3UqlXOLrxM-vMGmW8VNxu5Dx60noTyLwiYbf_jdk7uW-V7R-OfObAXeR1eZJvOhuRz39kE1w4jiAzNiod3qTOgcgXpAlQ-ML5hjqxtHjZOrrtlHWit9EyCj9iDQJsHhCZP-wUg" alt="AWP - Fever Dream" style="width: 100%; height: 100%; object-fit: contain;">
+                                        </a>
+                                    </div>
+                                    <h4 style="font-family: var(--font-cyber); font-size: 1.2rem; color: #fff; text-align: center; margin-bottom: 5px;">AWP | Fever Dream (MW)</h4>
+                                    <p style="text-align: center; margin-bottom: 15px;">
+                                        <a href="https://3d.cs.money/item/51742282229/" target="_blank" style="color: #00d1ff; text-decoration: none; font-size: 0.9rem;">
+                                            <i class="fa-solid fa-cube"></i> Visualizar em 3D
+                                        </a>
+                                    </p>
+                                    <p class="partner-sub" style="margin-bottom: 0; text-align: center;">Inscreva-se pelo <a href="sorteios.html#gleam" target="_blank" class="platform-btn kick-btn"><b>GLEAM</b></a> para pontuar!</p>
+                                </div>
+
+                            </div>
+                        </div>
+                        <div class="carousel-controls">
+                            <!-- Corrigidos os eventos de clique para usar a função moveCarrosselAtivosManual -->
+                            <button class="carousel-btn prev" onclick="moveCarrosselAtivosManual(-1)"><i class="fa-solid fa-chevron-left"></i></button>
+                            <button class="carousel-btn next" onclick="moveCarrosselAtivosManual(1)"><i class="fa-solid fa-chevron-right"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <section class="block-section">
+            <div class="section-divider"><span>📋 PASSO A PASSO</span></div>
+            <div class="partners-grid step-giveaway-grid">
+                <div class="partner-card">
+                    <div class="partner-header">
+                        <i class="fa-solid fa-right-to-bracket p-icon icon-blue"></i>
+                        <h3>1. FAZER LOGIN</h3>
+                    </div>
+                    <p class="partner-desc">Conecte sua conta (Google, E-mail ou Redes Sociais) nos widgets do Gleam abaixo para começar.</p>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-header">
+                        <i class="fa-solid fa-list-check p-icon icon-orange"></i>
+                        <h3>2. CUMPRA AS MISSÕES</h3>
+                    </div>
+                    <p class="partner-desc">Siga o canal no YouTube, Twitch e X (Twitter) para acumular suas primeiras entradas e liberar bônus.</p>
+                </div>
+                <div class="partner-card">
+                    <div class="partner-header">
+                        <i class="fa-solid fa-ticket p-icon icon-blue"></i>
+                        <h3>3. USE O CUPOM BHS</h3>
+                    </div>
+                    <p class="partner-desc">Acesse o CSGO-Skins pela tarefa indicada, use o cupom <b>BHS</b> e garanta +50 entradas extras de uma vez!</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="gleam" class="block-section">
+            <div class="section-divider"><span>SISTEMA DE INSCRIÇÃO (WIDGETS ATIVOS)</span></div>
+            <div class="sorteios-split-grid">
+                
+                <div class="sorteios-column active-box" style="padding: 20px; background: rgba(10,10,10,0.6); border-radius: 16px;">
+                    <h3 style="font-family: var(--font-cyber); font-size: 1.2rem; margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                        <i class="fa-solid fa-circle-check text-blue"></i> SORTEIO 1: AK-47 | Disruptor Fantasma
+                    </h3>
+                    <div class="gleam-embed-container" style="width: 100%; min-height: 800px; display: flex; justify-content: center; background: rgba(0,0,0,0.2); border-radius: 12px; padding: 10px;">
+                        <iframe src="https://gleam.io/0aarD/ak-47-disruptor-fantasma" 
+                                height="800" 
+                                width="100%" 
+                                frameborder="0" 
+                                allowfullscreen 
+                                sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-presentation" 
+                                style="min-width: 320px; max-width: 540px; height: 800px; min-height: 700px; border: 1px solid var(--border-rgba); border-radius: 8px; background: transparent;">
+                        </iframe>
+                    </div>
+                </div>
+
+                <div class="sorteios-column active-box" style="padding: 20px; background: rgba(10,10,10,0.6); border-radius: 16px;">
+                    <h3 style="font-family: var(--font-cyber); font-size: 1.2rem; margin-bottom: 15px; display: flex; align-items: center; gap: 10px;">
+                        <i class="fa-solid fa-circle-check text-blue"></i> SORTEIO 2: AWP | FEVER DREAM
+                    </h3>
+                    <div class="gleam-embed-container" style="width: 100%; min-height: 800px; display: flex; justify-content: center; background: rgba(0,0,0,0.2); border-radius: 12px; padding: 10px;">
+                        <iframe src="https://gleam.io/UTv6R/embed?amp" 
+                                height="800" 
+                                width="100%" 
+                                frameborder="0" 
+                                allowfullscreen 
+                                sandbox="allow-scripts allow-same-origin allow-forms allow-popups allow-popups-to-escape-sandbox allow-presentation" 
+                                style="min-width: 320px; max-width: 540px; height: 800px; min-height: 800px; border: 1px solid var(--border-rgba); border-radius: 8px; background: transparent;">
+                        </iframe>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+        <section id="parceiros" class="block-section">
+            <div class="section-divider"><span>PARCEIROS OFICIAIS</span></div>
+            
+            <div class="partners-grid">
+                <div class="partner-card card-glow-blue">
+
+                    <a href="https://csgo-skins.com/?ref=BHS" target="_blank" class="video-container">
+                    
+                        <video autoplay muted loop playsinline class="partner-img-banner">
+                            <source src="https://csgo-skins.com/resources/events/roadtrip/marketing/en/stream-banner.webm" type="video/webm">
+                        </video>
+                    
+                    </a>
+                    
+                    <div class="partner-header">
+                        <i class="fa-solid fa-layer-group p-icon icon-blue"></i>
+                        <h3>CSGO-SKINS</h3>
+                    </div>
+                    
+                    <p class="partner-desc">
+                        USE O CÓDIGO:
+                        <span class="highlight-blue">BHS</span>
+                    </p>
+                    
+                    <p class="partner-sub">
+                        GANHE R$3 GRÁTIS + 10% BÔNUS
+                    </p>
+                    
+                    <a href="https://csgo-skins.com/?ref=BHS"
+                       target="_blank"
+                       class="btn-partner blue-bg">
+                         CUPOM BHS
+                    </a>
+                    
+                </div>
+                
+                <div class="partner-card card-glow-orange">
+                    <a href="https://pirateswap.com/?ref=bhs" target="_blank" class="video-container">
+                    
+                        <video autoplay muted loop playsinline class="partner-img-banner">
+                            <source src="https://pirateswap.com/video/stream_video/baner_on_stream.webm"
+                                    type="video/webm">
+                        </video>
+                    
+                    </a>
+                    
+                    <div class="partner-header">
+                        <i class="fa-solid fa-skull p-icon icon-orange"></i>
+                        <h3>PIRATESWAP</h3>
+                    </div>
+                    
+                    <p class="partner-desc">
+                        USE O CÓDIGO:
+                        <span class="highlight-orange">BHS</span>
+                    </p>
+                    
+                    <p class="partner-sub">
+                        GANHE 35% EXTRA DE BÔNUS
+                    </p>
+                    
+                    <a href="https://pirateswap.com/?ref=bhs"
+                       target="_blank"
+                       class="btn-partner orange-bg">
+                         ACESSAR PIRATE
+                    </a>
+                </div>
+                
+                <div class="partner-card card-glow-yellow">
+                
+                    <a href="https://cliente.in/aff.php?aff=571"
+                       target="_blank"
+                       class="video-container">
+                    
+                        <img
+                            src="https://brunohdmacedo.github.io/cs/img/Gif-720x247---TS3Host.gif"
+                            alt="TS3HOST - Parceria BHS"
+                            class="partner-img-banner gif-banner"
+                            loading="lazy">
+                    
+                    </a>
+                    
+                    <div class="partner-header">
+                        <i class="fa-solid fa-headphones p-icon icon-yellow"></i>
+                        <h3>TS3HOST</h3>
+                    </div>
+                    
+                    <p class="partner-desc">
+                        GANHE <span class="highlight-yellow">3 DIAS GRÁTIS</span>
+                    </p>
+                    
+                    <p class="partner-sub">
+                        E DESCONTO EXTRA EM TODO O SITE
+                    </p>
+                    
+                    <a href="https://cliente.in/aff.php?aff=571"
+                       target="_blank"
+                       class="btn-partner yellow-bg">
+                         ACESSAR TS3HOST
+                    </a>
+
+                </div>
+                
+            </div>
+
+            <div class="center-btn-box">
+                <a href="#cta-cupom" class="btn-outline-glow">VER TODOS PARCEIROS</a>
+            </div>
+        </section>
+
+        <section class="block-section">
+
+            <div class="section-divider">
+                <span>ÚLTIMOS GANHADORES</span>
+            </div>
+
+            <div class="sorteios-split-grid">
+
+                <!-- =================== AUTOMÁTICOS =================== -->
+                <div class="sorteios-column active-box">
+
+                    <h3>
+                        <i class="fa-solid fa-robot" style="color: var(--orange-tr);"></i>
+                        FINALIZADOS AUTOMÁTICOS
+                    </h3>
+
+                    <p class="column-subtitle">
+                        Histórico de prêmios gerados automaticamente pela plataforma parceira.
+                    </p>
+
+                    <div class="winner-card-auto">
+
+                        <img class="finished-skin"
+                             src="https://items.csgo-skins.com/images/48d6627a95e71ef7013c2e2593cd8132d4b53dffe42f360c7ded68b58ac306f7.webp"
+                             alt="Galil AR | Chromatic Aberration">
+
+                        <h4>★ Galil AR | Chromatic Aberration (MW)</h4>
+
+                        <div class="winner-card">
+
+                            <img class="winner-avatar"
+                                 src="https://avatars.akamai.steamstatic.com/20971b50a02d8d21254e7b65ae0b3b5754607a58_full.jpg"
+                                 alt="MrB1SK3L4">
+
+                            <div class="winner-info">
+
+                                <span class="winner-label">
+                                    🏆 Ganhador
+                                </span>
+
+                                <strong>MrB1SK3L4</strong>
+
+                                <small>
+                                    <i class="fa-solid fa-globe"></i>
+                                    csgo-skins.com
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- =================== GLEAM =================== -->
+                <div class="sorteios-column finished-box">
+
+                    <h3>
+                        <i class="fa-solid fa-clipboard-list" style="color: var(--blue-ct);"></i>
+                        FINALIZADOS MANUAIS
+                    </h3>
+
+                    <p class="column-subtitle">
+                        Ganhadores oficiais dos sorteios realizados pela comunidade BHS através do Gleam.
+                    </p>
+
+                    <div class="winner-card-auto">
+
+                        <img class="finished-skin"
+                             src="https://ss.bleikstore.com/35288133795%2F2.webp"
+                             alt="★ M4A1-S | Terror Noturno (MW)">
+
+                        <h4>★ M4A1-S | Terror Noturno (MW)</h4>
+
+                        <div class="winner-card">
+
+                            <img class="winner-avatar"
+                                 src="https://avatars.fastly.steamstatic.com/934c88c0fe24b78e82ebbe7a94705b3bc315945b_full.jpg"
+                                 alt="nordeste_12">
+
+                            <div class="winner-info">
+
+                                <span class="winner-label">
+                                    🏆 Ganhador
+                                </span>
+
+                                <strong>nordeste_12</strong>
+
+                                <small>
+                                    <i class="fa-solid fa-globe"></i>
+                                    Site do BHS via Gleam
+                                </small>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <section id="ao-vivo" class="block-section live-section">
+            <div class="live-container">
+                <div class="live-info">
+                    <div class="live-badge-status"><span class="pulse-dot"></span> AO VIVO AGORA</div>
+                    <h3>LIVE ON!</h3>
+                    <p>Vem trocar uma ideia e jogar com a tropa! Acompanhe a gameplay em alto nível e abertura de caixas nas plataformas:</p>
+                    <div class="live-platforms-btns">
+                        <a href="https://www.twitch.tv/bhsga" target="_blank" class="platform-btn twitch-btn">
+                            <i class="fa-brands fa-twitch"></i> TWITCH
+                        </a>
+                        <a href="https://www.kick.com/bhsga" target="_blank" class="platform-btn kick-btn">
+                            <i class="fa-brands fa-kickstarter-k"></i> KICK
+                        </a>
+                        <a href="https://www.youtube.com/@CanalDoBHS" target="_blank" class="platform-btn youtube-btn">
+                            <i class="fa-brands fa-youtube"></i> Youtube
+                        </a>
+                    </div>
+                    <a href="https://www.youtube.com/@CanalDoBHS" target="_blank" class="btn-assistir">ASSISTIR AGORA</a>
+                </div>
+                <div class="live-banner-preview">
+                    <picture><source srcset="img/lives.jxl" type="image/jxl"><img src="img/lives.webp" alt="Preview da Live do BHS" onerror="this.src='https://images.unsplash.com/photo-1542751371-adc38448a05e?q=80&width=600'"></picture>
+                </div>
+            </div>
+        </section>
+
+        <section id="redes-sociais" class="block-section">
+            <div class="section-divider"><span>REDES SOCIAIS</span></div>
+            <div class="social-links-bar-grid">
+                <a href="https://www.youtube.com/@CanaldoBHS" target="_blank" class="social-bar-item btn-glow-red">
+                    <i class="fa-brands fa-youtube red-color"></i>
+                    <div><span>YOUTUBE</span><small>/BHS</small></div>
+                </a>
+                <a href="https://www.twitch.tv/bhsga" target="_blank" class="social-bar-item btn-glow-purple">
+                    <i class="fa-brands fa-twitch purple-color"></i>
+                    <div><span>TWITCH</span><small>/BHS</small></div>
+                </a>
+                <a href="https://www.kick.com/bhsga" target="_blank" class="social-bar-item btn-glow-green">
+                    <i class="fa-solid fa-k green-color"></i>
+                    <div><span>KICK</span><small>/BHS</small></div>
+                </a>
+                <a href="https://instagram.com/brunohdmacedo" target="_blank" class="social-bar-item btn-glow-insta">
+                    <i class="fa-brands fa-instagram insta-color"></i>
+                    <div><span>INSTAGRAM</span><small>@BRUNOHDMACEDO</small></div>
+                </a>
+                <a href="https://x.com/brunohdmacedo" target="_blank" class="social-bar-item btn-glow-x">
+                    <i class="fa-brands fa-x-twitter"></i>
+                    <div><span>X (TWITTER)</span><small>@BRUNOHDMACEDO</small></div>
+                </a>
+                <a href="https://discord.gg/TCuVB3q2tR" target="_blank" class="social-bar-item btn-glow-discord">
+                    <i class="fa-brands fa-discord discord-color"></i>
+                    <div><span>DISCORD</span><small>ENTRAR</small></div>
+                </a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>&copy; 2026 BHS CS2 &mdash; Todos os direitos reservados.</p>
+            <small>Este site não possui afiliação direta com a Valve Corporation. Marcas registradas pertencem aos seus respectivos donos.</small>
         </div>
+    </footer>
 
-        <div class="socials-grid" style="margin-top:34px" data-reveal>
-          <a href="https://www.youtube.com/@brunohdmacedo" target="_blank" rel="noopener" class="social-chip">
-            <i class="fa-brands fa-youtube" style="color:var(--red)"></i><strong>YouTube</strong><small>@brunohdmacedo</small>
-          </a>
-          <a href="https://www.twitch.tv/bhsga" target="_blank" rel="noopener" class="social-chip">
-            <i class="fa-brands fa-twitch" style="color:var(--purple)"></i><strong>Twitch</strong><small>/bhsga</small>
-          </a>
-          <a href="https://www.kick.com/bhsga" target="_blank" rel="noopener" class="social-chip">
-            <i class="fa-solid fa-k" style="color:var(--doom)"></i><strong>Kick</strong><small>/bhsga</small>
-          </a>
-          <a href="https://instagram.com/brunohdmacedo" target="_blank" rel="noopener" class="social-chip">
-            <i class="fa-brands fa-instagram" style="color:var(--tr)"></i><strong>Instagram</strong><small>@brunohdmacedo</small>
-          </a>
-          <a href="https://x.com/brunohdmacedo" target="_blank" rel="noopener" class="social-chip">
-            <i class="fa-brands fa-x-twitter"></i><strong>X / Twitter</strong><small>@brunohdmacedo</small>
-          </a>
-          <a href="https://discord.gg/TCuVB3q2tR" target="_blank" rel="noopener" class="social-chip">
-            <i class="fa-brands fa-discord" style="color:var(--cyan)"></i><strong>Discord</strong><small>Entrar na Tropa</small>
-          </a>
+    <div id="live-popup-stream" class="hidden-popup">
+        <button class="close-popup-btn" onclick="fecharPopUpLive()"><i class="fa-solid fa-xmark"></i></button>
+        <div class="popup-badge"><span class="popup-pulse-dot"></span> AO VIVO AGORA</div>
+        <div class="popup-video-container">
+            <iframe src="https://player.twitch.tv/?channel=bhsga&parent=brunohdmacedo.github.io&muted=true" allowfullscreen="true" scrolling="no" height="100%" width="100%" frameBorder="0"></iframe>
         </div>
-      </div>
-    </section>
-
-  </main>
-
-  <footer class="comic-footer">
-    <div class="wrap footer-row">
-      <div>
-        <p>© 2026 BHS CS2 · youtube.com/@brunohdmacedo — Todos os direitos reservados.</p>
-        <small>Este site não possui afiliação direta com a Valve Corporation nem com a Marvel. Marcas registradas pertencem aos seus respectivos donos.</small>
-      </div>
-      <a href="../index.html" class="comic-btn btn-dark btn-sm">
-        <span><i class="fa-solid fa-atom"></i> Portfólio Científico (brunohdmacedo.tech)</span>
-      </a>
+        <div class="popup-footer">
+            <p>BHS está online agora!</p>
+            <a href="https://www.twitch.tv/bhsga" target="_blank" class="popup-join-btn">ENTRAR NA LIVE</a>
+        </div>
     </div>
-  </footer>
 
-  <div class="comic-toast" id="comic-toast" role="status" aria-live="polite">
-    <i class="fa-solid fa-bolt"></i>
-    <span></span>
-  </div>
+    <script type="text/javascript" src="https://widget.gleamjs.io/e.js" async></script>
+    <script src="main.js"></script>
+    <script src="particles.js"></script>
 
-  <script src="https://widget.gleamjs.io/e.js" async></script>
-  <script src="main.js" defer></script>
+    <script>
+        let idxAtivosAuto = 0;
+        let idxAtivosManual = 0;
+        let idxFinalizadosAuto = 0;
+        let idxFinalizadosManual = 0;
+
+        function moveCarrosselAtivosAuto(dir) {
+            const track = document.getElementById("carouselTrackAtivosAuto");
+            if(!track) return;
+            const items = track.querySelectorAll(".carousel-item");
+            if(items.length === 0) return;
+            idxAtivosAuto = (idxAtivosAuto + dir + items.length) % items.length;
+            track.style.transform = `translateX(${-idxAtivosAuto * 100}%)`;
+        }
+
+        function moveCarrosselAtivosManual(dir) {
+            const track = document.getElementById("carouselTrackAtivosManual");
+            if(!track) return;
+            const items = track.querySelectorAll(".carousel-item");
+            if(items.length === 0) return;
+            idxAtivosManual = (idxAtivosManual + dir + items.length) % items.length;
+            track.style.transform = `translateX(${-idxAtivosManual * 100}%)`;
+        }
+
+        function moveCarrosselFinalizadosAuto(dir) {
+            const track = document.getElementById("carouselTrackFinalizadosAuto");
+            if(!track) return;
+            const items = track.querySelectorAll(".carousel-item");
+            if(items.length === 0) return;
+            idxFinalizadosAuto = (idxFinalizadosAuto + dir + items.length) % items.length;
+            track.style.transform = `translateX(${-idxFinalizadosAuto * 100}%)`;
+        }
+
+        function moveCarrosselFinalizadosManual(dir) {
+            const track = document.getElementById("carouselTrackFinalizadosManual");
+            if(!track) return;
+            const items = track.querySelectorAll(".carousel-item");
+            if(items.length === 0) return;
+            idxFinalizadosManual = (idxFinalizadosManual + dir + items.length) % items.length;
+            track.style.transform = `translateX(${-idxFinalizadosManual * 100}%)`;
+        }
+
+        setInterval(() => moveCarrosselAtivosAuto(1), 6000);
+        setInterval(() => moveCarrosselAtivosManual(1), 8000);
+        setInterval(() => moveCarrosselFinalizadosAuto(1), 6500);
+        setInterval(() => moveCarrosselFinalizadosManual(1), 8500);
+    </script>
 </body>
 </html>
