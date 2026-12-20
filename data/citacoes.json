@@ -286,16 +286,16 @@
   "software": {
     "brumare": {
       "repo": "brunohdmacedo/brumare",
-      "version": "3.5.0",
-      "released_at": "2026-12-19T17:38:28Z",
+      "version": "3.5.2",
+      "released_at": "2026-12-20T01:05:27Z",
       "downloads": 50,
       "stars": 1,
       "url": "https://github.com/brunohdmacedo/brumare"
     },
     "capivatex": {
       "repo": "brunohdmacedo/capivatex",
-      "version": "1.9.0",
-      "released_at": "2026-12-19T17:53:13Z",
+      "version": "1.10.0",
+      "released_at": "2026-12-19T23:41:47Z",
       "downloads": 67,
       "stars": 1,
       "url": "https://github.com/brunohdmacedo/capivatex"
