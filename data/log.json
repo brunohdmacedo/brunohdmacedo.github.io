@@ -16,6 +16,24 @@
   {
    "data": "2026-12-20",
    "rotulo": "2026-12-20",
+   "titulo": "CapivaTeX 1.11.0",
+   "intro": "",
+   "itens": [
+    {
+     "cat": "conteudo",
+     "texto": "CapivaTeX 1.11.0 na lista \"Meus projetos\"; novidade: o painel de log explica cada erro ou aviso em português e tem o botão \"Corrigir\".",
+     "sub": []
+    },
+    {
+     "cat": "dados",
+     "texto": "data/citacoes.json com a versão e a data do Release.",
+     "sub": []
+    }
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "rotulo": "2026-12-20",
    "titulo": "Menu com CapivaTeX e EngFísica",
    "intro": "",
    "itens": [

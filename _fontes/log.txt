@@ -11,6 +11,11 @@ Quando a mensagem do commit era genérica ("Add files via upload"), a entrada
 descreve os arquivos que entraram no site naquele mês.
 
 
+2026-12-20 — CapivaTeX 1.11.0
+-----------------------------
+- [conteudo] CapivaTeX 1.11.0 na lista "Meus projetos"; novidade: o painel de log explica cada erro ou aviso em português e tem o botão "Corrigir".
+- [dados] data/citacoes.json com a versão e a data do Release.
+
 2026-12-20 — Menu com CapivaTeX e EngFísica
 -------------------------------------------
 - [design] Menu do topo com os links CapivaTeX e EngFísica, cada um com ícone e cor, igual ao do BrUMaRe; o menu vira botão só abaixo de 1400 px de largura.
