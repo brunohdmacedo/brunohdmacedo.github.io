@@ -15,6 +15,8 @@ ITENS = [
     ("laboratorio", "Laboratório", "laboratorio.html", "#34d399", '<path d="M9 3h6M10 3v6L4.6 18.8A1.5 1.5 0 0 0 5.9 21h12.2a1.5 1.5 0 0 0 1.3-2.2L14 9V3"/><path d="M7.2 15h9.6"/>'),
     ("brumare", "BrUMaRe", "brumare/", "#9A6BFF", '<path d="M3 8c3 4 6 4 9 0s6-4 9 0"/><path d="M3 17c3-4 6-4 9 0s6 4 9 0"/>'),
     ("tutorial", "Tutorial", "brumare/tutorial.html", "#fbbf24", '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/>'),
+    ("capivatex", "CapivaTeX", "capivatex/", "#22c55e", '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>'),
+    ("engfisica", "EngFísica", "engfisica/", "#38bdf8", '<ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(30 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-30 12 12)"/><circle cx="12" cy="12" r="1.6"/>'),
     ("trajetoria", "Trajetória", "trajetoria.html", "#f472b6", '<circle cx="6" cy="18" r="2"/><circle cx="18" cy="6" r="2"/><path d="M8 18h7a3 3 0 0 0 0-6H9a3 3 0 0 1 0-6h7"/>'),
     ("producao", "Produção", "producao.html", "#fb923c", '<path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h7M9 17h7"/>'),
     ("github", "GitHub", "github.html", "#94a3b8", '<path d="M9 19c-4.3 1.4-4.3-2.5-6-3m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12.3 12.3 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/>'),
@@ -60,7 +62,7 @@ def menu_app(atual, tutorial_href="tutorial.html"):
 
 
 def aplicar_app(raiz):
-    css = "<style id=\"menu-comum\">" + CSS.replace("{C}", "#links") + "#links{gap:18px}@media(max-width:1240px){.links{display:none!important}header.o .links{display:flex!important;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg2);padding:16px 28px;gap:14px;border-bottom:1px solid var(--line)}.bur{display:inline-grid!important}}</style>"
+    css = "<style id=\"menu-comum\">" + CSS.replace("{C}", "#links") + "#links{gap:18px}@media(max-width:1400px){.links{display:none!important}header.o .links{display:flex!important;position:absolute;top:64px;left:0;right:0;flex-direction:column;background:var(--bg2);padding:16px 28px;gap:14px;border-bottom:1px solid var(--line)}.bur{display:inline-grid!important}}</style>"
     for nome in sorted(os.listdir(raiz)):
         if not re.match(r"(index|tutorial(\.\w\w)?)\.html$", nome):
             continue

@@ -61,7 +61,7 @@ JSONLD = """<script type="application/ld+json">{"@context":"https://schema.org",
 def nav_html():
     """Mesmo menu do BrUMaRe (tools/menu_comum.py): mesmas páginas, cor e ícone de cada uma, BrUMaRe com as cores do logo."""
     import menu_comum as M
-    return "\n".join(M.link(k, "/brumare/" if k == "brumare" else "/brumare/tutorial.html" if k == "tutorial" else arq, None, "      ")
+    return "\n".join(M.link(k, "/" + arq if k in ("brumare", "tutorial", "capivatex", "engfisica") else arq, None, "      ")
                      for k, _r, arq, _c, _i in M.ITENS)
 
 

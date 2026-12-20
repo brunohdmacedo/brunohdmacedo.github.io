@@ -75,7 +75,7 @@ p{margin:0 0 1em;max-width:var(--medida);text-wrap:pretty}
 .icone:hover{color:var(--texto);border-color:var(--linha2)}
 .menu{display:none}
 .menu span{display:block;width:16px;height:1.6px;background:currentColor;margin:2.5px 0;transition:transform .25s}
-@media (max-width:1080px){
+@media (max-width:1400px){
   .menu{display:grid;place-content:center}
   .nav{position:fixed;inset:68px 0 auto 0;flex-direction:column;gap:0;background:var(--fundo);border-bottom:1px solid var(--linha);padding:10px 20px 18px;
     transform:translateY(-8px);opacity:0;visibility:hidden;transition:opacity .2s,transform .2s,visibility .2s;margin:0;max-height:calc(100vh - 68px);overflow:auto}

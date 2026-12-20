@@ -11,6 +11,11 @@ Quando a mensagem do commit era genérica ("Add files via upload"), a entrada
 descreve os arquivos que entraram no site naquele mês.
 
 
+2026-12-20 — Menu com CapivaTeX e EngFísica
+-------------------------------------------
+- [design] Menu do topo com os links CapivaTeX e EngFísica, cada um com ícone e cor, igual ao do BrUMaRe; o menu vira botão só abaixo de 1400 px de largura.
+- [brumare] O mesmo menu (tools/menu_comum.py) agora é aplicado nas páginas do BrUMaRe.
+
 2026-12-20 — Novas versões: BrUMaRe 3.5.4 e CapivaTeX 1.10.2
 ------------------------------------------------------------
 - [brumare] Páginas Software e inicial com o BrUMaRe 3.5.4; novidade: uma só logo (a atual) em PDFs, ícones e imagem de compartilhamento.

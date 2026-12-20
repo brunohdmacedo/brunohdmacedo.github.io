@@ -16,6 +16,24 @@
   {
    "data": "2026-12-20",
    "rotulo": "2026-12-20",
+   "titulo": "Menu com CapivaTeX e EngFísica",
+   "intro": "",
+   "itens": [
+    {
+     "cat": "design",
+     "texto": "Menu do topo com os links CapivaTeX e EngFísica, cada um com ícone e cor, igual ao do BrUMaRe; o menu vira botão só abaixo de 1400 px de largura.",
+     "sub": []
+    },
+    {
+     "cat": "brumare",
+     "texto": "O mesmo menu (tools/menu_comum.py) agora é aplicado nas páginas do BrUMaRe.",
+     "sub": []
+    }
+   ]
+  },
+  {
+   "data": "2026-12-20",
+   "rotulo": "2026-12-20",
    "titulo": "Novas versões: BrUMaRe 3.5.4 e CapivaTeX 1.10.2",
    "intro": "",
    "itens": [
