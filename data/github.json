@@ -1,24 +1,54 @@
 {
- "atualizado": "2026-12-15T06:50:15+00:00",
+ "atualizado": "2026-12-21T19:12:32+00:00",
  "fonte": "arquivo",
  "perfil": {
   "nome": "Bruno Macedo",
   "bio": "📚 Bachelor's in Engineering Physics @UNILA\r\n🔬 Researcher in Materials Science using Machine Learning (AI)\r\n🧪 Member of GANEL & Time Series Data Mining Group",
   "foto": "https://avatars.githubusercontent.com/u/16247638?v=4",
-  "repos": 161,
+  "repos": 163,
   "seguidores": 19,
   "seguindo": 40,
   "desde": "2015-12-10T23:02:33Z"
  },
  "repos": [
   {
-   "nome": "BRuMaRe",
-   "url": "https://github.com/brunohdmacedo/BRuMaRe",
+   "nome": "engfisica",
+   "url": "https://github.com/brunohdmacedo/engfisica",
+   "descricao": "Site para dados da Engenharia Física",
+   "fork": false,
+   "arquivado": false,
+   "criado": "2026-12-16T03:25:37Z",
+   "atualizado": "2026-12-20T05:09:03Z",
+   "linguagem": "JavaScript",
+   "estrelas": 1,
+   "forks": 0,
+   "topicos": [],
+   "site": "http://brunohdmacedo.tech/engfisica/",
+   "licenca": "MIT"
+  },
+  {
+   "nome": "capivatex",
+   "url": "https://github.com/brunohdmacedo/capivatex",
+   "descricao": "Capivatex o seu compilador de LaTeX local/Online.",
+   "fork": false,
+   "arquivado": false,
+   "criado": "2026-12-15T21:34:02Z",
+   "atualizado": "2026-12-20T05:08:46Z",
+   "linguagem": "TypeScript",
+   "estrelas": 1,
+   "forks": 0,
+   "topicos": [],
+   "site": "http://brunohdmacedo.tech/capivatex/",
+   "licenca": "AGPL-3.0"
+  },
+  {
+   "nome": "brumare",
+   "url": "https://github.com/brunohdmacedo/brumare",
    "descricao": "BrUMaRe bands, DOS and density  Brillouin-zone Utilities for Materials Research  Drop the files of your calculation and get band structures, DOS, PDOS and projected bands with spin up and down, for any material. Reads CASTEP, VASP, SIESTA, Quantum ESPRESSO and ORCA.",
    "fork": false,
    "arquivado": false,
    "criado": "2026-11-20T22:08:45Z",
-   "atualizado": "2026-12-11T03:11:20Z",
+   "atualizado": "2026-12-20T05:08:30Z",
    "linguagem": "HTML",
    "estrelas": 1,
    "forks": 0,
@@ -31,7 +61,7 @@
     "physical-computing",
     "physics"
    ],
-   "site": "https://brunohdmacedo.tech/brumare/",
+   "site": "http://brunohdmacedo.tech/brumare/",
    "licenca": "GPL-3.0"
   },
   {
@@ -461,12 +491,12 @@
    "fork": false,
    "arquivado": false,
    "criado": "2024-09-10T21:23:09Z",
-   "atualizado": "2026-12-14T13:23:55Z",
+   "atualizado": "2026-12-21T04:53:22Z",
    "linguagem": "Python",
    "estrelas": 2,
    "forks": 0,
    "topicos": [],
-   "site": "",
+   "site": "https://brunohdmacedo.tech/brunohdmacedo/",
    "licenca": ""
   },
   {
@@ -2021,7 +2051,7 @@
    "fork": false,
    "arquivado": false,
    "criado": "2023-09-04T01:16:41Z",
-   "atualizado": "2026-12-15T06:40:56Z",
+   "atualizado": "2026-12-21T18:58:34Z",
    "linguagem": "HTML",
    "estrelas": 3,
    "forks": 0,
