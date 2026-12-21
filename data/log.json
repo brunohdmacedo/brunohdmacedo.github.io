@@ -14,6 +14,24 @@
  },
  "entradas": [
   {
+   "data": "2026-12-21",
+   "rotulo": "2026-12-21",
+   "titulo": "Laboratório na página inicial",
+   "intro": "",
+   "itens": [
+    {
+     "cat": "design",
+     "texto": "\"Laboratório\" saiu do menu do topo; as seis simulações agora ficam no Início, logo depois de \"Por onde começar\".",
+     "sub": []
+    },
+    {
+     "cat": "infra",
+     "texto": "Página laboratorio.html removida (sitemap, cache offline e página 404 atualizados); endereços antigos levam a /#laboratorio.",
+     "sub": []
+    }
+   ]
+  },
+  {
    "data": "2026-12-20",
    "rotulo": "2026-12-20",
    "titulo": "CapivaTeX 1.11.0",

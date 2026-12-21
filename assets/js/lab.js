@@ -1,4 +1,4 @@
-/* lab.js — as seis simulações da página Laboratório. Unidades naturais (ħ = m = 1) onde não indicado. */
+/* lab.js — as seis simulações do Laboratório (seção do Início). Unidades naturais (ħ = m = 1) onde não indicado. */
 (function () {
   'use strict';
   window.PAGINAS = window.PAGINAS || {};

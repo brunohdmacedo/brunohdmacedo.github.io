@@ -2,7 +2,7 @@
    que bate numa barreira com "404" escrito e quase todo volta (ilustração, não um cálculo). */
 (function () {
   'use strict';
-  var PAGS = ['/', '/sobre.html', '/pesquisa.html', '/laboratorio.html', '/software.html', '/trajetoria.html', '/producao.html', '/github.html', '/contato.html', '/brumare/', '/brumare/tutorial.html', '/capivatech/'];
+  var PAGS = ['/', '/sobre.html', '/pesquisa.html', '/software.html', '/trajetoria.html', '/producao.html', '/github.html', '/contato.html', '/brumare/', '/brumare/tutorial.html', '/capivatech/'];
   function dist(a, b) {
     var m = a.length, n = b.length, d = [], i, j;
     for (i = 0; i <= m; i++) { d[i] = [i]; } for (j = 1; j <= n; j++) d[0][j] = j;

@@ -58,7 +58,7 @@
 
   document.getElementById('ano').textContent = new Date().getFullYear();
   // endereços da página antiga (uma página só, com âncoras) levam às páginas novas
-  var ANTIGAS = {sobre: 'sobre.html', pesquisa: 'pesquisa.html', lab: 'laboratorio.html', trajetoria: 'trajetoria.html', premios: 'trajetoria.html#premios',
+  var ANTIGAS = {sobre: 'sobre.html', pesquisa: 'pesquisa.html', lab: 'index.html#laboratorio', trajetoria: 'trajetoria.html', premios: 'trajetoria.html#premios',
     producao: 'producao.html', atuacao: 'trajetoria.html#premios', contato: 'contato.html', 'sobre-brumare': 'software.html'};
   if ((raiz.dataset.page === 'inicio') && ANTIGAS[location.hash.slice(1)]) location.replace(ANTIGAS[location.hash.slice(1)]);
 
@@ -223,12 +223,13 @@
     desenharBandas();
     comuns(main);
     if (limparAtual) { try { limparAtual(); } catch (e) {} limparAtual = null; }
-    var f = window.PAGINAS[nome];
-    if (f) { try { limparAtual = f(main) || null; } catch (e) { console.error(e); } }
+    var fs = [window.PAGINAS[nome]].concat(nome === 'inicio' ? [window.PAGINAS.laboratorio] : []).filter(Boolean), lims = [];   // o Laboratório mora no fim do Início
+    fs.forEach(function (f) { try { var l = f(main); if (l) lims.push(l); } catch (e) { console.error(e); } });
+    limparAtual = lims.length ? function () { lims.forEach(function (l) { try { l(); } catch (e) {} }); } : null;
   }
 
   /* ---------- navegação sem recarregar (com View Transitions quando houver) ---------- */
-  var PAGS = ['index.html', 'sobre.html', 'pesquisa.html', 'laboratorio.html', 'software.html', 'trajetoria.html', 'producao.html', 'github.html', 'contato.html', 'log.html'];
+  var PAGS = ['index.html', 'sobre.html', 'pesquisa.html', 'software.html', 'trajetoria.html', 'producao.html', 'github.html', 'contato.html', 'log.html'];
   var cache = {};                                           // páginas já pedidas (pré-carregadas ao passar o mouse)
   function buscar(url) {
     var k = url.split('#')[0];

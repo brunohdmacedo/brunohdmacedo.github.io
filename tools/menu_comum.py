@@ -12,7 +12,6 @@ ITENS = [
     ("inicio", "Início", "index.html", "#2dd4bf", '<path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>'),
     ("sobre", "Sobre", "sobre.html", "#60a5fa", '<circle cx="12" cy="8" r="4"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6"/>'),
     ("pesquisa", "Pesquisa", "pesquisa.html", "#a78bfa", '<ellipse cx="12" cy="12" rx="10" ry="4"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(120 12 12)"/><circle cx="12" cy="12" r="1.4"/>'),
-    ("laboratorio", "Laboratório", "laboratorio.html", "#34d399", '<path d="M9 3h6M10 3v6L4.6 18.8A1.5 1.5 0 0 0 5.9 21h12.2a1.5 1.5 0 0 0 1.3-2.2L14 9V3"/><path d="M7.2 15h9.6"/>'),
     ("brumare", "BrUMaRe", "brumare/", "#9A6BFF", '<path d="M3 8c3 4 6 4 9 0s6-4 9 0"/><path d="M3 17c3-4 6-4 9 0s6 4 9 0"/>'),
     ("tutorial", "Tutorial", "brumare/tutorial.html", "#fbbf24", '<path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/>'),
     ("capivatex", "CapivaTeX", "capivatex/", "#22c55e", '<path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>'),

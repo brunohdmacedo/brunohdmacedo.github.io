@@ -11,6 +11,11 @@ Quando a mensagem do commit era genérica ("Add files via upload"), a entrada
 descreve os arquivos que entraram no site naquele mês.
 
 
+2026-12-21 — Laboratório na página inicial
+------------------------------------------
+- [design] "Laboratório" saiu do menu do topo; as seis simulações agora ficam no Início, logo depois de "Por onde começar".
+- [infra] Página laboratorio.html removida (sitemap, cache offline e página 404 atualizados); endereços antigos levam a /#laboratorio.
+
 2026-12-20 — CapivaTeX 1.11.0
 -----------------------------
 - [conteudo] CapivaTeX 1.11.0 na lista "Meus projetos"; novidade: o painel de log explica cada erro ou aviso em português e tem o botão "Corrigir".
