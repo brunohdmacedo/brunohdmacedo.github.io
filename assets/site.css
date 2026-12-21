@@ -537,3 +537,6 @@ img,svg,video,canvas{max-width:100%}
 .baixar b{font-size:1.05rem}
 .baixar span{color:var(--suave);font-size:.88rem}
 .baixar-nota{margin-top:16px;color:var(--suave);font-size:.92rem}
+
+.lead-lab{color:var(--suave);margin:-6px 0 22px;max-width:60ch}
+#laboratorio{scroll-margin-top:90px}
