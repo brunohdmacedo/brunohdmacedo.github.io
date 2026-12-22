@@ -16,6 +16,29 @@
   {
    "data": "2026-12-22",
    "rotulo": "2026-12-22",
+   "titulo": "Novas versões: BrUMaRe 3.8.0, CapivaTeX 1.14.0 e EngFísica 1.18",
+   "intro": "",
+   "itens": [
+    {
+     "cat": "brumare",
+     "texto": "Páginas Software e inicial com o BrUMaRe 3.8.0; novidade: indicador de versão sempre visível ao lado de \"Editar e exportar\" (verde atualizado, vermelho com a versão nova) e pop-up de atualização.",
+     "sub": []
+    },
+    {
+     "cat": "conteudo",
+     "texto": "CapivaTeX 1.14.0 e EngFísica 1.18 na lista \"Meus projetos\"; novidade nos dois: versão no rodapé (verde ou vermelho) e pop-up quando a versão instalada não é a mais nova. CapivaTeX com atualização assinada; EngFísica com instalação corrigida no macOS e pacotes de Linux de volta ao Release.",
+     "sub": []
+    },
+    {
+     "cat": "dados",
+     "texto": "data/citacoes.json com as versões, as datas dos Releases e os downloads.",
+     "sub": []
+    }
+   ]
+  },
+  {
+   "data": "2026-12-22",
+   "rotulo": "2026-12-22",
    "titulo": "Novas versões: BrUMaRe 3.6.0, CapivaTeX 1.12.0 e EngFísica 1.15",
    "intro": "",
    "itens": [
