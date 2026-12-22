@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "orcid": "0000-0002-8152-0950",
-  "updated_at": "2026-12-21T18:58:32+00:00",
+  "updated_at": "2026-12-22T16:48:01+00:00",
   "sources": {
     "openalex": {
       "works_found": 2,
       "orcid": "0000-0002-8152-0950",
       "status": "ok",
-      "updated_at": "2026-12-21T18:58:29+00:00",
+      "updated_at": "2026-12-22T16:47:58+00:00",
       "total_citations": 1,
       "h_index": 1
     },
@@ -19,7 +19,7 @@
         "Índice_h": 1,
         "Índice_i10": 0
       },
-      "updated_at": "2026-12-21T18:58:30+00:00",
+      "updated_at": "2026-12-22T16:47:58+00:00",
       "matched_publications": 2,
       "total_citations_matched": 2,
       "h_index_matched": 1
@@ -27,11 +27,11 @@
     "orcid": {
       "status": "ok",
       "works_found": 6,
-      "updated_at": "2026-12-21T18:58:31+00:00"
+      "updated_at": "2026-12-22T16:47:59+00:00"
     },
     "github": {
       "status": "ok",
-      "updated_at": "2026-12-21T18:58:32+00:00"
+      "updated_at": "2026-12-22T16:48:01+00:00"
     }
   },
   "metrics": {
@@ -288,7 +288,7 @@
       "repo": "brunohdmacedo/brumare",
       "version": "3.6.0",
       "released_at": "2026-12-22T02:32:34Z",
-      "downloads": 88,
+      "downloads": 97,
       "stars": 1,
       "url": "https://github.com/brunohdmacedo/brumare"
     },
@@ -296,7 +296,7 @@
       "repo": "brunohdmacedo/capivatex",
       "version": "1.12.0",
       "released_at": "2026-12-22T02:33:40Z",
-      "downloads": 114,
+      "downloads": 124,
       "stars": 1,
       "url": "https://github.com/brunohdmacedo/capivatex"
     },
@@ -304,7 +304,7 @@
       "repo": "brunohdmacedo/engfisica",
       "version": "1.15",
       "released_at": "2026-12-22T02:22:53Z",
-      "downloads": 25,
+      "downloads": 45,
       "stars": 1,
       "url": "https://github.com/brunohdmacedo/engfisica"
     }
