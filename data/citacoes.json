@@ -286,25 +286,25 @@
   "software": {
     "brumare": {
       "repo": "brunohdmacedo/brumare",
-      "version": "3.6.0",
-      "released_at": "2026-12-22T02:32:34Z",
-      "downloads": 97,
+      "version": "3.8.0",
+      "released_at": "2026-12-22T20:45:27Z",
+      "downloads": 116,
       "stars": 1,
       "url": "https://github.com/brunohdmacedo/brumare"
     },
     "capivatex": {
       "repo": "brunohdmacedo/capivatex",
-      "version": "1.12.0",
-      "released_at": "2026-12-22T02:33:40Z",
-      "downloads": 124,
+      "version": "1.14.0",
+      "released_at": "2026-12-22T20:40:41Z",
+      "downloads": 162,
       "stars": 1,
       "url": "https://github.com/brunohdmacedo/capivatex"
     },
     "engfisica": {
       "repo": "brunohdmacedo/engfisica",
-      "version": "1.15",
-      "released_at": "2026-12-22T02:22:53Z",
-      "downloads": 45,
+      "version": "1.18",
+      "released_at": "2026-12-22T20:39:37Z",
+      "downloads": 71,
       "stars": 1,
       "url": "https://github.com/brunohdmacedo/engfisica"
     }
