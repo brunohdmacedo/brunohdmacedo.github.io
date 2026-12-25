@@ -2137,3 +2137,11 @@ body.modo-calmo *::after {
 .carousel-multi .slide-img-wrap, .carousel-mini .slide-img-wrap { aspect-ratio: auto; height: 150px; }
 .carousel-multi .slide-img-wrap img, .carousel-mini .slide-img-wrap img { height: 150px; width: 100%; object-fit: contain; }
 .carousel-multi .carousel-slide h4 { position: relative; }
+.carousel-mini { min-width: 0; max-width: 100%; }
+.winners-panel { min-width: 0; }
+.slide-winner img { flex: none; border-radius: 4px; }
+@media (max-width: 640px) {
+  .carousel-multi.carousel-box, .carousel-mini.carousel-box { padding: 12px; }
+  .carousel-multi .carousel-slide, .carousel-mini .carousel-slide { padding: 16px 8px; }
+  .carousel-multi .carousel-controls, .carousel-mini .carousel-controls { flex-wrap: wrap; justify-content: center; }
+}
