@@ -2119,3 +2119,21 @@ body.modo-calmo *::after {
 @media (max-width: 560px) {
   .pixel-heroes-grid { grid-template-columns: repeat(2, 1fr); }
 }
+
+/* Carrosséis de sorteios e ganhadores */
+.carousel-multi { --per: 3; }
+.carousel-multi .carousel-slide { min-width: calc(100% / var(--per)); }
+.carousel-mini { --per: 1; display: flex; flex-direction: column; gap: 12px; }
+.carousel-mini .slide-img-wrap { max-width: 220px; }
+.carousel-box .carousel-viewport, .carousel-box .carousel-track { min-width: 0; }
+.slide-meta { color: var(--muted); font-size: 0.86rem; }
+.slide-meta b { color: var(--gold); }
+.slide-winner { display: flex; align-items: center; gap: 10px; text-align: left; color: #fff; }
+.slide-winner img { width: 40px; height: 40px; border: 2px solid var(--ink); object-fit: cover; }
+.slide-winner small { display: block; color: var(--muted); }
+.carousel-multi .carousel-dots, .carousel-mini .carousel-dots { flex-wrap: wrap; }
+@media (max-width: 1000px) { .carousel-multi { --per: 2; } }
+@media (max-width: 640px) { .carousel-multi { --per: 1; } }
+.carousel-multi .slide-img-wrap, .carousel-mini .slide-img-wrap { aspect-ratio: auto; height: 150px; }
+.carousel-multi .slide-img-wrap img, .carousel-mini .slide-img-wrap img { height: 150px; width: 100%; object-fit: contain; }
+.carousel-multi .carousel-slide h4 { position: relative; }

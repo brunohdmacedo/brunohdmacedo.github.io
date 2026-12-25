@@ -268,6 +268,15 @@
     counters.forEach(function (c) { cio.observe(c); });
   }
 
+  /* Banners dos parceiros: alguns navegadores adiam o autoplay */
+  document.querySelectorAll('.partner-media video').forEach(function (v) {
+    v.muted = true;
+    function play() { var p = v.play(); if (p && p.catch) p.catch(function () {}); }
+    play();
+    document.addEventListener('pointerdown', play, { once: true });
+    document.addEventListener('visibilitychange', function () { if (!document.hidden) play(); });
+  });
+
   /* 10. Motor universal de carrosséis ([data-carousel]) — sorteios.html */
   document.querySelectorAll('[data-carousel]').forEach(function (root) {
     var track = root.querySelector('.carousel-track');
@@ -279,23 +288,28 @@
 
     var idx = 0;
     var timer = null;
+    var per = 1;
+    var pages = slides.length;
     var interval = parseInt(root.dataset.interval, 10) || 6000;
 
-    if (dotsWrap) {
+    function layout() {
+      per = parseInt(getComputedStyle(root).getPropertyValue('--per'), 10) || 1;
+      pages = Math.max(1, slides.length - per + 1);
+      if (!dotsWrap) return;
       dotsWrap.innerHTML = '';
-      slides.forEach(function (_, i) {
+      for (var i = 0; i < pages; i++) {
         var dot = document.createElement('button');
         dot.type = 'button';
-        dot.className = 'carousel-dot' + (i === 0 ? ' active' : '');
-        dot.setAttribute('aria-label', 'Item ' + (i + 1));
-        dot.addEventListener('click', function () { go(i); restart(); });
+        dot.className = 'carousel-dot';
+        dot.setAttribute('aria-label', 'Posição ' + (i + 1));
+        dot.addEventListener('click', (function (n) { return function () { go(n); restart(); }; })(i));
         dotsWrap.appendChild(dot);
-      });
+      }
     }
 
     function go(n) {
-      idx = (n + slides.length) % slides.length;
-      track.style.transform = 'translateX(' + (-idx * 100) + '%)';
+      idx = (n + pages) % pages;
+      track.style.transform = 'translateX(' + (-idx * 100 / per) + '%)';
       if (dotsWrap) {
         dotsWrap.querySelectorAll('.carousel-dot').forEach(function (d, i) {
           d.classList.toggle('active', i === idx);
@@ -315,6 +329,9 @@
     if (nextBtn) nextBtn.addEventListener('click', function () { go(idx + 1); restart(); });
     root.addEventListener('mouseenter', function () { clearInterval(timer); });
     root.addEventListener('mouseleave', start);
+    window.addEventListener('resize', function () { layout(); go(Math.min(idx, pages - 1)); });
+    layout();
+    go(0);
     start();
   });
 
