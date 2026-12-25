@@ -1,5 +1,5 @@
 /* ==========================================================================
-   BHS CS2 · @brunohdmacedo — MOTOR UNIFICADO (DOOMSDAY × X-MEN '97)
+   BHS CS2 · @CanalDoBHS — MOTOR UNIFICADO (DOOMSDAY × X-MEN '97)
    Atende: index.html · sorteios.html · eclypse.html
    ========================================================================== */
 (function () {
@@ -339,7 +339,7 @@
   var MAP_DATA = {
     mirage: [
       { title: 'Smoke Janelão da Base TR', desc: 'Bloqueio instantâneo do AWP no meio para domínio de ligação e L.', side: 'TR' },
-      { title: 'Combo Execução Bomb B (Mercado + Janela)', desc: 'Série "5 Smokes no Bomb B da Mirage" direto do @brunohdmacedo.', side: 'TR' },
+      { title: 'Combo Execução Bomb B (Mercado + Janela)', desc: 'Série "5 Smokes no Bomb B da Mirage" direto do @CanalDoBHS.', side: 'TR' },
       { title: 'Retake Cabecinha & Escada', desc: 'Controle de tempo no pós-plant e atraso de execução no bomb A.', side: 'CT' }
     ],
     inferno: [
