@@ -14,6 +14,29 @@
  },
  "entradas": [
   {
+   "data": "2026-12-25",
+   "rotulo": "2026-12-25",
+   "titulo": "Novas versões: BrUMaRe 3.9.0 e CapivaTeX 1.14.2",
+   "intro": "",
+   "itens": [
+    {
+     "cat": "brumare",
+     "texto": "Páginas Software e inicial com o BrUMaRe 3.9.0; novidade: opções \"Sem rótulo do eixo de energia\" e \"Sem rótulo do eixo da DOS\" para as figuras de DOS, PDOS e bandas.",
+     "sub": []
+    },
+    {
+     "cat": "conteudo",
+     "texto": "CapivaTeX 1.14.2 na lista \"Meus projetos\"; novidade: \\brumare{nome} segue o .tex enviado pelo BrUMaRe, a árvore de pastas se atualiza e arquivos com o mesmo nome são substituídos pelo mais novo.",
+     "sub": []
+    },
+    {
+     "cat": "dados",
+     "texto": "data/citacoes.json com as versões, as datas dos Releases e os downloads.",
+     "sub": []
+    }
+   ]
+  },
+  {
    "data": "2026-12-24",
    "rotulo": "2026-12-24",
    "titulo": "Novas versões: BrUMaRe 3.8.4, CapivaTeX 1.14.1 e EngFísica 1.19",
