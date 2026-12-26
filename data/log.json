@@ -14,6 +14,19 @@
  },
  "entradas": [
   {
+   "data": "2026-12-26",
+   "rotulo": "2026-12-26",
+   "titulo": "Menu do site sem o Tutorial do BrUMaRe",
+   "intro": "",
+   "itens": [
+    {
+     "cat": "design",
+     "texto": "O item \"Tutorial\" saiu do menu do site principal; ele continua no menu das páginas do BrUMaRe (aplicativo e tutorial em 6 idiomas) e no cartão \"Tutorial\" da página Software.",
+     "sub": []
+    }
+   ]
+  },
+  {
    "data": "2026-12-25",
    "rotulo": "2026-12-25",
    "titulo": "Novas versões: BrUMaRe 3.9.0 e CapivaTeX 1.14.2",
