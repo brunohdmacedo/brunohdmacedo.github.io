@@ -2151,3 +2151,5 @@ body.modo-calmo *::after {
 
 .danger-grid > * { min-width: 0; }
 .cmd-card-head { flex-wrap: wrap; }
+
+.video-frame.kick-frame { aspect-ratio: auto; height: 560px; }
