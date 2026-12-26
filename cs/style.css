@@ -2145,3 +2145,6 @@ body.modo-calmo *::after {
   .carousel-multi .carousel-slide, .carousel-mini .carousel-slide { padding: 16px 8px; }
   .carousel-multi .carousel-controls, .carousel-mini .carousel-controls { flex-wrap: wrap; justify-content: center; }
 }
+
+.giveaway-main { min-width: 0; display: flex; flex-direction: column; gap: 14px; }
+.giveaway-main h3 { font-family: var(--f-comic); font-size: 1.85rem; color: var(--gold); text-shadow: 3px 3px 0 var(--ink); }
