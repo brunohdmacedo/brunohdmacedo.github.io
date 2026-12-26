@@ -11,6 +11,10 @@ Quando a mensagem do commit era genérica ("Add files via upload"), a entrada
 descreve os arquivos que entraram no site naquele mês.
 
 
+2026-12-26 — Menu do site sem o Tutorial do BrUMaRe
+---------------------------------------------------
+- [design] O item "Tutorial" saiu do menu do site principal; ele continua no menu das páginas do BrUMaRe (aplicativo e tutorial em 6 idiomas) e no cartão "Tutorial" da página Software.
+
 2026-12-25 — Novas versões: BrUMaRe 3.9.0 e CapivaTeX 1.14.2
 ------------------------------------------------------------
 - [brumare] Páginas Software e inicial com o BrUMaRe 3.9.0; novidade: opções "Sem rótulo do eixo de energia" e "Sem rótulo do eixo da DOS" para as figuras de DOS, PDOS e bandas.
