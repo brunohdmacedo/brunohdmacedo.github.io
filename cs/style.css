@@ -1593,8 +1593,8 @@ body.modo-calmo *::after {
   background: #04070D;
   border: 1.5px solid #223055;
   padding: 8px 10px;
-  overflow-x: auto;
-  white-space: nowrap;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
 }
 
 .media-tabs {
@@ -2148,3 +2148,6 @@ body.modo-calmo *::after {
 
 .giveaway-main { min-width: 0; display: flex; flex-direction: column; gap: 14px; }
 .giveaway-main h3 { font-family: var(--f-comic); font-size: 1.85rem; color: var(--gold); text-shadow: 3px 3px 0 var(--ink); }
+
+.danger-grid > * { min-width: 0; }
+.cmd-card-head { flex-wrap: wrap; }
