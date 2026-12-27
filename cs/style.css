@@ -2153,3 +2153,10 @@ body.modo-calmo *::after {
 .cmd-card-head { flex-wrap: wrap; }
 
 .video-frame.kick-frame { aspect-ratio: auto; height: 560px; }
+
+a.partner-media { position: relative; display: block; }
+.promo-badge {
+  position: absolute; top: 8px; right: 8px; max-width: 60%;
+  background: var(--gold); color: var(--ink-text); border: 2px solid var(--ink);
+  padding: 3px 8px; font-family: var(--f-hud); font-weight: 700; font-size: 0.72rem; line-height: 1.25; text-align: right;
+}

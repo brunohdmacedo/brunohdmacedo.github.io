@@ -268,6 +268,11 @@
     counters.forEach(function (c) { cio.observe(c); });
   }
 
+  /* Promoções com prazo somem sozinhas depois da data em data-until */
+  document.querySelectorAll('.promo-badge[data-until]').forEach(function (el) {
+    if (Date.now() >= Date.parse(el.dataset.until)) el.remove();
+  });
+
   /* Banners dos parceiros: alguns navegadores adiam o autoplay */
   document.querySelectorAll('.partner-media video').forEach(function (v) {
     v.muted = true;
