@@ -2001,11 +2001,38 @@ body.modo-calmo *::after {
 }
 
 .pixel-banner img {
+  display: block;
   width: 100%;
-  aspect-ratio: 16 / 9;
-  object-fit: cover;
+  height: auto;
   border: var(--border);
 }
+
+/* Quadro dos 5 heróis: cada faixa inclinada é um botão de poder */
+.squad-stage { position: relative; }
+
+.squad-fx {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.squad-hit {
+  position: absolute;
+  inset: 0;
+  border: 0;
+  padding: 0;
+  background: transparent;
+  cursor: pointer;
+  z-index: 1;
+  transition: background 0.15s;
+}
+
+.squad-hit:hover { background: rgba(255, 255, 255, 0.08); }
+.squad-hit:focus-visible { background: rgba(255, 214, 10, 0.22); outline: none; }
 
 .pixel-heroes-grid {
   display: grid;

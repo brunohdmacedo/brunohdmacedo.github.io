@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Chakra+Petch:wght@600;700&family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="style.css?v=12">
+  <link rel="stylesheet" href="style.css?v=13">
 
   <script type="application/ld+json">
   {
@@ -243,39 +243,47 @@
         </div>
 
         <div class="comic-panel pixel-banner" data-reveal>
-          <img src="img/pixel-heroes-squad.webp" alt="Quadrinhos em Pixel Art 16-bit: Wolverine, Ciclope, Doutor Destino e Magneto" loading="lazy">
+          <div class="squad-stage">
+            <img src="img/pixel-heroes-squad-5.webp" width="1720" height="756" alt="Quadrinhos em Pixel Art: Wolverine, Ciclope, Doutor Destino, Magneto e Tempestade" loading="lazy">
+            <canvas class="squad-fx" aria-hidden="true"></canvas>
+            <button type="button" class="squad-hit" style="clip-path:polygon(0.00% 0%, 23.49% 0%, 15.35% 100%, 0.00% 100%)" data-power="claws" data-hero-burst="SNIKT!" data-hero-color="#FFD60A" data-hero-quote="Wolverine: Entry fragger imparável rasgando o bomb na ponta!" aria-label="Poder: Wolverine"></button>
+            <button type="button" class="squad-hit" style="clip-path:polygon(23.49% 0%, 43.55% 0%, 35.41% 100%, 15.35% 100%)" data-power="optic" data-hero-burst="OPTIC BLAST!" data-hero-color="#00A6FF" data-hero-quote="Ciclope: Mira laser de M4A1-S e pixels milimétricos de smoke!" aria-label="Poder: Ciclope"></button>
+            <button type="button" class="squad-hit" style="clip-path:polygon(43.55% 0%, 62.56% 0%, 54.48% 100%, 35.41% 100%)" data-power="arcane" data-hero-burst="DOOMSDAY!" data-hero-color="#00FF85" data-hero-quote="Doutor Destino: Controle absoluto do servidor e leitura de economia!" aria-label="Poder: Doutor Destino"></button>
+            <button type="button" class="squad-hit" style="clip-path:polygon(62.56% 0%, 81.40% 0%, 77.33% 100%, 54.48% 100%)" data-power="magnet" data-hero-burst="MAGNETIC!" data-hero-color="#E62429" data-hero-quote="Magneto: Controle de granadas, flashes e rotações no mapa!" aria-label="Poder: Magneto"></button>
+            <button type="button" class="squad-hit" style="clip-path:polygon(81.40% 0%, 100.00% 0%, 100.00% 100%, 77.33% 100%)" data-power="storm" data-hero-burst="THUNDER!" data-hero-color="#00E5FF" data-hero-quote="Tempestade: Cobertura de smokes e retakes fulminantes!" aria-label="Poder: Tempestade"></button>
+          </div>
         </div>
 
         <div class="pixel-heroes-grid">
-          <button type="button" class="comic-panel pixel-hero-card" data-hero-burst="DOOMSDAY!" data-hero-color="#00FF85" data-hero-quote="Doutor Destino: Controle absoluto do servidor e leitura de economia!" data-reveal>
+          <button type="button" class="comic-panel pixel-hero-card" data-hero-burst="DOOMSDAY!" data-hero-color="#00FF85" data-power="arcane" data-hero-quote="Doutor Destino: Controle absoluto do servidor e leitura de economia!" data-reveal>
             <div class="pixel-stage"><img src="img/sprite-doom.svg" alt="Sprite Pixel Art Doomsday" class="pixel-sprite" loading="lazy"></div>
             <h3>Doomsday</h3>
             <span class="hero-power">IGL · ARCANE</span>
             <p>Estratégia fria, calls precisas e domínio total do bombsite.</p>
           </button>
 
-          <button type="button" class="comic-panel pixel-hero-card h-gold" data-hero-burst="SNIKT!" data-hero-color="#FFD60A" data-hero-quote="Wolverine: Entry fragger imparável rasgando o bomb na ponta!" data-reveal>
+          <button type="button" class="comic-panel pixel-hero-card h-gold" data-hero-burst="SNIKT!" data-hero-color="#FFD60A" data-power="claws" data-hero-quote="Wolverine: Entry fragger imparável rasgando o bomb na ponta!" data-reveal>
             <div class="pixel-stage"><img src="img/sprite-wolv.svg" alt="Sprite Pixel Art Wolverine" class="pixel-sprite" loading="lazy"></div>
             <h3>Wolverine</h3>
             <span class="hero-power">ENTRY · CLUTCH</span>
             <p>Agressividade máxima para abrir espaço no primeiro segundo.</p>
           </button>
 
-          <button type="button" class="comic-panel pixel-hero-card h-blue" data-hero-burst="OPTIC BLAST!" data-hero-color="#00A6FF" data-hero-quote="Ciclope: Mira laser de M4A1-S e pixels milimétricos de smoke!" data-reveal>
+          <button type="button" class="comic-panel pixel-hero-card h-blue" data-hero-burst="OPTIC BLAST!" data-hero-color="#00A6FF" data-power="optic" data-hero-quote="Ciclope: Mira laser de M4A1-S e pixels milimétricos de smoke!" data-reveal>
             <div class="pixel-stage"><img src="img/sprite-cyclops.svg" alt="Sprite Pixel Art Ciclope" class="pixel-sprite" loading="lazy"></div>
             <h3>Ciclope</h3>
             <span class="hero-power">RIFLER · LASER</span>
             <p>Precisão óptica em pixels longos e execuções perfeitas.</p>
           </button>
 
-          <button type="button" class="comic-panel pixel-hero-card h-red" data-hero-burst="MAGNETIC!" data-hero-color="#E62429" data-hero-quote="Magneto: Controle de granadas, flashes e rotações no mapa!" data-reveal>
+          <button type="button" class="comic-panel pixel-hero-card h-red" data-hero-burst="MAGNETIC!" data-hero-color="#E62429" data-power="magnet" data-hero-quote="Magneto: Controle de granadas, flashes e rotações no mapa!" data-reveal>
             <div class="pixel-stage"><img src="img/sprite-magneto.svg" alt="Sprite Pixel Art Magneto" class="pixel-sprite" loading="lazy"></div>
             <h3>Magneto</h3>
             <span class="hero-power">UTILITY · CTRL</span>
             <p>Domina granadas, flashes e trava qualquer avanço adversário.</p>
           </button>
 
-          <button type="button" class="comic-panel pixel-hero-card h-cyan" data-hero-burst="THUNDER!" data-hero-color="#00E5FF" data-hero-quote="Tempestade: Cobertura de smokes e retakes fulminantes!" data-reveal>
+          <button type="button" class="comic-panel pixel-hero-card h-cyan" data-hero-burst="THUNDER!" data-hero-color="#00E5FF" data-power="storm" data-hero-quote="Tempestade: Cobertura de smokes e retakes fulminantes!" data-reveal>
             <div class="pixel-stage"><img src="img/sprite-storm.svg" alt="Sprite Pixel Art Tempestade" class="pixel-sprite" loading="lazy"></div>
             <h3>Tempestade</h3>
             <span class="hero-power">SMOKE · RETAKE</span>
@@ -853,5 +861,6 @@
   </div>
 
   <script src="main.js?v=5" defer></script>
+  <script src="powers.js?v=1" defer></script>
 </body>
 </html>
