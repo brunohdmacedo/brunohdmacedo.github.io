@@ -820,7 +820,8 @@ body.modo-calmo *::after {
 
 .giveaway-banner-box img {
   width: 100%;
-  aspect-ratio: 16 / 9;
+  height: auto;
+  aspect-ratio: 5 / 2;
   object-fit: cover;
 }
 
