@@ -22,7 +22,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Chakra+Petch:wght@600;700&family=Press+Start+2P&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-  <link rel="stylesheet" href="style.css?v=10">
+  <link rel="stylesheet" href="style.css?v=11">
 
   <script type="application/ld+json">
   {
@@ -103,7 +103,10 @@
       </div>
 
       <div class="hero-emblem-wrap">
-        <img src="img/logo-cupom-bhs.webp" alt="Logo CUPOM BHS">
+        <picture>
+          <source media="(prefers-reduced-motion: reduce)" srcset="img/logo-bhs-3d.webp">
+          <img src="img/logo-bhs-3d-animado.webp" alt="BHS CS2 — Dicas e Sorteios">
+        </picture>
       </div>
 
       <h1 class="hero-title">
@@ -164,12 +167,16 @@
             <p>
               Partidas comentadas, leitura de economia, tomadas de decisão como IGL e clutches ao vivo escalando o ranking competitivo do Counter-Strike 2.
             </p>
-            <div class="premier-meter">
+            <div class="premier-meter" data-atual="12120" data-meta="15000" style="--pct:80.8%">
               <div class="premier-meter-top">
                 <span>PROGRESSO DA TEMPORADA</span>
-                <strong>META: 15.000 PTS</strong>
+                <strong>META: <span class="meter-meta">15.000</span> PTS</strong>
               </div>
-              <div class="meter-bar"><div class="meter-fill"></div></div>
+              <div class="meter-score"><b class="meter-atual">12.120</b><span>pts · faltam <i class="meter-falta">2.880</i></span></div>
+              <div class="meter-bar" role="progressbar" aria-label="Pontos no Premier" aria-valuemin="0" aria-valuemax="15000" aria-valuenow="12120">
+                <div class="meter-fill"><span class="meter-spark" aria-hidden="true"></span></div>
+              </div>
+              <div class="meter-foot"><span class="meter-pct">80,8%</span><span>atualizado em <span class="meter-data">28/12/2026</span></span></div>
             </div>
             <div class="serie-foot">
               <a href="https://www.youtube.com/@CanalDoBHS/videos" target="_blank" rel="noopener" class="serie-link">
@@ -843,6 +850,6 @@
     <span></span>
   </div>
 
-  <script src="main.js?v=4" defer></script>
+  <script src="main.js?v=5" defer></script>
 </body>
 </html>

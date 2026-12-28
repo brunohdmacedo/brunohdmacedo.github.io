@@ -10,6 +10,29 @@
   try { savedCalm = localStorage.getItem('bhs.cs.calm'); } catch (e) {}
   var calmMode = savedCalm !== null ? savedCalm === '1' : prefersReduced;
 
+  /* Barra do Premier: o raio "dispara" e o número sobe quando entra na tela */
+  var meter = document.querySelector('.premier-meter[data-atual]');
+  var reduceMeter = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  if (meter && !reduceMeter && 'IntersectionObserver' in window) {
+    var target = Number(meter.dataset.atual);
+    var label = meter.querySelector('.meter-atual');
+    var fill = meter.querySelector('.meter-fill');
+    fill.style.width = '0';
+    var meterWatcher = new IntersectionObserver(function (entries) {
+      if (!entries[0].isIntersecting) return;
+      meterWatcher.disconnect();
+      fill.style.width = '';
+      var start = null;
+      requestAnimationFrame(function step(now) {
+        start = start || now;
+        var t = Math.min(1, (now - start) / 2800);
+        label.textContent = Math.round(target * (1 - Math.pow(1 - t, 3))).toLocaleString('pt-BR');
+        if (t < 1) requestAnimationFrame(step);
+      });
+    }, { threshold: 0.4 });
+    meterWatcher.observe(meter);
+  }
+
   /* 1. Barra de progresso de scroll */
   var progressBar = document.getElementById('scroll-progress');
   function updateProgress() {

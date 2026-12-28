@@ -491,7 +491,7 @@ body.modo-calmo *::after {
 .hero-emblem-wrap img {
   width: 100%;
   height: auto;
-  max-height: 175px;
+  max-height: 280px;
   object-fit: contain;
   margin: 0 auto;
   filter: drop-shadow(0 6px 18px rgba(0, 255, 133, 0.25));
@@ -765,18 +765,98 @@ body.modo-calmo *::after {
 
 .premier-meter-top strong { color: var(--doom); }
 
+.meter-score {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 8px;
+  font-family: var(--f-hud);
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+.meter-score b {
+  font-family: var(--f-comic);
+  font-size: 2.3rem;
+  font-weight: 400;
+  line-height: 1;
+  color: #fff;
+  text-shadow: 0 0 10px #ff2a3d, 0 0 22px #ff2a3d;
+}
+
+.meter-score i { font-style: normal; color: var(--gold); }
+
+/* Raio óptico: núcleo branco, halo vermelho, pulso e faísca na ponta */
 .meter-bar {
-  height: 15px;
-  background: #17233A;
+  position: relative;
+  height: 22px;
+  background: #17070D;
   border: 2px solid var(--ink);
-  overflow: hidden;
+  box-shadow: inset 0 0 8px #000;
 }
 
 .meter-fill {
+  position: relative;
   height: 100%;
-  width: 74%;
-  background: repeating-linear-gradient(-45deg, var(--doom) 0 12px, var(--gold) 12px 24px);
-  border-right: 3px solid var(--ink);
+  width: var(--pct);
+  background:
+    linear-gradient(180deg, #7a0014 0%, #ff1f3d 22%, #ffd9df 42%, #fff 50%, #ffd9df 58%, #ff1f3d 78%, #7a0014 100%);
+  box-shadow: 0 0 10px #ff2a3d, 0 0 24px rgba(255, 42, 61, 0.8);
+  animation: beam-pulse 2.4s ease-in-out infinite;
+  transition: width 2.8s cubic-bezier(0.15, 0.85, 0.2, 1);
+}
+
+.meter-fill::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: repeating-linear-gradient(100deg, transparent 0 26px, rgba(255, 255, 255, 0.85) 30px 34px, transparent 40px 62px);
+  background-size: 248px 100%;
+  mix-blend-mode: overlay;
+  animation: beam-flow 2.2s linear infinite;
+}
+
+.meter-spark {
+  position: absolute;
+  top: 50%;
+  right: 0;
+  width: 44px;
+  height: 44px;
+  transform: translate(50%, -50%);
+  background: radial-gradient(circle, #fff 0 14%, #ff6a7a 26%, rgba(255, 31, 61, 0.45) 46%, transparent 70%);
+  pointer-events: none;
+  animation: spark-flicker 0.6s steps(2) infinite;
+}
+
+.meter-spark::before,
+.meter-spark::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(90deg, transparent, #fff, transparent);
+  transform: translate(-50%, -50%) rotate(35deg);
+}
+
+.meter-spark::after { transform: translate(-50%, -50%) rotate(-35deg); }
+
+.meter-foot {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 10px;
+  font-family: var(--f-hud);
+  font-size: 0.74rem;
+  color: var(--muted);
+}
+
+@keyframes beam-flow { to { background-position: 248px 0; } }
+@keyframes beam-pulse { 50% { box-shadow: 0 0 16px #ff2a3d, 0 0 38px rgba(255, 42, 61, 0.9); filter: brightness(1.15); } }
+@keyframes spark-flicker { 50% { opacity: 0.65; } }
+
+@media (prefers-reduced-motion: reduce) {
+  .meter-fill, .meter-fill::before, .meter-spark { animation: none; transition: none; }
 }
 
 .serie-foot {
