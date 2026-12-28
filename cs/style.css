@@ -440,6 +440,28 @@ body.modo-calmo *::after {
 .hero-agent.agent-ct { left: -16px; }
 .hero-agent.agent-tr { right: -16px; }
 
+/* Lados da partida: brilho e selo azul para CT, laranja para TR */
+.hero-agent.agent-ct { filter: contrast(1.1) saturate(1.12) drop-shadow(8px 8px 0 rgba(0, 0, 0, 0.92)) drop-shadow(0 0 22px rgba(30, 140, 255, 0.65)); }
+.hero-agent.agent-tr { filter: contrast(1.1) saturate(1.12) drop-shadow(-8px 8px 0 rgba(0, 0, 0, 0.92)) drop-shadow(0 0 22px rgba(255, 122, 0, 0.65)); }
+
+.side-badge {
+  position: absolute;
+  bottom: 18px;
+  z-index: 3;
+  padding: 2px 22px 4px;
+  font-family: var(--f-comic);
+  font-size: 2.2rem;
+  letter-spacing: 0.08em;
+  color: #fff;
+  border: 3px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--ink);
+  transform: skewX(-8deg);
+  pointer-events: none;
+}
+
+.side-ct { left: 28px; background: #1666d8; }
+.side-tr { right: 28px; background: #e8690b; }
+
 .hero-center {
   position: relative;
   z-index: 4;
@@ -1912,7 +1934,7 @@ body.modo-calmo *::after {
   }
   .nav-links.open { display: flex; }
   .nav-actions { display: none; }
-  .hero-agent { display: none; }
+  .hero-agent, .side-badge { display: none; }
   .hero-slash { opacity: 0.3; }
   .serie-card.span-7, .serie-card.span-5, .serie-card.span-6 { grid-column: span 12; }
   .giveaway-layout, .danger-grid, .live-feature, .media-pane.active,
