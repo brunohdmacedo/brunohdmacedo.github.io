@@ -16,6 +16,24 @@
   {
    "data": "2026-12-30",
    "rotulo": "2026-12-30",
+   "titulo": "BrUMaRe 3.10.3",
+   "intro": "",
+   "itens": [
+    {
+     "cat": "brumare",
+     "texto": "Páginas Software e inicial com o BrUMaRe 3.10.3; novidades: padrão para artigo (figura 800 × 800 com moldura grossa, texto em negrito, legenda dentro e números grandes, pensado para duas figuras por linha), números dos eixos x e y com tamanhos separados e texto da energia de Fermi com tamanho próprio e posição livre (arrastar no gráfico, sem mudar o valor).",
+     "sub": []
+    },
+    {
+     "cat": "dados",
+     "texto": "data/citacoes.json com a versão 3.10.3 e a data do Release.",
+     "sub": []
+    }
+   ]
+  },
+  {
+   "data": "2026-12-30",
+   "rotulo": "2026-12-30",
    "titulo": "BrUMaRe 3.10.2",
    "intro": "",
    "itens": [

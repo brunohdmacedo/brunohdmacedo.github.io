@@ -11,6 +11,11 @@ Quando a mensagem do commit era genérica ("Add files via upload"), a entrada
 descreve os arquivos que entraram no site naquele mês.
 
 
+2026-12-30 — BrUMaRe 3.10.3
+---------------------------
+- [brumare] Páginas Software e inicial com o BrUMaRe 3.10.3; novidades: padrão para artigo (figura 800 × 800 com moldura grossa, texto em negrito, legenda dentro e números grandes, pensado para duas figuras por linha), números dos eixos x e y com tamanhos separados e texto da energia de Fermi com tamanho próprio e posição livre (arrastar no gráfico, sem mudar o valor).
+- [dados] data/citacoes.json com a versão 3.10.3 e a data do Release.
+
 2026-12-30 — BrUMaRe 3.10.2
 ---------------------------
 - [brumare] Páginas Software e inicial com o BrUMaRe 3.10.2; novidades desde a 3.10.0: janela "Enviar ao CapivaTeX" sem cortes e com o último projeto lembrado, ajuste de eixos (janela de energia só da DOS/PDOS, espaço entre os valores, limites do eixo da DOS, tamanho dos números) e edição estilo Origin (espessura da moldura, marcas e textos livres dentro do gráfico, como "↑ spin up" e "↓ spin down").
