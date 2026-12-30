@@ -2290,3 +2290,17 @@ a.partner-media { position: relative; display: block; }
   background: var(--gold); color: var(--ink-text); border: 2px solid var(--ink);
   padding: 3px 8px; font-family: var(--f-hud); font-weight: 700; font-size: 0.72rem; line-height: 1.25; text-align: right;
 }
+
+/* Página de cupons */
+.coupon-more { margin-top: 24px; text-align: center; }
+.coupon-note { margin-top: 24px; font-size: 0.9rem; opacity: 0.85; text-align: center; }
+
+.gift-title { margin: 48px 0 20px; }
+.gift-grid { width: 100%; list-style: none; margin: 0; padding: 0; display: grid; gap: 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); align-content: start; }
+.gift-carousel .carousel-slide { min-width: 100%; padding: 8px; text-align: left; }
+@media (max-width: 700px) { .gift-grid { grid-template-columns: minmax(0, 1fr); } }
+.gift-card { display: flex; align-items: center; gap: 12px; padding: 12px; }
+.gift-card img { border: var(--border); flex: none; }
+.gift-card div { display: flex; flex-direction: column; min-width: 0; }
+.gift-card span { font-size: 0.85rem; opacity: 0.75; }
+.gift-card code { font-size: 0.72rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
