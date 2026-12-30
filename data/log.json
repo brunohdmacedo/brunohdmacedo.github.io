@@ -14,6 +14,29 @@
  },
  "entradas": [
   {
+   "data": "2026-12-30",
+   "rotulo": "2026-12-30",
+   "titulo": "Novas versões: BrUMaRe 3.10.0 e CapivaTeX 1.16.0",
+   "intro": "",
+   "itens": [
+    {
+     "cat": "brumare",
+     "texto": "Páginas Software e inicial com o BrUMaRe 3.10.0; novidade: cores das bandas, DOS e PDOS iguais às da estrutura 3D (VESTA), com os orbitais s, p, d e f em tons da cor do elemento, e envio ao CapivaTeX em brumare/figure (imagem) e brumare/tex (.tex).",
+     "sub": []
+    },
+    {
+     "cat": "conteudo",
+     "texto": "CapivaTeX 1.16.0 na lista \"Meus projetos\"; novidade: leitura de imagens (PNG, JPG, WEBP, SVG, JXL, TIFF e outras, além de PDF) no editor, e pastas brumare/figure e brumare/tex com migração dos projetos antigos.",
+     "sub": []
+    },
+    {
+     "cat": "dados",
+     "texto": "data/citacoes.json com as versões, as datas dos Releases e os downloads.",
+     "sub": []
+    }
+   ]
+  },
+  {
    "data": "2026-12-26",
    "rotulo": "2026-12-26",
    "titulo": "Menu do site sem o Tutorial do BrUMaRe",
