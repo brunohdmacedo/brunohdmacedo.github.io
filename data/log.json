@@ -16,6 +16,24 @@
   {
    "data": "2026-12-30",
    "rotulo": "2026-12-30",
+   "titulo": "CapivaTeX 1.16.1",
+   "intro": "",
+   "itens": [
+    {
+     "cat": "conteudo",
+     "texto": "CapivaTeX 1.16.1 na lista \"Meus projetos\"; novidade: figura e .tex reenviados pelo BrUMaRe com o mesmo nome atualizam sozinhos no CapivaTeX (a figura aberta é relida e o .tex aberto é substituído), o botão Atualizar da árvore relê os arquivos do disco e o editor não perde o cursor ao voltar para a janela.",
+     "sub": []
+    },
+    {
+     "cat": "dados",
+     "texto": "data/citacoes.json com a versão 1.16.1 e a data do Release.",
+     "sub": []
+    }
+   ]
+  },
+  {
+   "data": "2026-12-30",
+   "rotulo": "2026-12-30",
    "titulo": "Novas versões: BrUMaRe 3.10.0 e CapivaTeX 1.16.0",
    "intro": "",
    "itens": [
