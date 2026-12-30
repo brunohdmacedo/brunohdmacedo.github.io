@@ -540,3 +540,7 @@ img,svg,video,canvas{max-width:100%}
 
 .lead-lab{color:var(--suave);margin:-6px 0 22px;max-width:60ch}
 #laboratorio{scroll-margin-top:90px}
+.rodape-cs{grid-column:1/-1;text-align:center;margin:6px 0 0;max-width:none!important}
+.modo-cs{display:inline-flex;align-items:center;gap:10px;padding:11px 20px;background:#172036;color:#fff;border:2px solid #05070d;box-shadow:4px 4px 0 #05070d;transform:skewX(-6deg);font-weight:700;font-style:italic;text-transform:uppercase;letter-spacing:.04em;text-decoration:none;transition:transform .15s,box-shadow .15s,color .15s}
+.modo-cs:hover,.modo-cs:focus-visible{color:#00ff85;transform:skewX(-6deg) translate(-2px,-2px);box-shadow:6px 6px 0 #05070d;text-decoration:none}
+@media print{.rodape-cs{display:none!important}}
