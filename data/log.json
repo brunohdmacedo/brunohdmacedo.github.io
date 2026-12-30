@@ -16,6 +16,24 @@
   {
    "data": "2026-12-30",
    "rotulo": "2026-12-30",
+   "titulo": "BrUMaRe 3.10.2",
+   "intro": "",
+   "itens": [
+    {
+     "cat": "brumare",
+     "texto": "Páginas Software e inicial com o BrUMaRe 3.10.2; novidades desde a 3.10.0: janela \"Enviar ao CapivaTeX\" sem cortes e com o último projeto lembrado, ajuste de eixos (janela de energia só da DOS/PDOS, espaço entre os valores, limites do eixo da DOS, tamanho dos números) e edição estilo Origin (espessura da moldura, marcas e textos livres dentro do gráfico, como \"↑ spin up\" e \"↓ spin down\").",
+     "sub": []
+    },
+    {
+     "cat": "dados",
+     "texto": "data/citacoes.json com a versão 3.10.2 e a data do Release.",
+     "sub": []
+    }
+   ]
+  },
+  {
+   "data": "2026-12-30",
+   "rotulo": "2026-12-30",
    "titulo": "CapivaTeX 1.16.1",
    "intro": "",
    "itens": [

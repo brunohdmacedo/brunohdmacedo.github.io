@@ -11,6 +11,11 @@ Quando a mensagem do commit era genérica ("Add files via upload"), a entrada
 descreve os arquivos que entraram no site naquele mês.
 
 
+2026-12-30 — BrUMaRe 3.10.2
+---------------------------
+- [brumare] Páginas Software e inicial com o BrUMaRe 3.10.2; novidades desde a 3.10.0: janela "Enviar ao CapivaTeX" sem cortes e com o último projeto lembrado, ajuste de eixos (janela de energia só da DOS/PDOS, espaço entre os valores, limites do eixo da DOS, tamanho dos números) e edição estilo Origin (espessura da moldura, marcas e textos livres dentro do gráfico, como "↑ spin up" e "↓ spin down").
+- [dados] data/citacoes.json com a versão 3.10.2 e a data do Release.
+
 2026-12-30 — CapivaTeX 1.16.1
 -----------------------------
 - [conteudo] CapivaTeX 1.16.1 na lista "Meus projetos"; novidade: figura e .tex reenviados pelo BrUMaRe com o mesmo nome atualizam sozinhos no CapivaTeX (a figura aberta é relida e o .tex aberto é substituído), o botão Atualizar da árvore relê os arquivos do disco e o editor não perde o cursor ao voltar para a janela.
