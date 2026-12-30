@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "orcid": "0000-0002-8152-0950",
-  "updated_at": "2026-12-29T17:16:28+00:00",
+  "updated_at": "2026-12-30T01:28:02+00:00",
   "sources": {
     "openalex": {
       "works_found": 2,
       "orcid": "0000-0002-8152-0950",
       "status": "ok",
-      "updated_at": "2026-12-29T17:16:24+00:00",
+      "updated_at": "2026-12-30T01:27:57+00:00",
       "total_citations": 1,
       "h_index": 1
     },
@@ -19,7 +19,7 @@
         "Índice_h": 1,
         "Índice_i10": 0
       },
-      "updated_at": "2026-12-29T17:16:26+00:00",
+      "updated_at": "2026-12-30T01:28:00+00:00",
       "matched_publications": 2,
       "total_citations_matched": 2,
       "h_index_matched": 1
@@ -27,11 +27,11 @@
     "orcid": {
       "status": "ok",
       "works_found": 15,
-      "updated_at": "2026-12-29T17:16:26+00:00"
+      "updated_at": "2026-12-30T01:28:00+00:00"
     },
     "github": {
       "status": "ok",
-      "updated_at": "2026-12-29T17:16:28+00:00"
+      "updated_at": "2026-12-30T01:28:02+00:00"
     }
   },
   "metrics": {
@@ -330,17 +330,17 @@
   "software": {
     "brumare": {
       "repo": "brunohdmacedo/brumare",
-      "version": "3.9.0",
-      "released_at": "2026-12-25T01:36:14Z",
+      "version": "3.10.0",
+      "released_at": "2026-12-30T01:24:00Z",
       "downloads": 159,
       "stars": 1,
       "url": "https://github.com/brunohdmacedo/brumare"
     },
     "capivatex": {
       "repo": "brunohdmacedo/capivatex",
-      "version": "1.14.2",
-      "released_at": "2026-12-25T01:36:47Z",
-      "downloads": 224,
+      "version": "1.16.0",
+      "released_at": "2026-12-30T01:19:26Z",
+      "downloads": 249,
       "stars": 1,
       "url": "https://github.com/brunohdmacedo/capivatex"
     },
