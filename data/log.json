@@ -14,6 +14,24 @@
  },
  "entradas": [
   {
+   "data": "2026-12-31",
+   "rotulo": "2026-12-31",
+   "titulo": "BrUMaRe 3.20.1",
+   "intro": "",
+   "itens": [
+    {
+     "cat": "brumare",
+     "texto": "Páginas Software e inicial com o BrUMaRe 3.20.1: o texto da energia de Fermi (tamanho, fonte, cor, ocultar) passa para o menu Editar gráfico e o nome da figura enviada ao CapivaTeX já vem com tipo e elementos.",
+     "sub": []
+    },
+    {
+     "cat": "dados",
+     "texto": "data/citacoes.json com a versão 3.20.1.",
+     "sub": []
+    }
+   ]
+  },
+  {
    "data": "2026-12-30",
    "rotulo": "2026-12-30",
    "titulo": "BrUMaRe 3.20.0",

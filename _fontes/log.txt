@@ -11,6 +11,11 @@ Quando a mensagem do commit era genérica ("Add files via upload"), a entrada
 descreve os arquivos que entraram no site naquele mês.
 
 
+2026-12-31 — BrUMaRe 3.20.1
+---------------------------
+- [brumare] Páginas Software e inicial com o BrUMaRe 3.20.1: o texto da energia de Fermi (tamanho, fonte, cor, ocultar) passa para o menu Editar gráfico e o nome da figura enviada ao CapivaTeX já vem com tipo e elementos.
+- [dados] data/citacoes.json com a versão 3.20.1.
+
 2026-12-30 — BrUMaRe 3.20.0
 ---------------------------
 - [brumare] Páginas Software e inicial com o BrUMaRe 3.20.0; novidades: leitura de pasta conferida nos 21 programas (botão Escolher pasta), quadro de programas e formatos aceitos na tela inicial, nome da figura com os elementos (fig-dos-Mg-H-Fe), fonte própria para o texto da energia de Fermi e novo artigo de apresentação do software (.tex).
