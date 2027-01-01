@@ -2327,3 +2327,13 @@ a.partner-media { position: relative; display: block; }
 .tiers .tier-winner { margin: 0; color: var(--muted); font-size: clamp(0.68rem, 2.1vw, 0.82rem); line-height: 1.3; overflow-wrap: anywhere; }
 .tiers .tier-winner b, .tiers .tier-winner small { display: block; }
 .tiers .tier-winner b { color: #fff; }
+/* Quadro único das metas: 2 colunas no computador, 1 no tablet e no celular */
+.milestones-grid.tiers { gap: 2px; background: var(--ink); border: 4px solid var(--ink); box-shadow: 6px 6px 0 var(--ink), 0 0 0 5px #1B2740; }
+.tiers .milestone-card { min-width: 0; display: flex; flex-direction: column; align-items: center; border: 0; border-radius: 0; box-shadow: none; transform: none; background: #101827; }
+.tiers .milestone-card:hover { transform: none; box-shadow: none; }
+.tiers .milestone-card.unlocked { background: linear-gradient(180deg, #0B261C 0%, #101827 100%); box-shadow: inset 0 5px 0 var(--doom); }
+.tiers .milestone-card.progress { background: linear-gradient(180deg, #2B230B 0%, #101827 100%); box-shadow: inset 0 5px 0 var(--gold); }
+.tiers .tier-carousel { width: 100%; margin-bottom: 12px; }
+.tiers .milestone-status { margin-top: auto; }
+@media (min-width: 1000px) { .milestones-grid.tiers { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 420px) { .tiers .milestone-card { padding: 16px 6px; } .tiers .carousel-slide { padding: 6px 2px; } .tiers .carousel-arrow { width: 36px; height: 36px; } }
