@@ -1,0 +1,26 @@
+# Refaz as metas e os carrosséis da página inicial do CS quando os sorteios mudam.
+name: Atualizar sorteios
+
+on:
+  push:
+    branches: ["main"]
+    paths: ["cs/sorteios.html", "scripts/atualizar_sorteios.py"]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  sorteios:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Atualizar metas e carrosséis
+        run: python3 scripts/atualizar_sorteios.py
+      - name: Gravar se mudou
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add cs/index.html cs/sorteios.html
+          git diff --cached --quiet || git commit -m "cs: atualiza metas a partir dos sorteios"
+          git pull --rebase && git push

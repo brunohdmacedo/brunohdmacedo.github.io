@@ -13,7 +13,7 @@ on:
   # (GITHUB_TOKEN) não disparam o "push" acima, então sem isto os dados novos ficariam no repositório
   # sem chegar ao site.
   workflow_run:
-    workflows: ["Atualizar citações", "Atualizar GitHub"]
+    workflows: ["Atualizar citações", "Atualizar GitHub", "Atualizar sorteios"]
     types: [completed]
 
 # Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages

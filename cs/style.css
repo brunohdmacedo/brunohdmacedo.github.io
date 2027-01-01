@@ -2321,3 +2321,9 @@ a.partner-media { position: relative; display: block; }
 .tiers .slide-meta { font-size: clamp(0.72rem, 2.2vw, 0.86rem); }
 .tiers .carousel-controls { justify-content: center; flex-wrap: wrap; }
 .tier-empty { color: var(--muted); margin: 0 0 12px; }
+.tiers .tier-status { padding: 2px 6px; border: 2px solid var(--ink); font: 700 clamp(0.62rem, 1.9vw, 0.72rem)/1.3 var(--f-hud); text-transform: uppercase; }
+.tiers .tier-status.live { background: var(--doom); color: var(--ink-text); }
+.tiers .tier-status.done { background: #1B2740; color: var(--muted); }
+.tiers .tier-winner { margin: 0; color: var(--muted); font-size: clamp(0.68rem, 2.1vw, 0.82rem); line-height: 1.3; overflow-wrap: anywhere; }
+.tiers .tier-winner b, .tiers .tier-winner small { display: block; }
+.tiers .tier-winner b { color: #fff; }
