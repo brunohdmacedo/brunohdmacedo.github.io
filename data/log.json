@@ -14,6 +14,24 @@
  },
  "entradas": [
   {
+   "data": "2027-01-01",
+   "rotulo": "2027-01-01",
+   "titulo": "CapivaTeX 1.17.0",
+   "intro": "",
+   "itens": [
+    {
+     "cat": "conteudo",
+     "texto": "CapivaTeX 1.17.0 na lista \"Meus projetos\"; novidade: vincular o projeto local ao Overleaf (Git) pelo menu Exportar, enviar como novo com \"Abrir no Overleaf\" e vincular em seguida, com proteção contra sobrescrever o que já existe lá.",
+     "sub": []
+    },
+    {
+     "cat": "dados",
+     "texto": "data/citacoes.json com a versão 1.17.0 e a data do Release.",
+     "sub": []
+    }
+   ]
+  },
+  {
    "data": "2026-12-31",
    "rotulo": "2026-12-31",
    "titulo": "BrUMaRe 3.20.1",
