@@ -1026,6 +1026,11 @@ body.modo-calmo *::after {
   box-shadow: 6px 6px 0 var(--doom), 6px 6px 0 3px var(--ink);
 }
 
+.milestone-card.progress {
+  background: linear-gradient(180deg, #2B230B 0%, #101827 100%);
+  box-shadow: 6px 6px 0 var(--gold), 6px 6px 0 3px var(--ink);
+}
+
 .milestone-num {
   font-family: var(--f-comic);
   font-size: 1.75rem;
@@ -1051,6 +1056,7 @@ body.modo-calmo *::after {
 }
 
 .milestone-status.on { background: var(--doom); color: var(--ink-text); }
+.milestone-status.progress { background: var(--gold); color: var(--ink-text); }
 .milestone-status.lock { background: #1B2740; color: var(--muted); }
 .milestone-status.boss { background: var(--red); color: #fff; }
 
