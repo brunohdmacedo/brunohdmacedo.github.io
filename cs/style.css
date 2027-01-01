@@ -2310,3 +2310,14 @@ a.partner-media { position: relative; display: block; }
 .gift-card div { display: flex; flex-direction: column; min-width: 0; }
 .gift-card span { font-size: 0.85rem; opacity: 0.75; }
 .gift-card code { font-size: 0.72rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* Metas por faixa de valor: uma por linha, skins de 3 em 3 em qualquer tela */
+.milestones-grid.tiers { grid-template-columns: minmax(0, 1fr); }
+.tiers .tier-carousel { --per: 3; min-width: 0; }
+.tiers .carousel-viewport, .tiers .carousel-track { min-width: 0; }
+.tiers .carousel-slide { min-width: calc(100% / 3); padding: 8px 4px; gap: 6px; justify-content: flex-start; }
+.tiers .slide-img-wrap, .tiers .slide-img-wrap img { height: clamp(70px, 14vw, 140px); }
+.tiers .carousel-slide h4 { font-size: clamp(0.76rem, 2.4vw, 1.05rem); line-height: 1.25; overflow-wrap: anywhere; }
+.tiers .slide-meta { font-size: clamp(0.72rem, 2.2vw, 0.86rem); }
+.tiers .carousel-controls { justify-content: center; flex-wrap: wrap; }
+.tier-empty { color: var(--muted); margin: 0 0 12px; }

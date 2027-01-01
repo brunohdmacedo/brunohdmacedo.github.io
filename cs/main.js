@@ -317,12 +317,14 @@
     var idx = 0;
     var timer = null;
     var per = 1;
+    var step = 1;
     var pages = slides.length;
     var interval = parseInt(root.dataset.interval, 10) || 6000;
 
     function layout() {
       per = parseInt(getComputedStyle(root).getPropertyValue('--per'), 10) || 1;
-      pages = Math.max(1, slides.length - per + 1);
+      step = root.dataset.step === 'page' ? per : 1;
+      pages = Math.max(1, Math.ceil((slides.length - per) / step) + 1);
       if (!dotsWrap) return;
       dotsWrap.innerHTML = '';
       for (var i = 0; i < pages; i++) {
@@ -337,7 +339,7 @@
 
     function go(n) {
       idx = (n + pages) % pages;
-      track.style.transform = 'translateX(' + (-idx * 100 / per) + '%)';
+      track.style.transform = 'translateX(' + (-Math.max(0, Math.min(idx * step, slides.length - per)) * 100 / per) + '%)';
       if (dotsWrap) {
         dotsWrap.querySelectorAll('.carousel-dot').forEach(function (d, i) {
           d.classList.toggle('active', i === idx);
@@ -346,7 +348,7 @@
     }
 
     function start() {
-      if (calmMode) return;
+      if (calmMode || pages < 2) return;
       clearInterval(timer);
       timer = setInterval(function () { if (!document.hidden) go(idx + 1); }, interval);
     }
