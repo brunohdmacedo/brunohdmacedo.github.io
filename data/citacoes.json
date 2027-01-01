@@ -1,13 +1,13 @@
 {
   "schema_version": 1,
   "orcid": "0000-0002-8152-0950",
-  "updated_at": "2027-01-01T17:26:01+00:00",
+  "updated_at": "2027-01-01T21:40:28+00:00",
   "sources": {
     "openalex": {
       "works_found": 2,
       "orcid": "0000-0002-8152-0950",
       "status": "ok",
-      "updated_at": "2027-01-01T17:25:58+00:00",
+      "updated_at": "2027-01-01T21:40:21+00:00",
       "total_citations": 1,
       "h_index": 1
     },
@@ -19,7 +19,7 @@
         "Índice_h": 1,
         "Índice_i10": 0
       },
-      "updated_at": "2027-01-01T17:25:58+00:00",
+      "updated_at": "2027-01-01T21:40:25+00:00",
       "matched_publications": 2,
       "total_citations_matched": 2,
       "h_index_matched": 1
@@ -27,11 +27,11 @@
     "orcid": {
       "status": "ok",
       "works_found": 15,
-      "updated_at": "2027-01-01T17:25:59+00:00"
+      "updated_at": "2027-01-01T21:40:26+00:00"
     },
     "github": {
       "status": "ok",
-      "updated_at": "2027-01-01T17:26:01+00:00"
+      "updated_at": "2027-01-01T21:40:28+00:00"
     }
   },
   "metrics": {
@@ -338,9 +338,9 @@
     },
     "capivatex": {
       "repo": "brunohdmacedo/capivatex",
-      "version": "1.16.1",
-      "released_at": "2026-12-30T02:10:57Z",
-      "downloads": 297,
+      "version": "1.17.0",
+      "released_at": "2027-01-01T21:35:45Z",
+      "downloads": 298,
       "stars": 1,
       "url": "https://github.com/brunohdmacedo/capivatex"
     },
