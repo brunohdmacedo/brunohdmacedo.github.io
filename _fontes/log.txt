@@ -11,6 +11,11 @@ Quando a mensagem do commit era genérica ("Add files via upload"), a entrada
 descreve os arquivos que entraram no site naquele mês.
 
 
+2027-01-01 — CapivaTeX 1.17.0
+-----------------------------
+- [conteudo] CapivaTeX 1.17.0 na lista "Meus projetos"; novidade: vincular o projeto local ao Overleaf (Git) pelo menu Exportar, enviar como novo com "Abrir no Overleaf" e vincular em seguida, com proteção contra sobrescrever o que já existe lá.
+- [dados] data/citacoes.json com a versão 1.17.0 e a data do Release.
+
 2026-12-31 — BrUMaRe 3.20.1
 ---------------------------
 - [brumare] Páginas Software e inicial com o BrUMaRe 3.20.1: o texto da energia de Fermi (tamanho, fonte, cor, ocultar) passa para o menu Editar gráfico e o nome da figura enviada ao CapivaTeX já vem com tipo e elementos.
