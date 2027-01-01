@@ -24,6 +24,21 @@ FAIXAS = [
     (650, "Skins de US$ 500 a 650"),
 ]
 
+# Seu link de indicação: abre ao clicar na skin, no nome ou em "Sorteio ativo".
+LINK = "https://csgo-skins.com/?ref=BHS"
+
+
+def link(conteudo, classe="skin-link"):
+    return f'<a class="{classe}" href="{LINK}" target="_blank" rel="noopener">{conteudo}</a>'
+
+
+def com_links(carrossel):
+    """Põe o link na imagem e no nome de cada skin, sem duplicar o que já tem."""
+    carrossel = re.sub(r'<a class="skin-link"[^>]*>(.*?)</a>', r"\1", carrossel, flags=re.S)
+    carrossel = re.sub(r'(<div class="slide-img-wrap">)(<img [^>]*>)(</div>)',
+                       lambda m: m[1] + link(m[2]) + m[3], carrossel)
+    return re.sub(r"<h4>(.*?)</h4>", lambda m: f"<h4>{link(m[1])}</h4>", carrossel)
+
 
 def ler(arquivo):
     with open(arquivo, encoding="utf-8", newline="") as f:
@@ -71,15 +86,16 @@ def card(rotulo, itens):
     linhas += ['<div class="carousel-multi tier-carousel" data-carousel data-step="page" data-interval="5000">',
                '<div class="carousel-viewport">', '<div class="carousel-track">']
     for s in itens:
+        imagem = f'<img src="{s["img"]}" alt="{s["nome"]}" loading="lazy">'
         linhas += ['<div class="carousel-slide">',
-                   f'  <div class="slide-img-wrap"><img src="{s["img"]}" alt="{s["nome"]}" loading="lazy"></div>',
-                   f'  <h4>{s["nome"]}</h4>',
+                   f'  <div class="slide-img-wrap">{link(imagem)}</div>',
+                   f'  <h4>{link(s["nome"])}</h4>',
                    f'  <p class="slide-meta"><b>US$ {s["preco"]}</b></p>']
         if s["finalizado"]:
             linhas += ['  <span class="tier-status done">Sorteio finalizado</span>',
                        f'  <p class="tier-winner">Ganhador<b>{s["ganhador"]}</b><small>{s["data"]}</small></p>']
         else:
-            linhas += ['  <span class="tier-status live">Sorteio ativo</span>']
+            linhas += ['  ' + link("Sorteio ativo", "tier-status live")]
         linhas += ['</div>']
     linhas += ['</div>', '</div>']
     if len(itens) > 3:
@@ -105,6 +121,10 @@ def metas(html, cards):
 def main():
     sorteios = ler(CS / "sorteios.html")
     inicio = ler(CS / "index.html")
+
+    for ancora in ('id="ativos"', 'id="ganhadores"'):
+        a, b = trilho(sorteios, ancora)
+        sorteios = sorteios[:a] + com_links(sorteios[a:b]) + sorteios[b:]
 
     a, b = trilho(sorteios, 'id="ativos"')
     ativos = sorteios[a:b]

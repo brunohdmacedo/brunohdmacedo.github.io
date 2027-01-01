@@ -2337,3 +2337,9 @@ a.partner-media { position: relative; display: block; }
 .tiers .milestone-status { margin-top: auto; }
 @media (min-width: 1000px) { .milestones-grid.tiers { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 420px) { .tiers .milestone-card { padding: 16px 6px; } .tiers .carousel-slide { padding: 6px 2px; } .tiers .carousel-arrow { width: 36px; height: 36px; } }
+/* Skins clicáveis (link de indicação) */
+.skin-link { color: inherit; text-decoration: none; }
+.slide-img-wrap .skin-link { display: grid; place-items: center; width: 100%; height: 100%; min-height: 0; }
+.skin-link:hover, .skin-link:focus-visible { color: var(--cyan); }
+.slide-img-wrap .skin-link:hover img { filter: brightness(1.2); }
+.tiers a.tier-status { text-decoration: none; }
